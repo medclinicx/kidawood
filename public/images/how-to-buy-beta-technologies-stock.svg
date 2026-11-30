@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">How to buy Beta Technologies stock: an electric aircraft above a rising chart</title>
+  <desc id="d">A simple electric aircraft flying above a rising chart line, with the letters BETA, on a pale blue background.</desc>
+  <rect width="1200" height="675" fill="#eef3f8"/>
+  <circle cx="600" cy="330" r="230" fill="#ffffff" stroke="#0f2a4a" stroke-width="6"/>
+  <path d="M470 300 L640 300 L700 330 L640 360 L470 360 L500 330 Z" fill="#0f2a4a"/>
+  <path d="M640 300 L720 270 L720 300 Z" fill="#0f2a4a"/>
+  <path d="M640 360 L720 390 L720 360 Z" fill="#0f2a4a"/>
+  <rect x="700" y="318" width="60" height="24" rx="6" fill="#0e7a5f"/>
+  <polyline points="470,470 540,430 600,450 670,400 730,415" fill="none" stroke="#0e7a5f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="730" cy="415" r="7" fill="#0e7a5f"/>
+  <text x="600" y="590" font-family="Arial, sans-serif" font-size="44" font-weight="bold" fill="#0f2a4a" text-anchor="middle">BETA Technologies: NYSE: BETA</text>
+</svg>

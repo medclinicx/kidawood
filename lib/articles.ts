@@ -1564,6 +1564,110 @@ export const ARTICLES: Article[] = [
       { label: "Lightspeed: 4 Ways to Manage Your Jewelry Shop's Inventory", url: "https://www.lightspeedhq.com/blog/jewelry-shop-inventory-management/" },
     ],
     status: "published",
+  },
+  {
+    slug: "how-to-buy-beta-technologies-stock",
+    title: "How to Buy Beta Technologies Stock: NYSE BETA, the IPO and What to Check First",
+    excerpt:
+      "Beta Technologies trades on the NYSE as BETA after its November 2025 IPO. Here is how to buy it through a brokerage, and what to check first.",
+    category: "stocks",
+    primaryKeyword: "how to buy beta technologies stock",
+    secondaryKeywords: ["beta technologies stock", "BETA stock", "BETA stock price", "Beta Technologies IPO"],
+    publishedAt: "2026-11-30",
+    updatedAt: "2026-11-30",
+    readingMinutes: 8,
+    image: "/images/how-to-buy-beta-technologies-stock.svg",
+    imageAlt:
+      "Simple illustration of an electric aircraft flying above a rising chart line, with the letters BETA",
+    intro:
+      "Yes, you can buy Beta Technologies stock. It trades on the New York Stock Exchange under the ticker BETA, after an initial public offering in November 2025 that priced shares at $34.00. Any standard brokerage account can buy it, in the same way as any other listed US stock. The rest of this guide walks through the buying steps and the checks worth running first, because this is a young, loss making company whose shares have moved a long way since the listing.",
+    takeaways: [
+      "Beta Technologies is public. Its Class A shares trade on the NYSE under BETA, after an IPO on 4 November 2025 priced at $34.00 a share.",
+      "You buy BETA through a brokerage account by searching for the ticker, choosing an order type and placing the order. Brokers that offer fractional shares let you invest a set dollar amount instead of buying whole shares.",
+      "The business is still early stage. Third quarter 2026 revenue was $17.7 million against a net loss of $119.1 million, and no aircraft has been certified for commercial delivery yet.",
+      "The shares are volatile and pay no dividend. They closed at $17.16 on 27 November 2026, about half the IPO price, so the certification timetable matters more than the size of the order backlog.",
+    ],
+    sections: [
+      {
+        heading: "Can you buy Beta Technologies stock?",
+        paragraphs: [
+          "You can. Beta Technologies completed its initial public offering in November 2025, selling 29,852,941 shares of Class A common stock at $34.00 a share and raising about $1.01 billion before underwriting discounts. The shares began trading on the New York Stock Exchange on 4 November 2025 under the symbol BETA, and the offering closed the next day. That listing is the whole answer to the question: BETA is an ordinary listed stock, and any brokerage that offers NYSE stocks can buy and sell it during market hours.",
+          "The price has fallen a long way from the IPO. BETA closed at $17.16 on 27 November 2026, roughly half the $34.00 offer price, with a market value of about $3.85 billion. The 52 week range runs from $13.43 to $32.70, so the shares have swung widely in their first year as a public company. That fall does not make the stock cheap or expensive on its own. It only shows that early buyers who paid the IPO price are sitting on a loss, and that the market is still working out what the company is worth.",
+          "One point of confusion is worth clearing up. Before the IPO, Beta Technologies was private, and many older articles and forum posts still describe it that way. Those are out of date. Secondary marketplaces that once listed pre-IPO shares no longer carry it, because there is no need for a private market once a company lists. If a website still offers you private Beta shares, or shows a price from before November 2025, treat it as stale.",
+        ],
+      },
+      {
+        heading: "What Beta Technologies does",
+        paragraphs: [
+          "Beta Technologies is an electric aerospace company based in South Burlington, Vermont, founded in 2017 by Kyle Clark, a pilot and engineer. Its main product is the ALIA family of electric aircraft: the ALIA CTOL, a conventional takeoff fixed wing aircraft also known as the CX300, and the ALIA VTOL, a vertical takeoff version known as the A250. The company also builds the parts around the aircraft, including electric motors, batteries and charging systems sold under the Charge Cube name, and it sells those components to other manufacturers as well.",
+          "The customer list is the strongest part of the story. Beta names UPS, Amazon, United Therapeutics, Air New Zealand and Bristow among its aircraft customers, and the US Air Force and US Army among its defence work. Its commercial aircraft backlog stood at just over $4.0 billion at the end of September 2026, covering 1,040 aircraft in firm and option orders backed by financial commitments, and its components business carried a further $1 billion of backlog. The fleet had flown more than 250,000 nautical miles by the third quarter of 2026.",
+          "Certification is the step that still stands between Beta and regular commercial deliveries. In the third quarter of 2026 the company achieved the first FAA market survey authorisation for an electric vertical takeoff aircraft, which lets it fly prospective customers for demonstration. That is a real milestone, but it is not type certification, and no aircraft has been certified for commercial delivery yet. The company's plan is to certify the conventional takeoff aircraft first, then the vertical takeoff version, with cargo, medical and defence work ahead of passenger flights.",
+        ],
+      },
+      {
+        heading: "How to buy BETA stock, step by step",
+        paragraphs: [
+          "Start with a brokerage account. If you already have one, you can skip this step. If not, open an account with a broker that offers NYSE stocks, fund it by bank transfer, and wait for the money to clear. Most large US brokers, including Fidelity, Schwab and Robinhood, list BETA, and there is no special account type needed. A taxable brokerage account works, and so does an IRA, though the tax treatment differs, so pick the account that fits your own plans.",
+          "Search for the ticker BETA in the broker's app or website and check the company name reads BETA Technologies, Inc. on the NYSE. That check matters because similar tickers exist, and a wrong symbol is an easy mistake. Look at the current quote before you place anything. BETA moves fast, with a beta of about 2.17, which means it has tended to swing roughly twice as much as the wider market, so a price you saw an hour ago may already be out of date.",
+          "Choose how much to buy and what kind of order to place. A market order buys at the best available price right away, while a limit order only buys if the price reaches the level you set. For a volatile stock like BETA, a limit order gives you more control over the price you pay. Decide the amount in dollars or in whole shares. If your broker offers fractional shares, you can invest a set dollar amount, which helps if you want a small position without buying a full share.",
+          "Place the order during market hours, then check the confirmation. The shares should appear in your account once the trade settles, normally the next business day. After that, the work is watching the company rather than the ticker: read the quarterly results, follow the certification news, and check the filings on SEC EDGAR when something material changes. Nothing in this guide is financial advice, and a licensed adviser can help you judge whether a pre-profit aerospace stock fits your position.",
+        ],
+      },
+      {
+        heading: "What the latest results show",
+        paragraphs: [
+          "Beta reported its third quarter 2026 results on 3 November 2026, and they show a business growing fast from a small base while still losing a lot of money. Revenue was $17.7 million, up 98 percent on the same quarter a year earlier and the highest quarterly revenue in the company's history. The net loss was $119.1 million, and adjusted EBITDA, which strips out some non cash items, was a loss of $97.4 million. The company raised its full year 2026 revenue guidance to between $52 million and $57 million.",
+          "The balance between growth and losses is the point to hold in mind. Revenue of $17.7 million in a quarter is real progress for a company that reported $8.9 million a year earlier, and the growth came from component deliveries and charging infrastructure work, not only from aircraft deposits. But a quarterly loss of $119.1 million against that revenue shows how far the company still is from covering its costs. The backlog of just over $4.0 billion is encouraging, yet it is a mix of firm and option orders, and options can be cancelled or delayed, so it is not the same as revenue in the bank.",
+          "Two ownership facts are worth knowing. GE Aerospace invested $300 million in the company in September 2025 and bought further shares in the IPO, and it was named as a cornerstone investor in the prospectus alongside funds managed by BlackRock and AllianceBernstein. Amazon's Climate Pledge Fund holds about 11.75 million shares, roughly a 5.3 percent stake, according to a recent SEC filing. Big backers add credibility, but they do not remove the risks, and their presence is already reflected in the share price.",
+        ],
+      },
+      {
+        heading: "Risks and checks before you buy",
+        paragraphs: [
+          "The main risk is that certification takes longer than planned, or that the aircraft business grows more slowly than the backlog suggests. Beta has not yet delivered a certified aircraft, and the path through FAA certification has no fixed date. Delays would push revenue further out while the company keeps spending heavily on research and development, which ran at $90.5 million in the third quarter of 2026 alone. Any investor should be ready for the shares to stay volatile while that question is open.",
+          "Founder control is a second point to understand. Kyle Clark holds all of the Class B common stock, which carries 40 votes per share against one vote per Class A share, giving him about 62.6 percent of the voting power after the IPO. That means ordinary shareholders have little say in board elections or a change of control. Some investors are comfortable with that in a founder led company, and some are not, but it is a fact to know before you buy rather than after.",
+          "Finally, there is no dividend to fall back on. The prospectus states that the company does not currently expect to pay cash dividends for the foreseeable future, and will use its earnings, when it has any, to fund operations and growth. Returns from BETA, if they come, will have to come from the share price. That makes it a growth bet, not an income holding, and the position size should reflect that.",
+        ],
+        subsections: [
+          {
+            heading: "A short checklist before you buy",
+            paragraphs: [
+              "Confirm the ticker is BETA on the NYSE and the company name is BETA Technologies, Inc. Read the latest quarterly earnings release and the risk factors in the IPO prospectus on SEC EDGAR. Check the current price and the certification news, and decide the position size on the basis that the money could fall sharply or be tied up for years. Keep a note of why you bought it, so you can judge later whether the reasons still hold.",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is Beta Technologies publicly traded?",
+        a: "Yes. Beta Technologies listed on the New York Stock Exchange on 4 November 2025 under the ticker BETA, priced at $34.00 a share in an IPO that raised about $1.01 billion. Before that date the company was private.",
+      },
+      {
+        q: "What is the BETA stock price?",
+        a: "BETA closed at $17.16 on 27 November 2026, down from the $34.00 IPO price. The 52 week range is $13.43 to $32.70. Prices change every trading day, so check a live quote before you buy.",
+      },
+      {
+        q: "Can I buy BETA stock on Fidelity, Schwab or Robinhood?",
+        a: "Yes. BETA is an ordinary NYSE listed stock, so any US brokerage that offers NYSE stocks can buy it, including Fidelity, Schwab and Robinhood. Search for the ticker BETA and check the company name reads BETA Technologies, Inc.",
+      },
+      {
+        q: "Does BETA pay a dividend?",
+        a: "No. The company says in its IPO prospectus that it does not currently expect to pay cash dividends for the foreseeable future, and will use future earnings to fund operations and growth instead.",
+      },
+      {
+        q: "When will Beta's ALIA aircraft be certified?",
+        a: "There is no confirmed certification date in the company's recent filings. The latest milestone is the first FAA market survey authorisation for an electric vertical takeoff aircraft, achieved in the third quarter of 2026. No aircraft has been certified for commercial delivery yet, and the company plans to certify the conventional takeoff version first.",
+      },
+    ],
+    sources: [
+      { label: "SEC EDGAR: BETA Technologies IPO prospectus (424B4), 3 November 2025", url: "https://www.sec.gov/Archives/edgar/data/1784570/000119312525265029/d89594d424b4.htm" },
+      { label: "SEC EDGAR: BETA Technologies third quarter 2026 earnings release, 3 November 2026", url: "https://www.sec.gov/Archives/edgar/data/1784570/000162828026069120/q32026earningsrelease.htm" },
+      { label: "BETA Technologies: company site", url: "https://beta.team/" },
+      { label: "Finnhub: BETA Technologies market data, 27 November 2026 close", url: "https://finnhub.io/?q=%22BETA%22" },
+      { label: "The Motley Fool: How to Buy Beta Technologies Stock (BETA) in 2026", url: "https://www.fool.com/investing/how-to-invest/stocks/how-to-invest-in-beta-technologies-stock/" },
+    ],
+    status: "published",
   }
 ];
 

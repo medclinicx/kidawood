@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Storeroom shelves with labelled bins of spare parts, a gear and a reorder checklist</title>
+  <desc id="d">Two shelves holding labelled parts bins and a gear, a wall chart showing a reorder point, and a clipboard with a checklist.</desc>
+  <rect width="1200" height="675" fill="#f2f7f5"/>
+  <rect x="90" y="580" width="1020" height="14" fill="#0f2a4a"/>
+  <text x="600" y="110" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#0f2a4a" text-anchor="middle">The right part on the shelf, before the machine stops</text>
+  <g fill="#ffffff" stroke="#0f2a4a" stroke-width="4">
+    <rect x="110" y="180" width="560" height="16" rx="4"/>
+    <rect x="110" y="390" width="560" height="16" rx="4"/>
+  </g>
+  <g stroke="#0f2a4a" stroke-width="4">
+    <rect x="130" y="110" width="110" height="70" rx="8" fill="#ffffff"/>
+    <rect x="270" y="110" width="110" height="70" rx="8" fill="#ffffff"/>
+    <rect x="410" y="110" width="110" height="70" rx="8" fill="#e8a13a"/>
+    <rect x="130" y="430" width="110" height="140" rx="8" fill="#ffffff"/>
+    <rect x="270" y="450" width="110" height="120" rx="8" fill="#ffffff"/>
+    <rect x="410" y="430" width="110" height="140" rx="8" fill="#ffffff"/>
+    <rect x="540" y="450" width="110" height="120" rx="8" fill="#e8a13a"/>
+  </g>
+  <g fill="#0e7a5f">
+    <rect x="150" y="130" width="70" height="12" rx="4"/>
+    <rect x="290" y="130" width="70" height="12" rx="4"/>
+    <rect x="150" y="460" width="70" height="12" rx="4"/>
+    <rect x="290" y="480" width="70" height="12" rx="4"/>
+    <rect x="430" y="460" width="70" height="12" rx="4"/>
+  </g>
+  <g fill="#0f2a4a">
+    <circle cx="610" cy="150" r="52" fill="#0e7a5f"/>
+    <circle cx="610" cy="150" r="20" fill="#f2f7f5"/>
+  </g>
+  <g stroke="#0f2a4a" stroke-width="6">
+    <line x1="610" y1="86" x2="610" y2="110"/>
+    <line x1="610" y1="190" x2="610" y2="214"/>
+    <line x1="546" y1="150" x2="570" y2="150"/>
+    <line x1="650" y1="150" x2="674" y2="150"/>
+    <line x1="565" y1="105" x2="582" y2="122"/>
+    <line x1="638" y1="178" x2="655" y2="195"/>
+    <line x1="655" y1="105" x2="638" y2="122"/>
+    <line x1="582" y1="178" x2="565" y2="195"/>
+  </g>
+  <g>
+    <rect x="760" y="120" width="330" height="450" rx="10" fill="#ffffff" stroke="#0f2a4a" stroke-width="4"/>
+    <rect x="760" y="120" width="330" height="56" rx="10" fill="#0f2a4a"/>
+    <text x="925" y="156" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">Reorder checklist</text>
+    <g font-family="Arial, sans-serif" font-size="22" fill="#0f2a4a">
+      <text x="790" y="230">Usage, last 12 months</text>
+      <text x="790" y="290">Real lead time in days</text>
+      <text x="790" y="350">Criticality class A, B or C</text>
+      <text x="790" y="410">Reorder point on the bin</text>
+      <text x="790" y="470">Count checked this month</text>
+    </g>
+    <g stroke="#0e7a5f" stroke-width="5" fill="none">
+      <polyline points="1040,218 1052,232 1072,206"/>
+      <polyline points="1040,278 1052,292 1072,266"/>
+      <polyline points="1040,338 1052,352 1072,326"/>
+    </g>
+  </g>
+</svg>

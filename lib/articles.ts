@@ -1668,6 +1668,124 @@ export const ARTICLES: Article[] = [
       { label: "The Motley Fool: How to Buy Beta Technologies Stock (BETA) in 2026", url: "https://www.fool.com/investing/how-to-invest/stocks/how-to-invest-in-beta-technologies-stock/" },
     ],
     status: "published",
+  },
+  {
+    slug: "spare-parts-stock-management",
+    title: "Spare Parts Stock Management: Reorder Points, Critical Spares and a System That Works",
+    excerpt:
+      "Spare parts stock management keeps the right parts on hand without tying up cash in shelves of parts nobody uses. Here is a practical system for it.",
+    category: "stock-management",
+    primaryKeyword: "spare parts stock management",
+    secondaryKeywords: ["spare parts inventory management", "spare parts reorder point", "critical spare parts", "spare parts inventory"],
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readingMinutes: 8,
+    image: "/images/spare-parts-stock-management.svg",
+    imageAlt:
+      "Storeroom shelves with labelled bins of spare parts, a gear, and a clipboard with a reorder checklist",
+    intro:
+      "Spare parts stock management is the work of keeping replacement parts on hand so a broken machine can be fixed fast, without filling shelves with parts that may never be used. It differs from ordinary inventory because demand is driven by breakdowns, which arrive without warning, and because a single missing part can stop a whole line. This guide explains how to sort parts by criticality, set reorder points from real usage and lead times, and run a storeroom whose counts you can trust.",
+    takeaways: [
+      "Spare parts demand is driven by breakdowns, so it is erratic. Planning has to rest on part criticality, usage history and lead time, not on sales forecasts.",
+      "Sort parts with ABC analysis. A small share of parts, roughly 10 to 20 percent of items, usually holds 70 to 80 percent of the value, and those deserve the closest attention.",
+      "A reorder point is average daily usage multiplied by lead time in days, plus safety stock. Order when the shelf count reaches that number, not when the bin is empty.",
+      "Critical spares for equipment that would stop production need stocking even if rarely used, while cheap consumables can run on a simple two-bin system.",
+    ],
+    sections: [
+      {
+        heading: "What spare parts stock management covers",
+        paragraphs: [
+          "Spare parts inventory is the stock of replacement components kept to maintain, repair or restore equipment. It usually sits inside maintenance, repair and operations inventory. Typical items are bearings, gears and motors, drives, sensors and switches, lubricants and filters, and specialised tools such as pullers, jigs and diagnostic equipment.",
+          "It differs from ordinary inventory in one basic way. Finished goods are stocked against orders and production schedules, while spare parts are stocked in anticipation of failures and maintenance needs. Demand is therefore erratic: a part can sit for months and then be needed urgently. A storeroom can hold thousands of stock keeping units, from cheap fasteners to specialist components with long lead times.",
+          "Some parts also need special storage. Electronics may need humidity control, and elastomers can deteriorate on the shelf, so a part that looks fine when picked can fail when fitted. A missing part can turn a two hour repair into a two day shutdown.",
+        ],
+      },
+      {
+        heading: "The cost of getting the balance wrong",
+        paragraphs: [
+          "Keep too little and the cost runs well past the price of the part. A line stopped while it waits for a forty dollar seal can lose thousands of dollars an hour in output. Rush orders commonly cost three to five times the standard price, and a crew standing by is paid time with no productive output. Siemens puts the cost of unplanned downtime at the largest companies at an estimated 1.4 trillion dollars a year, roughly 11 percent of revenue.",
+          "Keep too much and the cost is quieter but just as real. Capital tied up in inventory typically costs 20 to 30 percent of its value each year once financing, storage, insurance and obsolescence are counted. Parts held for ageing equipment that gets replaced become a complete write off.",
+          "The aim is not to have every part available at all times. That would take unlimited capital and storage. It is to match stock levels to failure risk, criticality and lead times, so the right parts are there when needed and the rest stay lean.",
+        ],
+      },
+      {
+        heading: "Sort parts by criticality before setting any numbers",
+        paragraphs: [
+          "ABC analysis is the usual starting point. It segments inventory by usage value so effort goes where it matters most. A items are roughly 10 to 20 percent of stock keeping units but hold 70 to 80 percent of total value, so they get tight reorder points and cycle counts every month or quarter. B items get standard practice. C items, the remaining 50 to 60 percent of units and only 5 to 10 percent of value, are usually cheap consumables, and a simple two-bin system is enough for them.",
+          "Criticality is about the impact of a failure, not the price of the part. A cheap seal that stops a line outranks an expensive component with a short lead time and a ready substitute. Critical spares for single point of failure equipment should be stocked regardless of how rarely they are used: the carrying cost of one spare motor on a shelf is small beside a three week wait for an emergency replacement.",
+          "None of this works without clean part records. Inconsistent naming is often why a business ends up with three records for the same bearing, each ordered from a different supplier at a different price. Standardised names, one record per part, and a bill of materials linking each asset to its components are the groundwork. Our guide to barcode stock management software covers how scanning and labelling keep those records honest at the point of use.",
+        ],
+        subsections: [
+          {
+            heading: "A quick way to start ABC sorting",
+            paragraphs: [
+              "Pull twelve months of usage value for each part and rank the list from highest to lowest. The top group, down to about 70 to 80 percent of total value, becomes class A. The next group, down to about 90 to 95 percent, becomes class B, and the rest is class C. Then add a criticality flag: any part whose absence would stop production moves up a class, whatever its usage value says. Review the ranking every quarter.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Setting reorder points and safety stock",
+        paragraphs: [
+          "A reorder point is one number per part. When the count on the shelf drops to it, you order. The formula is average daily usage multiplied by lead time in days, plus safety stock. Take a bearing used 1.5 times a day on average, with a 10 day lead time and a safety stock of 5 units. The reorder point is 1.5 times 10, plus 5, which is 20 units. Base the number on real usage over the last six to twelve months, and review it every quarter.",
+          "Safety stock is the buffer against two kinds of uncertainty: using parts faster than average, and a supplier delivering late. A simple way to set it is maximum demand during the lead time minus average demand during the lead time. A statistical version uses a service level factor, the standard deviation of demand and the square root of lead time. The common factors are 1.28 for 90 percent, 1.65 for 95 percent and 2.05 for 98 percent.",
+          "Use the real lead time, meaning the days from order to the part on your shelf, not the number the supplier quotes. Long or variable lead times point to more safety stock, so track supplier delivery times and how often deliveries run late. If a supplier is often late, use the late number in the formula.",
+        ],
+        subsections: [
+          {
+            heading: "A short checklist before you set a reorder point",
+            paragraphs: [
+              "Know how many of the part you use each month, over the last six to twelve months. Know the real lead time in days. Know the criticality class, A, B or C. Write the reorder point on the bin label, so anyone pulling the last parts knows to raise it. Count the shelf on a schedule.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Running the storeroom so the count stays true",
+        paragraphs: [
+          "The best inventory data is worthless if technicians cannot find parts quickly, or if the count on the system and the count on the shelf drift apart. Unrestricted storeroom access leads to phantom inventory, parts that should be in stock according to the records but are not actually on the shelf. Limit access to authorised people, log transactions with barcode or RFID scanning, and run small cycle counts on a schedule.",
+          "Physical organisation matters as much as the software. Every storage location should have a unique location code, and every bin should carry a barcode or QR code. For low value consumables, a two-bin system removes the admin burden: when the first bin is empty, move to the second bin and place a reorder. For scheduled preventive maintenance, pre-assembling kits of the parts each job needs stops shortages being discovered halfway through a job.",
+          "The strongest habit is connecting parts consumption directly to work orders. When a technician closes a job and records the parts used, the inventory count should update at once, and the usage history should build from real jobs rather than guesses. Track fill rate, stockout frequency, inventory turnover and write offs for obsolete parts to judge whether the system is working.",
+        ],
+      },
+      {
+        heading: "When spreadsheets stop being enough",
+        paragraphs: [
+          "Many small operations start with spreadsheets and periodic manual counts, and for a small crew that can be enough. The signs that it is time to move on are clear: the number of stock keeping units is unwieldy, stockouts or tracking errors keep happening, staff struggle to locate parts, or obsolete parts keep accumulating.",
+          "A dedicated system adds real time visibility across locations, automated replenishment based on reorder points, cycle counting, and lot and serial tracking. Some link inventory to predictive maintenance, flagging a component that is likely to fail so the team can confirm the replacement is in stock before scheduling the repair.",
+          "Start from the problems you actually have rather than the longest feature list. Ask each seller how reorder points, bills of materials and work order integration work in their product, and how cycle counting is handled. Our guides to accounting and stock management software and to pharmacy and grocery stock management software show what to look for in each setting.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is spare parts stock management?",
+        a: "It is the tracking, storing and replenishing of replacement components kept to maintain, repair or restore equipment. It covers deciding which parts to hold, how many of each, where they are stored and when to reorder, so a breakdown can be fixed fast without tying up cash in unused parts.",
+      },
+      {
+        q: "How do you calculate a reorder point for a spare part?",
+        a: "Multiply average daily usage by the lead time in days, then add safety stock. A bearing used 1.5 times a day with a 10 day lead time and a safety stock of 5 units has a reorder point of 20 units. Order when the shelf count reaches that number, and base usage and lead time on real records from the last six to twelve months.",
+      },
+      {
+        q: "What is ABC analysis for spare parts?",
+        a: "It segments parts by usage value so effort goes where it matters most. A items are roughly 10 to 20 percent of parts but hold 70 to 80 percent of value, and they get the closest management. B items get standard practice, and C items, the cheap consumables that make up most of the list, run on simple rules such as a two-bin system.",
+      },
+      {
+        q: "How often should spare parts stock be counted?",
+        a: "Regularly, often monthly or quarterly, and more frequently for critical or fast-moving parts. Small cycle counts on a schedule work better than one large annual stocktake, because they keep records aligned with the shelf and catch errors while they are still small.",
+      },
+      {
+        q: "When should a business move from spreadsheets to inventory software?",
+        a: "When the number of parts becomes unwieldy, stockouts or tracking errors keep happening, staff struggle to locate parts, or obsolete parts keep building up. Software earns its keep with real-time visibility, automated replenishment from reorder points, and usage recorded against work orders.",
+      },
+    ],
+    sources: [
+      { label: "NetSuite: What Is Spare Parts Inventory Management?", url: "https://www.netsuite.com/portal/resource/articles/inventory-management/spare-parts-inventory.shtml" },
+      { label: "FacilityLane: Spare Parts Inventory Management, Reducing Stockouts Without Overstocking", url: "https://www.facilitylane.com/resources/blog/spare-parts-inventory-management/" },
+      { label: "Oxmaint: Spare Parts Inventory Management for Manufacturing (Guide)", url: "https://oxmaint.com//industries/manufacturing-plant/spare-parts-inventory-management-manufacturing-guide" },
+      { label: "vMaint: Spare parts reorder point and min/max", url: "https://vmaint.com/blog/spare-parts-reorder-point" },
+    ],
+    status: "published",
   }
 ];
 

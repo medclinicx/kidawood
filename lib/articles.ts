@@ -1786,6 +1786,112 @@ export const ARTICLES: Article[] = [
       { label: "vMaint: Spare parts reorder point and min/max", url: "https://vmaint.com/blog/spare-parts-reorder-point" },
     ],
     status: "published",
+  },
+  {
+    slug: "how-to-buy-hgraf-stock",
+    title: "How to Buy HGRAF Stock: HydroGraph Clean Power on the OTCQB and What to Check First",
+    excerpt:
+      "HGRAF is HydroGraph Clean Power on the OTCQB Venture Market. Here is how to buy it through a brokerage, and what to check first.",
+    category: "stocks",
+    primaryKeyword: "how to buy hgraf stock",
+    secondaryKeywords: ["hgraf stock", "HGRAF stock price", "HydroGraph Clean Power stock", "buy HGRAF stock"],
+    publishedAt: "2026-12-02",
+    updatedAt: "2026-12-02",
+    readingMinutes: 8,
+    image: "/images/how-to-buy-hgraf-stock.svg",
+    imageAlt:
+      "Simple illustration of a hexagonal graphene structure above a rising chart line, with the letters HGRAF",
+    intro:
+      "Yes, you can buy HGRAF stock. It is the US over-the-counter listing of HydroGraph Clean Power Inc., a Canadian company that makes graphene, and it trades on the OTCQB Venture Market under the ticker HGRAF. You buy it through a brokerage that offers OTC trading, which rules out some popular apps, and this guide covers the buying steps, the fees and the checks worth running first.",
+    takeaways: [
+      "HGRAF is HydroGraph Clean Power on the OTCQB Venture Market. Its home listing is HG on the Canadian Securities Exchange, and it is not listed on the NYSE or Nasdaq.",
+      "You need a broker that offers OTC trading, such as Fidelity, Schwab, E*TRADE or Interactive Brokers. Robinhood does not support OTC stocks, so HGRAF cannot be bought there.",
+      "The company makes ultra-pure graphene with a patented explosion synthesis process, and it is scaling up production with new Hyperion reactors and a planned Texas facility.",
+      "The shares are volatile and the company is still loss making, with no dividend. HGRAF closed at $2.88 on 30 November 2026, and fees and wide spreads can add to the cost of an OTC trade.",
+    ],
+    sections: [
+      {
+        heading: "Can you buy HGRAF stock?",
+        paragraphs: [
+          "You can. HGRAF is the ticker for HydroGraph Clean Power Inc. on the OTCQB Venture Market, the middle tier of the US over-the-counter market. Its home listing is on the Canadian Securities Exchange under the ticker HG, and it also trades in Frankfurt under M98. It is not listed on the NYSE or Nasdaq, so it trades through a network of broker-dealers rather than on a central exchange.",
+          "The price has moved a long way in 2026. HGRAF closed at $2.88 on 30 November 2026, after closing at $3.00 on 27 November, and market data shows the shares traded as high as $11.34 in March 2026. That range is normal for a small OTC stock, and it is a warning as much as a fact: a price you saw yesterday may already be out of date, so check a live quote before you place an order.",
+          "One point of confusion is worth clearing up. Search results often show the Canadian ticker HG and the US ticker HGRAF side by side, with prices in different currencies. HG trades in Canadian dollars on the CSE, while HGRAF trades in US dollars over the counter. They represent the same company, but they are separate listings, so make sure you are looking at the one your broker can trade.",
+        ],
+      },
+      {
+        heading: "What HydroGraph Clean Power does",
+        paragraphs: [
+          "HydroGraph makes graphene, a single layer of carbon atoms arranged in a hexagonal lattice, prized for its strength, conductivity and light weight. Its patented explosion synthesis process produces what the company calls pristine graphene, and its Hyperion reactors are the production units. The company says the process uses little energy and produces no waste, and it sells its Fractal Graphene under the FGA-1 name.",
+          "The customer story is industrial. Graphene goes into coatings, composites and resins, concrete and cement, elastomers, lubricants, energy storage, printed electronics and thermoplastics. HydroGraph lists aerospace, defence, biosensors and data centres among its target industries, and it has signed technical work with large manufacturers, including a February 2025 collaboration with a major synthetic fibre maker and a March 2026 letter of intent with Sparc Technologies on protective coatings.",
+          "HydroGraph is certified as a Verified Graphene Producer by the Advanced Carbons Council, which inspects production facilities and checks production methods and quality control. The company says it is the only certified graphene producer in the Americas. Its head office is in Austin, Texas, and it is planning a new production facility in Texas, which would put manufacturing closer to its US customers.",
+        ],
+      },
+      {
+        heading: "How to buy HGRAF stock, step by step",
+        paragraphs: [
+          "Start with a brokerage account that offers OTC trading. Fidelity, Schwab, E*TRADE and Interactive Brokers all offer OTCQB stocks. Check the broker's fee schedule before you open the account, because OTC trades are not always free even where listed stocks are. Fidelity charges $0 commission on most OTC trades online, while Schwab and E*TRADE charge $6.95 per online OTC trade under their current pricing guides, with E*TRADE cutting that to $4.95 for accounts placing 30 or more trades a quarter. Interactive Brokers charges per share. Fees change, so confirm the current figure on the broker's own pricing page.",
+          "Fund the account by bank transfer and wait for the money to clear. Then search for the ticker HGRAF and check that the company name reads HydroGraph Clean Power Inc. and the market reads OTCQB. That check matters because the Canadian listing uses the ticker HG, and a search for the company name can show both listings at once.",
+          "Choose the size of the order and the order type. A market order buys at the best available price right away, while a limit order only buys if the price reaches the level you set. For an OTC stock, a limit order is usually the safer choice: trading can be thin, and the gap between the buying and selling price can be wide, so a market order can fill at a worse price than the one on screen. Decide the amount in dollars or whole shares. Fractional shares are generally not available for OTC stocks, so you will be buying whole shares.",
+          "Place the order during market hours, then check the confirmation. The shares should appear in your account once the trade settles, normally the next business day. After that, follow the company rather than the ticker: read its news releases, check the filings on SEDAR+ for the Canadian disclosure, and watch the production milestones. Nothing in this guide is financial advice, and a licensed adviser can help you judge whether a pre-profit OTC stock fits your position.",
+        ],
+      },
+      {
+        heading: "What the latest news shows",
+        paragraphs: [
+          "In August 2026 HydroGraph raised fresh capital through a bought deal offering that was upsized on strong demand, from C$50 million to C$61.2 million. The underwriter, Canaccord Genuity, agreed to buy 9,000,000 units at C$6.80 each, with each unit made up of one common share and half a warrant exercisable at C$8.16 for 60 months. The company said the money would go to business development, expanding its American facilities, working capital and general corporate purposes. The offering was expected to close on or about 25 August 2026.",
+          "Production is scaling up. In January 2026 the company started building two more Hyperion reactors, each expected to produce about 10 tons a year of its FGA-1 graphene. In April 2025 it signed a strategic relationship with a North American industrial gas supplier and started planning a new production facility in Texas under a letter of intent. In March 2026 it signed a letter of intent with Sparc Technologies to test its Fractal Graphene in ecosparc additives for protective coatings.",
+          "The financial picture is still early stage. The company reported an annual loss per share of $0.031 for the financial year ended 30 September 2025, and it pays no dividend, so any return has to come from the share price. Revenue grew sharply in the latest reported quarter, but from a small base, and the business is not yet profitable. The capital raise and the new reactors show the plan is to grow into the demand, not to harvest profits yet.",
+        ],
+      },
+      {
+        heading: "Risks and checks before you buy",
+        paragraphs: [
+          "The main risk is the OTC market itself. HGRAF trades through dealers rather than on an exchange, so liquidity can be thin and the spread between the bid and the ask can be wide. A small order can move the price, and selling in a hurry can mean accepting a lower price than the last trade suggests. Check the bid-ask spread and recent volume before you place an order, and use a limit order.",
+          "Dilution is a second point. The August 2026 offering added 9,000,000 shares plus warrants, and a growing company that needs capital may raise again. Each new issue spreads future earnings across more shares. That is normal for a company at this stage, but it is worth knowing that your percentage of the company can shrink even if the business grows.",
+          "Then there is the business risk. Graphene has been promised as a wonder material for years, and turning laboratory performance into steady commercial orders has been slow across the whole industry. HydroGraph has real production and real customers testing its material, but it is still loss making, and the timetable for large-scale orders is uncertain. That uncertainty is a large part of why the shares have swung so widely in 2026.",
+          "Finally, there is no dividend to fall back on. The company pays none, and it is not likely to start while it is still investing in production capacity. Returns from HGRAF, if they come, will have to come from the share price. That makes it a growth bet, not an income holding, and the position size should reflect that. Our guide to buying Beta Technologies stock covers a similar question for a young listed company, and the checks there apply here too: read the filings, follow the milestones, and size the position for a stock that can fall sharply.",
+        ],
+        subsections: [
+          {
+            heading: "A short checklist before you buy",
+            paragraphs: [
+              "Confirm the ticker is HGRAF on the OTCQB and the company name is HydroGraph Clean Power Inc. Check that your broker offers OTC trading and what it charges per trade. Read the latest news releases and the offering documents on SEDAR+. Check the current price, the bid-ask spread and recent volume, and decide the position size on the basis that the money could fall sharply or be tied up for years. Keep a note of why you bought it, so you can judge later whether the reasons still hold.",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is HGRAF publicly traded?",
+        a: "Yes. HGRAF trades on the OTCQB Venture Market in the United States. Its home listing is HG on the Canadian Securities Exchange, and it also trades in Frankfurt under M98. It is not listed on the NYSE or Nasdaq.",
+      },
+      {
+        q: "What is the HGRAF stock price?",
+        a: "HGRAF closed at $2.88 on 30 November 2026, after closing at $3.00 on 27 November. The shares traded as high as $11.34 in March 2026. Prices change every trading day, so check a live quote before you buy.",
+      },
+      {
+        q: "Can I buy HGRAF stock on Robinhood?",
+        a: "No. Robinhood does not support over-the-counter stocks, and HGRAF trades on the OTCQB. You need a broker that offers OTC trading, such as Fidelity, Schwab, E*TRADE or Interactive Brokers.",
+      },
+      {
+        q: "Does HGRAF pay a dividend?",
+        a: "No. HydroGraph Clean Power is still loss making and pays no dividend. Any return from HGRAF would have to come from the share price.",
+      },
+      {
+        q: "What does HydroGraph Clean Power do?",
+        a: "It makes ultra-pure graphene using a patented explosion synthesis process, produced in its Hyperion reactors. Its graphene is used in coatings, composites, concrete, elastomers, lubricants, energy storage and printed electronics, and the company is certified as a Verified Graphene Producer by the Advanced Carbons Council.",
+      },
+    ],
+    sources: [
+      { label: "HydroGraph Clean Power: company site", url: "https://hydrograph.com/" },
+      { label: "GlobeNewswire: HydroGraph announces upsize of bought deal offering, 18 August 2026", url: "https://marketwirenews.com/stock/hgraf/news/hydrograph-announces-upsize-of-previously-announced--6028789375224344.html" },
+      { label: "GlobeNewswire: HydroGraph strategic relationship and new Texas facility, 30 April 2025", url: "https://marketwirenews.com/stock/hgraf/news/hydrograph-announces-strategic-relationship-and-new--7203889955278841.html" },
+      { label: "Finnhub: HGRAF market data, November 2026 closes", url: "https://finnhub.io/?q=%22HGRAF%22" },
+      { label: "Robinhood: Why can't I buy or sell some stocks?", url: "https://robinhood.com/us/en/support/articles/why-no-buy-or-sell/" },
+      { label: "FedLaws: Where can I trade OTC stocks, brokers, fees and tiers", url: "https://fedlaws.org/where-can-i-trade-otc-stocks-brokers-fees-and-tiers/" },
+    ],
+    status: "published",
   }
 ];
 

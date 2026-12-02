@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">How to buy HGRAF stock: a graphene hexagon above a rising chart</title>
+  <desc id="d">A simple hexagonal graphene lattice above a rising chart line, with the letters HGRAF, on a pale blue background.</desc>
+  <rect width="1200" height="675" fill="#eef3f8"/>
+  <circle cx="600" cy="300" r="210" fill="#ffffff" stroke="#0f2a4a" stroke-width="6"/>
+  <g stroke="#0f2a4a" stroke-width="5" fill="#ffffff">
+    <polygon points="600,190 695,245 695,355 600,410 505,355 505,245"/>
+    <polygon points="600,245 652,275 652,335 600,365 548,335 548,275"/>
+  </g>
+  <circle cx="600" cy="190" r="10" fill="#0e7a5f"/>
+  <circle cx="695" cy="245" r="10" fill="#0e7a5f"/>
+  <circle cx="695" cy="355" r="10" fill="#0e7a5f"/>
+  <circle cx="600" cy="410" r="10" fill="#0e7a5f"/>
+  <circle cx="505" cy="355" r="10" fill="#0e7a5f"/>
+  <circle cx="505" cy="245" r="10" fill="#0e7a5f"/>
+  <polyline points="470,520 540,480 600,500 670,450 730,465" fill="none" stroke="#0e7a5f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="730" cy="465" r="7" fill="#0e7a5f"/>
+  <text x="600" y="610" font-family="Arial, sans-serif" font-size="44" font-weight="bold" fill="#0f2a4a" text-anchor="middle">HydroGraph Clean Power: OTCQB: HGRAF</text>
+</svg>

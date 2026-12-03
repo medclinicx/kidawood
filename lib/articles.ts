@@ -1892,6 +1892,118 @@ export const ARTICLES: Article[] = [
       { label: "FedLaws: Where can I trade OTC stocks, brokers, fees and tiers", url: "https://fedlaws.org/where-can-i-trade-otc-stocks-brokers-fees-and-tiers/" },
     ],
     status: "published",
+  },
+  {
+    slug: "sage-stock-management",
+    title: "Sage Stock Management: What Sage 50, Sage 200 and Sage Accounting Do With Stock",
+    excerpt:
+      "Sage stock management depends on which Sage product you run. Here is what Sage 50, Sage 200 and Sage Accounting each do with stock, and where each one stops.",
+    category: "stock-management",
+    primaryKeyword: "sage stock management",
+    secondaryKeywords: ["sage stock control", "sage 50 stock management", "sage 200 inventory management", "sage accounting stock"],
+    publishedAt: "2026-12-03",
+    updatedAt: "2026-12-03",
+    readingMinutes: 8,
+    image: "/images/sage-stock-management.svg",
+    imageAlt:
+      "Warehouse shelves with labelled stock bins, a clipboard showing stock levels and a reorder point",
+    intro:
+      "Sage stock management is not one feature in one product. Sage is a family of accounting and business systems, and the stock features change a lot between them. Sage Accounting keeps simple stock records, Sage 50 Accounts adds reorder levels and a simple bill of materials, and Sage 200 adds warehouses, bins, picking lists and batch and serial tracking. This guide explains what each product does with stock, how they differ, and when the answer is to look outside Sage altogether.",
+    takeaways: [
+      "Sage is a family of products, not one system. Stock control ranges from simple records in Sage Accounting to multi-warehouse control in Sage 200.",
+      "Sage 50 Accounts tracks stock levels, reorder levels and a simple bill of materials in one location. It has no warehouses, bins or batch and serial numbers.",
+      "Sage 200 adds warehouses and bins, picking lists, back-to-back ordering and three costing methods. Batch and serial tracking need the Professional edition.",
+      "None of the three is a warehouse management system. If you need barcode scanning on the warehouse floor or advanced picking, you will need an add-on or a dedicated system.",
+    ],
+    sections: [
+      {
+        heading: "What people mean by Sage stock management",
+        paragraphs: [
+          "Sage is a name, not a product. The company sells several accounting and business systems, and each one handles stock differently. Sage Accounting is the lighter cloud product for small businesses. Sage 50 Accounts is the desktop accounting package with cloud-connected features, aimed at small businesses with an in-house bookkeeper. Sage 200 is the mid-market system for growing businesses that need more than bookkeeping, and it is sold mainly in the UK and Ireland. In the United States the mid-market option is Sage 100, and Sage X3 sits above that for larger enterprises.",
+          "That matters because a search for sage stock management can mean almost any of these. The stock features sit inside an accounting product in Sage Accounting and Sage 50, and inside a wider business management system in Sage 200, where stock control is tied into sales orders and purchase orders. None of the three is a warehouse management system, and none of them is built for running a large warehouse floor on its own.",
+          "Product names also differ by country. Sage 50 in the UK is Sage 50 Accounts, while the US product carries the name Sage 50 Accounting and has its own editions. Prices, plans and exact features vary by country too, so this guide sticks to the features Sage documents on its own help pages and product pages, and it says where a feature belongs to one edition rather than the whole range.",
+        ],
+      },
+      {
+        heading: "Sage 50 Accounts: stock control for a small business",
+        paragraphs: [
+          "Sage 50 Accounts tracks stock through the product record. Each product shows the quantity in stock, the free stock available to sell, the quantity allocated to sales orders and the quantity on order from suppliers. Stock moves in through purchase orders and manual adjustments, and out through sales invoices, sales orders and adjustments out. Adjustments use the first-in-first-out rule, so the oldest stock is treated as used first.",
+          "Reorder levels are the main control. Set a reorder level on a product record and, when the quantity in stock falls below it, the product appears in the shortfall window, which lists everything that needs ordering. The Professional edition adds purchase order and sales order processing, so stock can be allocated to a customer order and reserved for it, and purchase orders can be raised from the shortfall list. A simple bill of materials is included, for products built from other stock items, and the product record carries a barcode field with barcode label printing.",
+          "The limits are clear. Sage 50 keeps stock in one location only: the product record has a single free-text location field, so there are no warehouses or bins, and no batch or serial numbers. There are no picking lists, so warehouse staff work from the sales order itself, and there is no back-to-back ordering, because the sales and purchase ledgers do not link. For a small business holding stock in one place, that is usually enough. For a business with two sites or a warehouse that needs picking routes, it is not.",
+        ],
+      },
+      {
+        heading: "Sage 200: warehouses, bins and full order control",
+        paragraphs: [
+          "Sage 200 is where stock control becomes a proper part of the system. Stock is held in warehouses and bins: a warehouse is a whole location, such as a building, and a bin is an area inside it, such as a bay, shelf or aisle. A Home warehouse is created by default, so a business that does not need multiple locations can ignore the feature, but a business with several sites can track actual and free stock quantities at each location, set reorder levels per location, and print stocktake sheets by warehouse or by bin.",
+          "Stock control in Sage 200 is fully integrated with invoicing, sales orders and purchase orders, so stock levels update at each stage of a sale or a purchase. Entering a sales order allocates free stock to it, which reserves the items so they cannot be promised to another order, and printing a picking list shows warehouse staff the location and bin of each item to collect. Despatching the order reduces the stock level. On the buying side, goods received updates the stock level at the warehouse on the order, and Sage 200 can raise a purchase order automatically from a sales order, which is back-to-back ordering.",
+          "The Professional edition adds batch and serial numbers, so individual batches and serialised items can be traced to the customer they were sold to. Costing is a choice rather than a fixed rule: Sage 200 offers first-in-first-out, standard costing at a fixed cost price, and average costing, and all items in a product group must use the same costing method. Product groups also carry shared settings, so grouping products well at the start matters, because it is hard to change later. The trade-off is complexity and cost: Sage 200 is a bigger system to set up and run than Sage 50, and its pricing is quoted per business rather than published as a flat monthly figure.",
+        ],
+      },
+      {
+        heading: "Sage Accounting and the lighter end",
+        paragraphs: [
+          "Sage Accounting is the cloud product for the smallest businesses, and its stock features are the simplest of the three. Stock records are available on the Plus plan, where they hold cost and selling prices, quantities in stock and a reorder level and reorder quantity for each item. Levels update from sales and purchase invoices, and the product reports on sales, profit, movements and stock value.",
+          "There is no stocktake screen in Sage Accounting, and counts are entered as stock adjustments. There is no bill of materials, no multiple locations and no batch or serial tracking. That is fine for a business that sells a short list of products and wants its stock value in the accounts without running a separate inventory system. It is not enough for a business that assembles products, stores stock in more than one place or needs to trace batches.",
+          "The step up from Sage Accounting is usually Sage 50 rather than Sage 200. Sage 50 adds the reorder shortfall list, the simple bill of materials and, in the Professional edition, purchase and sales order processing. The step from Sage 50 to Sage 200 is the bigger one, and it is driven by location and traceability needs: more than one warehouse, picking lists, batch and serial numbers, and deeper reporting.",
+        ],
+      },
+      {
+        heading: "How the three products compare",
+        paragraphs: [
+          "The table below sums up the stock features of each product, based on Sage's own help pages and product documentation. Prices are left out on purpose: Sage prices by plan and by country, and they change with introductory offers, so the figure on a pricing page today may not be the figure next quarter. Check Sage's own pricing page for the plan you are considering.",
+          "One pattern runs through the table. Each step up the range adds locations and traceability, and each step adds work. A business that buys Sage 200 for a stock list Sage 50 could have handled will spend more time setting up product groups, warehouses and costing methods than it saves. A business that stays on Sage 50 while its warehouse grows will spend the same time working around the missing features with spreadsheets.",
+          "Add-ons fill some of the gaps. Sage lists third-party products in its marketplace that extend stock control, such as manufacturing modules that add batch and serial tracking to Sage 50, and order management tools that keep stock levels in step across online stores and Sage 50. Those can be cheaper than moving to Sage 200, but they add another supplier and another integration to look after. Our guides to barcode stock management software and to accounting and stock management software cover the wider choice, including dedicated inventory systems that sit beside an accounting package rather than inside it.",
+        ],
+        subsections: [
+          {
+            heading: "Sage stock control compared",
+            paragraphs: [
+              "Sage Accounting on the Plus plan keeps stock item records with cost and selling prices, and a reorder level and reorder quantity on each item. It has no stocktake screen, no bill of materials, no multiple locations and no batch or serial numbers. Sage 50 Accounts tracks stock levels with in stock, free stock, allocated and on order quantities, a reorder level with a shortfall list, and a simple bill of materials. It has one location per product, a barcode field with label printing, and a stocktake option. Sage 200 Standard adds warehouses and bins, minimum, maximum and reorder levels per location, stocktake sheets by warehouse or bin, picking lists and back-to-back ordering. Sage 200 Professional adds batch and serial numbers and more than one supplier per stock item.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Setting stock up well in Sage",
+        paragraphs: [
+          "The features matter less than the setup. Sage 200's own help pages list the decisions to make before entering any stock: which costing method to use, how to group products, whether more than one location is needed, and whether purchase order processing will be used. Those choices are hard to change once stock is moving, so they deserve an afternoon of thought rather than a quick guess. The same applies on a smaller scale in Sage 50: decide the reorder levels from real usage and lead times, not from a round number, and review them every quarter.",
+          "Clean product records are the foundation. One record per item, one name for it, and a bill of materials that links each finished product to its components. Our guide to spare parts stock management covers the same ground from the storeroom side: sort by criticality, set reorder points from usage and lead time, and count on a schedule so the system figure matches the shelf.",
+          "Finally, decide who owns the numbers. Stock in Sage only stays true if receipts, despatches and adjustments are recorded when they happen, by the people doing the work. A weekly count of the fastest-moving items and a monthly count of the rest will catch drift early, and the shortfall list is only useful if someone checks it. Sage can keep the record, but it cannot count the shelf.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can Sage manage stock and inventory?",
+        a: "Yes, but how much depends on the product. Sage Accounting keeps simple stock records with a reorder level. Sage 50 Accounts adds reorder levels with a shortfall list, a simple bill of materials and stocktake. Sage 200 adds warehouses and bins, picking lists, batch and serial numbers in the Professional edition, and three costing methods. None of the three is a warehouse management system.",
+      },
+      {
+        q: "What is the difference between Sage 50 and Sage 200 for stock control?",
+        a: "Sage 50 tracks stock in one location, with reorder levels, a simple bill of materials and, in the Professional edition, purchase and sales order processing. Sage 200 adds multiple warehouses and bins, picking lists, back-to-back ordering, minimum and maximum stock levels per location, and batch and serial tracking in the Professional edition. Sage 200 is the clear choice when stock sits in more than one place or needs tracing.",
+      },
+      {
+        q: "Does Sage 50 have a reorder level?",
+        a: "Yes. You can set a reorder level on a product record in Sage 50 Accounts, and when the quantity in stock falls below it the product appears in the shortfall window. The Professional edition adds a reorder quantity and can raise purchase orders from the shortfall list.",
+      },
+      {
+        q: "Does Sage 200 track batch and serial numbers?",
+        a: "Yes, in the Professional edition. Batch and serial tracking gives traceability, so you can see which batch was sold to which customer. The Standard edition does not include it.",
+      },
+      {
+        q: "Is Sage a warehouse management system?",
+        a: "No. Sage products keep stock records inside an accounting or business management system, but they are not built to run a warehouse floor. If you need barcode scanning at the shelf, advanced picking or a warehouse app, you will need an add-on or a dedicated warehouse management system alongside Sage.",
+      },
+    ],
+    sources: [
+      { label: "Sage 200 help: Managing stock", url: "https://desktophelp.sage.co.uk/sage200/sage200standard/Content/Concepts/Stock%20Managing.htm" },
+      { label: "Sage 200 help: Stock locations, warehouses and bins", url: "https://desktophelp.sage.co.uk/sage200/professional/content/SC/WarehouseList.htm" },
+      { label: "Sage knowledgebase: Managing stock in Sage 50 Accounts", url: "https://gb-kb.sage.com/portal/app/portlets/results/viewsolution.jsp?solutionid=200427112409986" },
+      { label: "Sage Accounting developer docs: Inventory", url: "https://developer.sage.com/accounting/docs/v1.0.0/guides/learning/key-concepts/inventory?tab=llms-index" },
+      { label: "OpsMavix: Sage Stock Control, what Sage 50 and Sage 200 can do", url: "https://opsmavix.com/blog/sage-stock-control/" },
+      { label: "CPiO: Comparing Sage 50 and Sage 200", url: "https://www.cpio.co.uk/resources/comparing-sage-50-and-sage-200" },
+    ],
+    status: "published",
   }
 ];
 

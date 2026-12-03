@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Warehouse shelves with labelled stock bins, a stock list and a reorder level marker</title>
+  <desc id="d">Two shelves holding labelled stock bins, a clipboard showing stock levels and a reorder point, and a bar chart of stock value.</desc>
+  <rect width="1200" height="675" fill="#f2f7f5"/>
+  <rect x="90" y="580" width="1020" height="14" fill="#0f2a4a"/>
+  <text x="600" y="110" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#0f2a4a" text-anchor="middle">Sage stock management, from one shelf to many warehouses</text>
+  <g fill="#ffffff" stroke="#0f2a4a" stroke-width="4">
+    <rect x="110" y="180" width="560" height="16" rx="4"/>
+    <rect x="110" y="390" width="560" height="16" rx="4"/>
+  </g>
+  <g stroke="#0f2a4a" stroke-width="4">
+    <rect x="130" y="110" width="110" height="70" rx="8" fill="#ffffff"/>
+    <rect x="270" y="110" width="110" height="70" rx="8" fill="#ffffff"/>
+    <rect x="410" y="110" width="110" height="70" rx="8" fill="#e8a13a"/>
+    <rect x="130" y="430" width="110" height="140" rx="8" fill="#ffffff"/>
+    <rect x="270" y="450" width="110" height="120" rx="8" fill="#ffffff"/>
+    <rect x="410" y="430" width="110" height="140" rx="8" fill="#ffffff"/>
+    <rect x="540" y="450" width="110" height="120" rx="8" fill="#e8a13a"/>
+  </g>
+  <g fill="#0e7a5f">
+    <rect x="150" y="130" width="70" height="12" rx="4"/>
+    <rect x="290" y="130" width="70" height="12" rx="4"/>
+    <rect x="150" y="460" width="70" height="12" rx="4"/>
+    <rect x="290" y="480" width="70" height="12" rx="4"/>
+    <rect x="430" y="460" width="70" height="12" rx="4"/>
+  </g>
+  <g>
+    <rect x="760" y="120" width="330" height="450" rx="10" fill="#ffffff" stroke="#0f2a4a" stroke-width="4"/>
+    <rect x="760" y="120" width="330" height="56" rx="10" fill="#0f2a4a"/>
+    <text x="925" y="156" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">Stock levels</text>
+    <g font-family="Arial, sans-serif" font-size="22" fill="#0f2a4a">
+      <text x="790" y="230">In stock: 184 units</text>
+      <text x="790" y="290">Allocated: 36 units</text>
+      <text x="790" y="350">On order: 120 units</text>
+      <text x="790" y="410">Reorder level: 50</text>
+      <text x="790" y="470">Free stock: 148 units</text>
+    </g>
+    <g stroke="#0e7a5f" stroke-width="5" fill="none">
+      <polyline points="1040,218 1052,232 1072,206"/>
+      <polyline points="1040,338 1052,352 1072,326"/>
+    </g>
+    <g stroke="#c0392b" stroke-width="5" fill="none">
+      <polyline points="1040,278 1052,292 1072,266"/>
+    </g>
+  </g>
+</svg>

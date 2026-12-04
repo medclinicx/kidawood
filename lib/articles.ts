@@ -2004,6 +2004,110 @@ export const ARTICLES: Article[] = [
       { label: "CPiO: Comparing Sage 50 and Sage 200", url: "https://www.cpio.co.uk/resources/comparing-sage-50-and-sage-200" },
     ],
     status: "published",
+  },
+  {
+    slug: "how-to-buy-achr-stock",
+    title: "How to Buy ACHR Stock: Archer Aviation on the NYSE and What to Check First",
+    excerpt:
+      "ACHR is Archer Aviation on the NYSE. Here is how to buy it through a brokerage, and what to check first about the air taxi maker.",
+    category: "stocks",
+    primaryKeyword: "achr stock buy",
+    secondaryKeywords: ["achr stock", "Archer Aviation stock", "buy ACHR stock", "ACHR stock price"],
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    readingMinutes: 8,
+    image: "/images/how-to-buy-achr-stock.svg",
+    imageAlt:
+      "Simple illustration of an electric air taxi flying above a city skyline at dusk, with a rising chart line below",
+    intro:
+      "Yes, you can buy ACHR stock. It is the New York Stock Exchange listing of Archer Aviation Inc., a California company building Midnight, a piloted all-electric air taxi. You buy it through any brokerage that offers NYSE stocks, which covers most large US brokers, and this guide covers the buying steps, the fees and the checks worth running first.",
+    takeaways: [
+      "ACHR is Archer Aviation on the New York Stock Exchange. It is an ordinary listed stock, so most large US brokers offer it, and you can buy whole or fractional shares.",
+      "Archer is building Midnight, a piloted all-electric air taxi. The aircraft is in the fourth and final phase of FAA type certification, and Archer received a Market Survey certificate in November 2026 that allows piloted operations in Los Angeles.",
+      "The company is still pre-revenue in any real sense. Third quarter 2026 revenue was $5.1 million against a net loss of $274.6 million, and it ended the quarter with about $1.4 billion in liquidity.",
+      "ACHR closed at $3.55 on 3 December 2026, down from $7.51 at the start of the year, and it pays no dividend. Any return has to come from the share price, so the position size should reflect that.",
+    ],
+    sections: [
+      {
+        heading: "Can you buy ACHR stock?",
+        paragraphs: [
+          "You can. ACHR is the ticker for Archer Aviation Inc. on the New York Stock Exchange, and it trades as ordinary common stock. That makes it easy to buy: any brokerage that offers NYSE stocks can trade it, which covers the large US brokers and most trading apps. There is no special market to reach, no over-the-counter tier, and no foreign listing to work around.",
+          "The price has fallen a long way in 2026. ACHR closed at $3.55 on 3 December 2026, after starting the year at $7.51. The 52-week range runs from $2.67 to $9.29, and the market value of the company sits near $2.75 billion at that price. Those figures move every trading day, so check a live quote before you place an order, and treat any price in this guide as a dated snapshot rather than a current figure.",
+          "One point of confusion is worth clearing up. Archer is sometimes mixed up with other companies that share part of its name, and the air taxi field has several listed rivals, including Joby Aviation. The ticker to check is ACHR, and the company name on the quote should read Archer Aviation Inc. If the quote shows a different company, you are looking at the wrong stock.",
+        ],
+      },
+      {
+        heading: "What Archer Aviation does",
+        paragraphs: [
+          "Archer is building an electric air taxi business. Its aircraft is Midnight, a piloted, all-electric vertical takeoff and landing aircraft designed for short trips across congested cities. Archer describes it as a way to turn a long drive across town into a short flight, with rapid back-to-back trips between landing sites in a city. The aircraft is still in testing and certification, and it has not yet carried paying passengers.",
+          "Certification is the milestone that matters most. Midnight is in the fourth and final phase of the Federal Aviation Administration type certification process, having closed phase three in April 2026. On 9 November 2026 Archer said Midnight had received a Market Survey Special Airworthiness Certificate from the FAA, which allows piloted operations in Los Angeles as the company prepares for passenger flights under the Department of Transportation eVTOL Integration Pilot Program and the LA28 Olympic Games. The chief executive, Adam Goldstein, has said he expects passenger flights to begin in 2027, but that is an expectation, not a guarantee, and it depends on certification finishing on time.",
+          "Archer is also building a defence business alongside the air taxi. It is working with Anduril on a hybrid autonomous aircraft platform called Halo/Thunder, and it delivered the first engines for Anduril's Omen platform in the third quarter of 2026. In August 2026 Archer agreed to buy Wisk, Insitu and SkyGrid from Boeing, a deal that would add autonomy and unmanned aircraft technology, and Archer said in November that the close was imminent. United Airlines holds a conditional order for up to 200 Midnight aircraft, with an option for 100 more. Conditional means the order depends on conditions being met, so it is not the same as a firm backlog.",
+        ],
+      },
+      {
+        heading: "How to buy ACHR stock, step by step",
+        paragraphs: [
+          "Start with a brokerage account. Because ACHR is listed on the NYSE, most large US brokers offer it, including Fidelity, Schwab, E*TRADE, Interactive Brokers and Robinhood. If you already have a brokerage account, you probably do not need a new one. If you are opening one, check the fee schedule and the account minimums first, and confirm the broker offers the account type you want, such as an individual taxable account or an IRA.",
+          "Fund the account by bank transfer and wait for the money to clear. Then search for the ticker ACHR and check that the company name reads Archer Aviation Inc. and the exchange reads NYSE. That check matters because similar names exist in the market, and a search for the company name can show more than one result.",
+          "Choose the size of the order and the order type. A market order buys at the best available price right away, while a limit order only buys if the price reaches the level you set. A limit order is usually the safer choice for a volatile stock: it stops you paying more than you planned if the price jumps between the quote and the fill. Decide the amount in dollars or whole shares. Many brokers now offer fractional shares, so you can invest a set dollar amount rather than buying whole shares, but check that your broker offers that for ACHR before you rely on it.",
+          "Place the order during market hours, then check the confirmation. The shares should appear in your account once the trade settles, normally the next business day. After that, follow the company rather than the ticker: read its news releases, check the filings on SEC EDGAR, and watch the certification milestones. Nothing in this guide is financial advice, and a licensed adviser can help you judge whether a pre-profit growth stock fits your position.",
+        ],
+      },
+      {
+        heading: "What the latest results show",
+        paragraphs: [
+          "Archer reported third quarter 2026 results on 9 November 2026. Revenue was $5.1 million, the net loss was $274.6 million, and adjusted EBITDA was a loss of $178.5 million, at the favourable end of the company's guided range. The revenue came mostly from the Hawthorne Airport fixed base operator and the first engine deliveries to Anduril, not from aircraft sales. Archer guided fourth quarter revenue of $5 million to $6 million and an adjusted EBITDA loss of $185 million to $205 million.",
+          "The cash position is the other half of the story. Archer ended the quarter with about $1.4 billion in cash, cash equivalents and short-term investments, down about $207 million in the quarter. That gives the company room to keep funding certification and flight testing without raising money at once, but the burn rate means the cash will not last forever at this pace. The company raised no new cash equity in the first nine months of 2026.",
+          "The operating picture moved forward in the quarter. Midnight completed more than 118 test flights, including a Northern California tour of more than 300 miles of piloted flights across the Bay Area, and Archer delivered its first Midnight aircraft to Los Angeles. Nine Midnight aircraft were in production for flight testing and passenger trials. Those are real milestones, but they are still testing milestones: the business does not yet earn money from flying passengers.",
+        ],
+      },
+      {
+        heading: "Risks and checks before you buy",
+        paragraphs: [
+          "The main risk is certification. Midnight cannot carry paying passengers until the FAA grants type certification, and the process has four phases, with the last one still open. Delays are common in aircraft certification, and a delay would push back revenue and add cost. The Market Survey certificate allows piloted operations in Los Angeles, but it is not type certification, and the two should not be confused.",
+          "Dilution is a second point. Archer settled $122.8 million of vendor obligations in 19.4 million shares during the third quarter of 2026, and the Boeing deal involves issuing shares to Boeing. A growing company that needs capital may raise again. Each new issue spreads future earnings across more shares, so your percentage of the company can shrink even if the business grows.",
+          "Then there is the business risk. Archer lost $274.6 million in the third quarter on $5.1 million of revenue, and its air taxi has no paying customers yet. The market for urban air taxis is unproven at scale, and Archer is competing with other funded companies for the same certification and the same launch cities. The shares have fallen by more than half in 2026, which shows how fast sentiment can turn. Our guide to buying Beta Technologies stock covers a similar question for another young listed company, and the checks there apply here too: read the filings, follow the milestones, and size the position for a stock that can fall sharply.",
+        ],
+        subsections: [
+          {
+            heading: "A short checklist before you buy",
+            paragraphs: [
+              "Confirm the ticker is ACHR on the NYSE and the company name is Archer Aviation Inc. Check that your broker offers NYSE stocks and what it charges per trade, if anything. Read the latest shareholder letter and the filings on SEC EDGAR. Check the current price, the 52-week range and recent volume, and decide the position size on the basis that the money could fall sharply or be tied up for years. Keep a note of why you bought it, so you can judge later whether the reasons still hold.",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is ACHR publicly traded?",
+        a: "Yes. ACHR is Archer Aviation Inc. on the New York Stock Exchange. It is an ordinary listed common stock, so most large US brokers offer it.",
+      },
+      {
+        q: "What is the ACHR stock price?",
+        a: "ACHR closed at $3.55 on 3 December 2026, after starting the year at $7.51. The 52-week range is $2.67 to $9.29. Prices change every trading day, so check a live quote before you buy.",
+      },
+      {
+        q: "Can I buy ACHR stock on Robinhood?",
+        a: "Yes. ACHR is listed on the NYSE, and Robinhood offers NYSE-listed stocks. Most large US brokers offer it too, including Fidelity, Schwab and E*TRADE.",
+      },
+      {
+        q: "Does ACHR pay a dividend?",
+        a: "No. Archer Aviation is still loss making and pays no dividend. Any return from ACHR would have to come from the share price.",
+      },
+      {
+        q: "When will Archer start flying passengers?",
+        a: "Archer's chief executive has said he expects passenger flights to begin in 2027, as part of the Department of Transportation eVTOL Integration Pilot Program and the LA28 Olympic Games. That depends on the FAA granting type certification for Midnight, which is still in its final phase, so there is no firm date.",
+      },
+    ],
+    sources: [
+      { label: "Archer: Q3 2026 results press release, 9 November 2026", url: "https://archer.com/news/archer-announces-q3-2026-results-receives-faa-market-survey-certificate" },
+      { label: "Archer: Midnight aircraft page", url: "https://archer.com/aircraft" },
+      { label: "Archer: Investor relations", url: "https://investors.archer.com/" },
+      { label: "Finnhub: ACHR market data", url: "https://finnhub.io/?q=%22ACHR%22" },
+      { label: "Motley Fool: Archer Aviation's Air Taxi Is Flying, but I'm Still Not Buying, 3 December 2026", url: "http://www.fool.com/investing/2026/12/03/archer-aviation-s-air-taxi-is-flying-but-i-m-still-not-buying/" },
+    ],
+    status: "published",
   }
 ];
 

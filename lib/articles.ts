@@ -2108,6 +2108,112 @@ export const ARTICLES: Article[] = [
       { label: "Motley Fool: Archer Aviation's Air Taxi Is Flying, but I'm Still Not Buying, 3 December 2026", url: "http://www.fool.com/investing/2026/12/03/archer-aviation-s-air-taxi-is-flying-but-i-m-still-not-buying/" },
     ],
     status: "published",
+  },
+  {
+    slug: "pickleball-stocks",
+    title: "Pickleball Stocks: Public Companies With Real Pickleball Exposure",
+    excerpt:
+      "There is no pure-play pickleball stock. Here are the listed companies with real pickleball exposure, and the big names you cannot buy.",
+    category: "stocks",
+    primaryKeyword: "pickleball stocks",
+    secondaryKeywords: ["pickleball stock", "stocks to play pickleball", "LTH stock", "ESCA stock", "Amer Sports stock"],
+    publishedAt: "2026-12-05",
+    updatedAt: "2026-12-05",
+    readingMinutes: 8,
+    image: "/images/pickleball-stocks.svg",
+    imageAlt:
+      "Simple illustration of a pickleball court seen from above with a net, a paddle and a ball, and a rising chart line below",
+    intro:
+      "There is no listed company that is only about pickleball. The sport's best-known brands are private, so anyone looking for exposure has to buy shares in larger companies where pickleball is one line of business among many. This guide names the public companies with a real pickleball link, explains what each one actually sells or operates, and flags the names that look buyable but are not.",
+    takeaways: [
+      "There is no pure-play pickleball stock. The biggest paddle brands, Selkirk, JOOLA and Franklin, are private, and Pickleball Inc., which owns the PPA Tour and Major League Pickleball, is private too.",
+      "Life Time Group (NYSE: LTH) is the clearest courts play. It operates more than 890 pickleball courts across 150 clubs, and its 2025 annual report counts over 800 courts and 5.9 million pickleball participations.",
+      "Escalade (NASDAQ: ESCA) owns ONIX, a leading paddle and ball brand, and Amer Sports (NYSE: AS) owns Wilson, whose Vesper paddle was called out in its 2025 results. In both cases pickleball is a small part of a much larger business.",
+      "Skechers, the best-known pickleball shoe brand, is no longer listed. 3G Capital took it private in September 2025, so SKX cannot be bought on the NYSE any more.",
+    ],
+    sections: [
+      {
+        heading: "Is there a pickleball stock?",
+        paragraphs: [
+          "There is no pure-play pickleball stock on a US exchange. No listed company earns most of its money from pickleball, and the brands players know best are private. Selkirk, JOOLA, Franklin and Paddletek are all privately held, so their shares cannot be bought by the public at all.",
+          "The same is true of the sport's biggest commercial business. Pickleball Inc. owns the PPA Tour, Major League Pickleball, Pickleball Central, Pickleball.com and the tournament platform Pickleball Play Solutions. In May 2026 Apollo Sports Capital led a $225 million investment into the company and rolled those assets together with the two pro leagues. The combined business generated more than $140 million in revenue in 2025, according to Sports Business Journal, but it is still a private company, and Apollo's investment did not create a public listing.",
+          "That leaves investors with a narrower choice than the headlines suggest. The listed names with a real pickleball link are larger companies where pickleball is one product line, one service, or one reason people walk through the door. The rest of this guide works through them in turn, starting with the size of the sport itself.",
+        ],
+      },
+      {
+        heading: "How big pickleball has become",
+        paragraphs: [
+          "The participation numbers explain why investors keep asking. The Sports and Fitness Industry Association counted 24.3 million Americans playing pickleball in 2025, up from 4.2 million in 2020. That is growth of about 479 percent in five years, and SFIA has called pickleball America's fastest-growing sport for five years running. About 7.5 million of those players are core players, meaning they played eight or more times in the year.",
+          "The growth is not endless, and the latest data shows it cooling. SFIA's mid-year 2026 figures put participation growth at 1.3 percent in the first half of 2026, the first sign of moderation after years of sharp rises. One market research estimate puts global pickleball equipment retail sales at $1.2 billion in 2025, rising to $2.5 billion by 2034, but that is a forecast, not a fact, and it covers the whole equipment market, not any one company.",
+          "Participation and spending are also different things. A player who joins a club, buys one paddle and plays with friends for a year spends far less than a player who buys new shoes, enters tournaments and takes lessons every month. The companies below earn money from different parts of that spending, which is why the same sport can be a big deal for one of them and a footnote for another.",
+        ],
+      },
+      {
+        heading: "Life Time Group: the courts business",
+        paragraphs: [
+          "Life Time Group Holdings, listed on the New York Stock Exchange as LTH, is the most direct way to buy into pickleball through a public company. Life Time runs athletic country clubs across the United States and Canada, and it has made pickleball a central part of what its clubs offer. The company says it operates more than 890 pickleball courts at 150 of its clubs, and its 2025 annual report counts over 800 courts and 5.9 million pickleball participations during the year.",
+          "Life Time has gone further than adding courts. It designed its own ball, the LT Pro 48, for players at all skill levels. Courts bring members in, and members then spend on coaching, leagues, food and other club services, so pickleball feeds the wider club business rather than standing alone as a product.",
+          "The catch is scale. Pickleball is a growth driver inside a gym and leisure business, not the business itself. Life Time's revenue comes mostly from membership dues, and its results depend on new club openings, membership numbers and the cost of building large clubs. An investor buying LTH for pickleball is really buying a premium health club operator that happens to be good at pickleball, and the share price will move on club economics more than on the sport.",
+        ],
+      },
+      {
+        heading: "Escalade and Amer Sports: the equipment makers",
+        paragraphs: [
+          "Escalade Inc., listed on the Nasdaq as ESCA, is the closest thing to a listed paddle company. Its Escalade Sports division owns ONIX, a pickleball brand founded in 2005 that sells paddles, balls and accessories for beginners through to tournament players. Its Dura Fast-40 ball is used in more professional tournaments than any other pickleball ball, according to Escalade Sports, and the range runs from entry-level paddles to the Raw Carbon performance line.",
+          "Amer Sports, listed on the New York Stock Exchange as AS, reaches pickleball through Wilson. Wilson has sold racquet sports equipment for more than a century and is part of Amer Sports, which listed on the NYSE in February 2024. Wilson's Vesper pickleball paddle was called out by Amer's chief executive in its 2025 results as a product with a strong response. Amer reported full-year 2025 revenue of $6.566 billion, up 27 percent, and its Ball and Racquet Sports segment, which holds Wilson, grew 13 percent to $1.307 billion.",
+          "The difference between the two is size. Escalade is a small sporting goods company, so a good year for ONIX can show up in its results. Amer Sports is a large group built around Arc'teryx, Salomon and Wilson, so pickleball is a small slice of a much bigger business, and its share price will move far more on its outdoor and apparel brands than on paddles. Both are genuine pickleball exposure, but they are not the same kind of exposure.",
+          "Retailers are a third angle. Dick's Sporting Goods stocks pickleball equipment across its stores, so a rise in pickleball spending helps its sporting goods sales, but pickleball is one category among hundreds in a large retail chain. That makes it the weakest link of the three, and it is best treated as a general sporting goods holding rather than a pickleball play.",
+        ],
+      },
+      {
+        heading: "The names you cannot buy, and the small ones to handle with care",
+        paragraphs: [
+          "The most common mistake in this corner of the market is buying a name that no longer trades. Skechers built the best-known pickleball shoe line, the Viper Court range, and sponsored the US Open Pickleball Championships, so many lists of pickleball stocks still include it. But 3G Capital completed its acquisition of Skechers on 12 September 2025, paying $63 per share in cash, and Skechers shares stopped trading on the NYSE the same day. SKX is gone from the public market, and no order for it can be placed now.",
+          "The private paddle brands are in the same position. Selkirk took a $30 million investment from Bluestone Equity Partners in January 2026, but it remains private. Franklin and JOOLA are private too. News about funding rounds and sponsorship deals for these brands is interesting, but it does not create a share to buy.",
+          "Then there are the micro-caps, which need more care than the larger names. J-Star Holding, listed on the Nasdaq as YMAT, is a small manufacturer of composite materials that has launched its own pickleball paddle brand, YMA Paddles. Agassi Sports Entertainment, traded over the counter as AASP, is building a racket sports facilities business around the Andre Agassi and Stefanie Graf brands, including a subsidiary called Let's Play, and it owns the World Series of Pickleball trademark. A research summary of its SEC filings puts its cash at about $273,000 at 30 September 2026, against a net loss of about $2.7 million for the first nine months of the year. These are early-stage companies with thin finances, and their share prices can move sharply on little news.",
+        ],
+        subsections: [
+          {
+            heading: "A short checklist before you buy",
+            paragraphs: [
+              "Confirm the ticker and the exchange first, and check the company name on the quote matches the company you mean. Read the latest annual report or SEC filing and look for how much of the revenue pickleball really accounts for, because a brand name on a website is not the same as a material line of business. Ask whether the story is growth in pickleball or growth in a much larger business that happens to sell pickleball gear. Check the current price and recent trading volume, and decide the position size on the basis that a theme stock can fall sharply if the theme cools. Our guides to buying ACHR stock and Beta Technologies stock use the same checks for other young listed companies, and they apply here too.",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is there a pickleball stock?",
+        a: "There is no pure-play pickleball stock on a US exchange. The listed companies with real exposure are Life Time Group (LTH), Escalade (ESCA) and Amer Sports (AS), and in each case pickleball is one part of a larger business.",
+      },
+      {
+        q: "What is the best pickleball stock?",
+        a: "There is no single best pick, because the companies do different things. Life Time is the clearest courts play, Escalade is the clearest equipment play, and Amer Sports offers the broadest sporting goods business with a pickleball line. Which fits depends on what kind of exposure you want, and nothing here is financial advice.",
+      },
+      {
+        q: "Can I buy Skechers stock?",
+        a: "No. 3G Capital completed its acquisition of Skechers on 12 September 2025, paying $63 per share in cash, and Skechers shares stopped trading on the NYSE the same day. The company is now private.",
+      },
+      {
+        q: "Is Pickleball Inc. publicly traded?",
+        a: "No. Pickleball Inc. owns the PPA Tour, Major League Pickleball, Pickleball Central and Pickleball.com, and Apollo Sports Capital led a $225 million investment into it in May 2026. It remains a private company with no public listing.",
+      },
+      {
+        q: "Is pickleball still growing?",
+        a: "Participation reached 24.3 million Americans in 2025, according to SFIA, but growth slowed to 1.3 percent in the first half of 2026, the first sign of moderation. The sport is still growing, just much more slowly than in 2020 to 2024.",
+      },
+    ],
+    sources: [
+      { label: "Sports and Fitness Industry Association: US pickleball participation statistics", url: "https://www.sfia.org/u-s-pickleball-participation" },
+      { label: "Life Time: Is there a Life Time pickleball court near me?", url: "https://experiencelife.lifetime.life/article/is-there-a-life-time-pickleball-court-near-me/" },
+      { label: "Escalade Sports: ONIX pickleball collection", url: "https://www.escaladesports.com/collections/pickleball" },
+      { label: "Skechers: 3G Capital completes acquisition of Skechers, 12 September 2025", url: "https://about.skechers.com/press-release/3g-capital-completes-acquisition-of-skechers" },
+      { label: "Sports Business Journal: Apollo Sports Capital leads $225M investment into pickleball roll-up, 1 May 2026", url: "https://www.sportsbusinessjournal.com/Articles/2026/05/01/apollo-sports-capital-invests-225m-into-pickleball-roll-up" },
+      { label: "Pickleball.bz: The Pickleball Economy, where the money is made", url: "https://pickleball.bz/articles/pickleball-money-report.html" },
+      { label: "TalkMarkets: How to invest in pickleball, teams, stocks and a 10.19% CAGR", url: "https://talkmarkets.com/article/how-to-invest-in-pickleball?post=396594" },
+    ],
+    status: "published",
   }
 ];
 

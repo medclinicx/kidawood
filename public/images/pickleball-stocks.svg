@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Pickleball stocks: a pickleball court with a paddle and ball and a rising chart</title>
+  <desc id="d">A simple pickleball court seen from above with a net, a paddle and a ball, above a rising chart line and the words Pickleball Stocks.</desc>
+  <rect width="1200" height="675" fill="#eef3f8"/>
+  <rect x="180" y="70" width="840" height="360" rx="8" fill="#0e7a5f"/>
+  <rect x="200" y="90" width="800" height="320" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <line x1="600" y1="90" x2="600" y2="410" stroke="#ffffff" stroke-width="6"/>
+  <rect x="590" y="90" width="20" height="320" fill="#ffffff" opacity="0.25"/>
+  <rect x="200" y="230" width="400" height="40" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <rect x="600" y="230" width="400" height="40" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="690" cy="330" r="18" fill="#ffd166" stroke="#0f2a4a" stroke-width="4"/>
+  <g transform="rotate(-24 420 330)">
+    <rect x="380" y="290" width="90" height="110" rx="45" fill="#0f2a4a"/>
+    <rect x="415" y="400" width="20" height="70" rx="10" fill="#0f2a4a"/>
+  </g>
+  <polyline points="470,520 540,480 600,500 670,450 730,465" fill="none" stroke="#0e7a5f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="730" cy="465" r="7" fill="#0e7a5f"/>
+  <text x="600" y="610" font-family="Arial, sans-serif" font-size="44" font-weight="bold" fill="#0f2a4a" text-anchor="middle">Pickleball Stocks: LTH, ESCA, AS</text>
+</svg>

@@ -2214,6 +2214,105 @@ export const ARTICLES: Article[] = [
       { label: "TalkMarkets: How to invest in pickleball, teams, stocks and a 10.19% CAGR", url: "https://talkmarkets.com/article/how-to-invest-in-pickleball?post=396594" },
     ],
     status: "published",
+  },
+  {
+    slug: "stock-management-software-mac",
+    title: "Stock Management Software for Mac: What Runs Well on macOS and What Does Not",
+    excerpt:
+      "Most stock software runs on a Mac in the browser. Here is which tools have a real Mac app, which need a workaround, and which to avoid.",
+    category: "stock-management",
+    primaryKeyword: "stock management software mac",
+    secondaryKeywords: ["inventory software for mac", "mac inventory management software", "stock management software for mac", "inventory app for mac"],
+    publishedAt: "2026-12-06",
+    updatedAt: "2026-12-06",
+    readingMinutes: 8,
+    image: "/images/stock-management-software-mac.svg",
+    imageAlt:
+      "A Mac laptop showing a stock list with levels and reorder markers, beside warehouse shelves and a barcode label",
+    intro:
+      "Most stock management software runs fine on a Mac, because most of it now lives in a browser. The choice is rarely about macOS at all: it is about what you track, whether you need a till, and how much you sell. Zoho Inventory is the only major cloud tool with a Mac App Store app, while a few well-known desktop programs are Windows-only and need a workaround or a different tool.",
+    takeaways: [
+      "Most stock software runs on a Mac in a browser, so macOS is rarely the problem. The real question is what you track: equipment, orders, or shop sales.",
+      "Zoho Inventory is the only major cloud tool with a Mac App Store app, for macOS 13 or later. Its free plan covers 50 orders a month for one user.",
+      "Sortly is the easiest start for equipment and stockrooms, free up to 100 items, and it runs as a web app on the Mac with an iPhone and iPad app for scanning.",
+      "inFlow's desktop app is Windows-only, so Mac users run it in the browser, and QuickBooks Desktop Enterprise needs Windows too. Fishbowl runs on macOS with limited support, and its QuickBooks Desktop link still needs a Windows machine.",
+    ],
+    sections: [
+      {
+        heading: "What running on a Mac actually means",
+        paragraphs: [
+          "Stock software reaches a Mac in three ways, and they are not equal. Most of it runs in a browser tab, in Safari or Chrome, with nothing to install. A few tools have a real Mac app from the App Store, which sits in the Dock and opens the same cloud account. And on a Mac with Apple Silicon, some iPad apps run on the desktop too, which is how inFlow's mobile app ends up on a Mac even though inFlow has no Mac app.",
+          "For most small businesses the browser is the honest answer. A web app syncs with a phone app for scanning, needs no install or backup routine, and raises no question about Apple Silicon or Intel. The trade-off is that it needs an internet connection: offline work happens on the phone app, not in the browser. Sortly's help pages say offline mode is available on the mobile apps only.",
+          "One thing to rule out first is home inventory software. Much of what ranks for this search catalogues personal belongings for insurance, not business stock. Those apps track a sofa and a television, not purchase orders and reorder points. This guide is about business stock: items, quantities, locations and reordering.",
+        ],
+      },
+      {
+        heading: "The tools that work well on a Mac",
+        paragraphs: [
+          "Zoho Inventory is the strongest fit for a business that sells online or wholesale, and it is the only major cloud tool here with a Mac App Store app. The listing reads Only for Mac and asks for macOS 13 or later, and it signs in to the same Zoho account as the web version. The system is built around orders: sales orders, purchase orders, shipments and stock across warehouses. Its free plan covers 50 orders a month for one user in one location, verified on Zoho's own pricing page. Paid plans are priced per organisation rather than per user, and the figures change often, so read the current pricing page before deciding.",
+          "Sortly is the easiest start if you track things you own rather than things you sell: tools, equipment, parts, a stockroom. It is visual inventory. You photograph an item, put it in a folder, print a label and scan it later. On a Mac you use the web app; the App Store listing covers iPhone and iPad only. Its free plan covers 100 unique items for one user, verified on Sortly's pricing page. The limit that catches people is purchase orders, which start on the Ultra plan, so a business that buys stock to resell will outgrow the cheaper plans faster than the item count suggests.",
+          "inFlow Inventory is the heavier option, and it works on a Mac through the web app. It handles purchase orders, sales orders, reorder points, stock across more than one location, and assembling products from parts. The desktop app is Windows-only, but the iPad app runs on Apple Silicon Macs: the App Store listing says it needs macOS 12.0 or later and a Mac with an Apple M1 chip or later. It is also the most expensive tool here, with a paid onboarding package on most plans, so it suits a business that has outgrown a free tier rather than one just starting.",
+          "Makers have their own answer. Katana tracks raw materials, bills of materials, production orders and finished stock in one system, which answers the question general tools cannot: what do I need to buy to build twelve of these. It runs in the browser on a Mac, its free plan covers 30 SKUs, and the only paid plan is a custom annual contract, so treat the free plan as a way to test it. For a shop, stock usually lives inside the till: Square for Retail keeps inventory in the Square Dashboard in the browser, and Lightspeed Retail runs its whole register in a Mac browser on macOS Mojave or later. Our guides to barcode stock management software and to accounting and stock management software cover the wider choice of systems that sit beside an accounting package.",
+        ],
+      },
+      {
+        heading: "The Mac apps you can put in the Dock",
+        paragraphs: [
+          "If you want an app in the Dock rather than a browser tab, the list is short. Zoho Inventory is the only major cloud tool with a Mac App Store app, for macOS 13 or later, and it opens the same account as the web version. That is what a Mac app means here: a native window on the same cloud data, not a separate system.",
+          "Inventoria, from NCH Software, is the other kind of Mac app: a desktop program that keeps everything on one machine. Its product page offers a Mac download, and the program creates purchase orders, sets low-stock warnings, scans barcodes, tracks stock by location and imports items from a CSV file. It is sold as a one-off purchase rather than a subscription. The catch is the stated minimum of macOS 10.5, from 2007, which says nothing about Apple Silicon, and there is no web or phone access, so it suits one desk, not a team.",
+          "Nano Inventory is a smaller Mac-only App Store app from an independent developer. It records goods received and issued and prints barcode and QR price labels, and its listing says a database can sit on web hosting in multi-user mode. inFlow's iPad app is the third route: the App Store lists it as running on a Mac with Apple M1 or later, on macOS 12.0 or later, which gives Mac users a native-feeling app for stocktakes even though inFlow ships no Mac desktop program.",
+        ],
+      },
+      {
+        heading: "What does not run on a Mac, or only just",
+        paragraphs: [
+          "inFlow is the name that surprises people. Its download page says, Use inFlow on web, iOS, Android, and Windows, with no Mac app listed. The on-premise version was built for Windows, and the page tells Mac visitors to use Parallels to run Windows on the Mac. On a Mac, inFlow means the web app, which is fine for most businesses, but anyone expecting a desktop program will be disappointed.",
+          "QuickBooks Desktop Enterprise is the sharper trap, because it carries Advanced Inventory that many small manufacturers rely on. Intuit's specifications list only 64-bit Windows 10 and Windows 11 for the client, with Windows Server for the server, and no macOS, so on a Mac it needs a Windows virtual machine. QuickBooks Online is web-based, so it works from any browser, and Fishbowl's integration with it does not depend on the operating system.",
+          "Fishbowl sits in between. Its system requirements list Apple macOS 11 or newer with limited support, and its own Mac guide says both the Fishbowl Client and the Fishbowl Server can run on a Mac. The catch is the accounting link: QuickBooks Desktop only runs on Windows, so a Mac-based Fishbowl server that needs to talk to it has to do so through a Windows machine or a virtual machine. Fishbowl Drive, the cloud version, avoids the whole question by opening in a browser from any device. Finale Inventory is a simpler no: it does not support Mac or iOS browsers, so an Apple-only shop cannot use it at all.",
+        ],
+      },
+      {
+        heading: "How to choose, in order",
+        paragraphs: [
+          "Start with what you track, not with the Mac. Things you own, like tools and equipment, point to Sortly. Things you sell through orders point to Zoho Inventory. Things you build point to Katana. Shop stock points to the till you already use, Square or Lightspeed. A business that buys a general tool for a maker's job, or a maker's tool for a shop, will fight it every week.",
+          "Then check the free tier against how you actually work, because every free tier ends at a count, not a date. Zoho Inventory's free plan stops at 50 orders a month, which is under two a day. Sortly's stops at 100 items. Katana's stops at 30 SKUs. Pick the limit that matches your volume, and read the paid plan's limits before you build a business on the free one. Sortly's purchase orders start on a higher plan than its item count suggests.",
+          "Finally, test before you pay, on a copy of real data. Check the vendor's own system requirements page, not a review roundup, and confirm three things: that the Mac form you want is really offered, that barcode scanning works the way your staff will use it, and that the accounting link you need runs on your setup. Our guide to spare parts stock management covers the same ground from the storeroom side: set reorder points from usage and lead time, and count on a schedule so the system figure matches the shelf. The software only keeps the record. Counting the shelf is still your job.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is there stock management software made for Mac?",
+        a: "Yes, but the list is short. Zoho Inventory has a Mac App Store app for macOS 13 or later, and Inventoria and Nano Inventory are Mac desktop programs. Most other tools run on a Mac as web apps in Safari or Chrome, which works well for most businesses, and several have iPhone and iPad apps for scanning.",
+      },
+      {
+        q: "Does inFlow work on a Mac?",
+        a: "Yes, through the web app in a browser. Its desktop app is Windows-only: the download page lists web, iOS, Android and Windows, with no Mac app. The inFlow iPad app also runs on Apple Silicon Macs, on macOS 12.0 or later.",
+      },
+      {
+        q: "What is the best free stock software for Mac?",
+        a: "It depends on what you track. Zoho Inventory's free plan covers 50 orders a month and suits sellers. Sortly's free plan covers 100 items and suits equipment and stockrooms. Loyverse's free till covers a small shop, and Katana's free plan covers 30 SKUs for makers.",
+      },
+      {
+        q: "Does QuickBooks Desktop inventory work on a Mac?",
+        a: "No. Intuit's specifications list only 64-bit Windows 10 and Windows 11 for QuickBooks Desktop Enterprise, so on a Mac it needs a Windows virtual machine. QuickBooks Online is web-based and works from any browser.",
+      },
+      {
+        q: "Can I scan barcodes with my iPhone into Mac stock software?",
+        a: "Yes. Sortly, Zoho Inventory, inFlow and others have iPhone apps with built-in barcode scanners that sync with the Mac. Check whether scanning works offline, because offline mode is often limited to the mobile apps.",
+      },
+    ],
+    sources: [
+      { label: "Lifli: Inventory software for Mac", url: "https://lifli.com/inventory-software-for-mac/" },
+      { label: "Sortly: Pricing plans", url: "https://www.sortly.com/pricing/" },
+      { label: "Zoho Inventory: Plans and pricing", url: "https://www.zoho.com/us/inventory/pricing/" },
+      { label: "inFlow Inventory: App Store listing", url: "https://apps.apple.com/in/app/inflow-inventory/id1397589892?l=en-GB" },
+      { label: "inFlow: Download inFlow Inventory", url: "https://onpremise.inflowinventory.com/software-download" },
+      { label: "Fishbowl: System requirements", url: "https://help.fishbowlinventory.com/s/article/System-Requirements?nocache=https%3A%2F%2Fhelp.fishbowlinventory.com%2Fs%2Farticle%2FSystem-Requirements" },
+      { label: "Fishbowl: Fishbowl Advanced on Mac", url: "https://help.fishbowlinventory.com/advanced/s/article/Fishbowl-for-Mac" },
+      { label: "Lightspeed: Supported hardware, Retail POS", url: "https://retail-support.lightspeedhq.com/hc/en-us/articles/229131008-Supported-hardware" },
+    ],
+    status: "published",
   }
 ];
 

@@ -2313,6 +2313,121 @@ export const ARTICLES: Article[] = [
       { label: "Lightspeed: Supported hardware, Retail POS", url: "https://retail-support.lightspeedhq.com/hc/en-us/articles/229131008-Supported-hardware" },
     ],
     status: "published",
+  },
+  {
+    slug: "buy-stocks-with-debit-card",
+    title: "Buy Stocks With a Debit Card: Which Brokers Allow It and How It Works",
+    excerpt:
+      "You can buy stocks with a debit card at Robinhood and Webull, but most brokers do not take one. Here is how it works, the limits and the catches.",
+    category: "investing",
+    primaryKeyword: "buy stocks with debit card",
+    secondaryKeywords: ["buy stocks with debit card robinhood", "buy stocks with debit card webull", "fund brokerage account with debit card", "debit card stock purchase"],
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    readingMinutes: 8,
+    image: "/images/buy-stocks-with-debit-card.svg",
+    imageAlt:
+      "Simple illustration of a debit card beside a rising stock chart and a brokerage account balance",
+    intro:
+      "Yes, you can buy stocks with a debit card, but only at a few brokers. Robinhood and Webull both accept debit card deposits, and the money is usually ready to trade within 30 minutes. Most large traditional brokers do not take debit cards at all, and ask you to fund the account by bank transfer or wire instead.",
+    takeaways: [
+      "Robinhood and Webull accept debit card deposits. The larger traditional brokers, including Fidelity and Schwab, list bank transfer, wire and check as their funding methods and do not offer debit card deposits.",
+      "Robinhood allows debit card deposits up to $25,000 with no deposit fee, and the money usually arrives within 30 minutes. Webull allows up to $10,000 a day and $70,000 a week, also free.",
+      "A debit card deposit cannot be cancelled once it starts at Webull, and withdrawing to a debit card at Robinhood costs 1.75 percent, so use a bank transfer for withdrawals.",
+      "A debit card suits small, urgent deposits. For larger sums or regular investing, a free bank transfer is usually better, even though it takes longer to settle.",
+    ],
+    sections: [
+      {
+        heading: "Can you buy stocks with a debit card?",
+        paragraphs: [
+          "Yes, with one point to clear up first. You do not pay for shares at a checkout with your card. You use the card to move money into a brokerage account, then buy shares with the cash balance. The card is a funding method, not a payment method for the shares themselves, and most brokers do not accept card deposits at all.",
+          "The brokers that do accept them are the app-first ones. Robinhood lists debit card deposits on its own transfers page: a limit of $25,000, no deposit fee, and money available within 30 minutes. Webull's help page says debit card deposits are free, with a daily limit of $10,000 and a weekly limit of $70,000, and the funds are usually settled cash the same day.",
+          "Credit cards are a different story, and brokers do not accept them. A debit card moves money you already hold, while a credit card would mean investing with borrowed money. If a site promises to let you buy stocks on a credit card, check the broker's own funding page first.",
+        ],
+      },
+      {
+        heading: "Which brokers accept debit card deposits",
+        paragraphs: [
+          "Two large US brokers publish debit card deposits as a funding option, and the rest of the big names do not. Limits and rules differ, so the right choice depends on how much you want to move and how fast you need it.",
+        ],
+        subsections: [
+          {
+            heading: "Robinhood",
+            paragraphs: [
+              "Robinhood's transfers page lists four ways to move money in: bank transfer, wire, debit card and real-time payments. A debit card deposit can be up to $25,000, carries no fee, and is processed within 30 minutes. Withdrawals back to a debit card are capped at $15,000 and cost 1.75 percent, with a minimum fee of $1 and a maximum of $150, so the card is a good way in and a poor way out. The limits count across all of your Robinhood accounts together, including investing, spending and retirement accounts.",
+              "Robinhood also offers Instant Deposits on bank transfers, which people often confuse with a card deposit. It lets you trade with part of a pending bank transfer straight away, up to $1,000 without Gold, or up to $5,000 with Gold. The transfer itself still takes up to five business days to arrive, and you cannot withdraw the money until it settles. A debit card deposit is different: the money is settled cash, not an advance on a pending transfer.",
+            ],
+          },
+          {
+            heading: "Webull",
+            paragraphs: [
+              "Webull's help page on debit card deposits is plain about the terms. You link one debit card to the account, then choose the card as the source in the transfer screen, enter an amount, review and submit. There is no minimum deposit, no fee, a daily limit of $10,000, a maximum of 50 debit card deposits a day, and a weekly limit of $70,000. Deposits are typically near-instant, and once complete the funds are available as settled cash the same day.",
+              "Two warnings on that page are worth reading before you tap submit. A debit card deposit cannot be cancelled once it has started, because the transaction happens in real time. And if your account has restrictions or an open margin call, the money will not be available until the next business day. A rejected deposit usually means your own bank declined it, and Webull says to contact the bank for the reason.",
+            ],
+          },
+          {
+            heading: "The traditional brokers",
+            paragraphs: [
+              "Fidelity, Charles Schwab and SoFi do not list debit card deposits among their funding methods. Their published options are bank transfer, wire transfer, check and mobile check deposit. The pattern is the same across the established brokers: cards are a feature of the newer app-first firms, and the older firms still run on bank rails. If you already hold an account at one of them and want to use a card, you would need a second account at a broker that accepts one, or fund by bank transfer instead.",
+              "Our guide to shorting a stock on E*TRADE walks through funding and trading at another large broker. The same point applies there: check the broker's own funding page before you assume a method is offered, because the lists change and review sites go stale.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How to fund an account with a debit card",
+        paragraphs: [
+          "The steps are similar at both brokers. Open the app or website and go to the transfers or deposit screen, and choose the debit card as the source of the money. If you have not linked a card yet, add it first: the card number, expiry date and security code, and the card must be in your own name. Then enter the amount, review and submit. The money should show in the account within 30 minutes.",
+          "A few checks before you start will save a failed deposit. Make sure the card is a debit card, not a credit card, which the deposit screen will reject. Check that the account holds enough to cover the amount. And check your own bank's daily card limit, because the broker's limit is only half the story: your bank may cap card payments lower than the broker allows, and a deposit above that cap will be declined.",
+          "Keep the confirmation. Both brokers record the deposit in the account activity, and a screenshot helps if the money does not arrive in 30 minutes. If a deposit fails, the usual cause is the issuing bank declining the transaction, so call the bank rather than trying again, which can trigger a fraud hold.",
+        ],
+      },
+      {
+        heading: "Limits, fees and timing side by side",
+        paragraphs: [
+          "The numbers decide whether a card is worth it. Robinhood allows debit card deposits up to $25,000, with no deposit fee, processed within 30 minutes. Webull allows $10,000 a day and $70,000 a week, with a maximum of 50 deposits a day, no fee, no minimum, and the same 30-minute window. Those are the highest figures either broker publishes, and your own limit can be lower, so check the transfers screen in your account.",
+          "Compare that with the other ways in. A bank transfer is free at every major broker, but it takes up to five business days to arrive at Robinhood, and three to four at Webull. A wire is typically same-day and has no practical deposit limit, but your bank will usually charge $15 to $30 to send one, and Robinhood charges $25 for an outgoing wire. So the card wins on speed for small sums, the bank transfer on cost for regular deposits, and the wire for large sums.",
+          "The cost that catches people is on the way out. Robinhood charges 1.75 percent to withdraw to a debit card, with a minimum of $1 and a maximum of $150, and caps debit card withdrawals at $15,000. A bank transfer withdrawal is free and takes a day on Robinhood's side. So deposit by card when speed matters, and withdraw by bank transfer always.",
+        ],
+      },
+      {
+        heading: "When a debit card helps, and when it does not",
+        paragraphs: [
+          "A debit card earns its place in three situations. You want to buy a stock today and your bank transfer would take days. You are making your first deposit and have not linked a bank account yet. Or you invest small amounts irregularly and the card is the fastest way to move a few hundred dollars. In each case the amount is small, the need is immediate, and the limits stay out of the way.",
+          "It is the wrong tool for the rest. Regular monthly investing belongs on a bank transfer or a recurring deposit, because the money arrives free and daily caps never come into it. Large sums belong on a wire or a bank transfer, because a daily card cap turns one deposit into several, and each one is a separate chance to be declined. And anything you might need back quickly should not go in by card, because the withdrawal fee makes the round trip expensive.",
+          "A short checklist covers the decision. Is the amount under the broker's daily card limit and under your bank's daily card limit. Is the card a debit card in your own name. Do you need the money to trade today, or can it wait for a bank transfer. And do you have a free withdrawal route, a linked bank account, for getting the money back out. If any answer is no, use the bank transfer.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I buy stocks directly with a debit card?",
+        a: "No. You use the card to deposit money into a brokerage account, then buy shares with the cash balance. No broker sells shares at a card checkout. Robinhood and Webull accept debit card deposits; most other large brokers ask you to fund by bank transfer or wire.",
+      },
+      {
+        q: "Which brokers accept debit card deposits?",
+        a: "Robinhood and Webull accept debit card deposits. Robinhood allows up to $25,000 per deposit with no fee, and Webull allows up to $10,000 a day and $70,000 a week, also free. Fidelity, Schwab and SoFi do not list debit card deposits, offering bank transfer, wire and check instead.",
+      },
+      {
+        q: "Is there a fee to deposit with a debit card?",
+        a: "Robinhood and Webull charge no fee for debit card deposits, though your own bank could charge a fee in some cases, so check the card's terms. Withdrawing to a debit card is different: Robinhood charges 1.75 percent, from $1 to $150, so withdraw by bank transfer instead.",
+      },
+      {
+        q: "How much can I deposit with a debit card?",
+        a: "Robinhood allows up to $25,000, and Webull allows $10,000 a day, up to 50 deposits a day, and $70,000 a week. Your bank may set a lower daily card limit of its own, and that limit applies too.",
+      },
+      {
+        q: "Can I fund a brokerage account with a credit card?",
+        a: "Generally no. Brokers accept debit cards, bank transfers and wires, not credit cards, because a debit card moves money you already hold while a credit card would mean investing with borrowed money. Robinhood's deposit screen rejects credit card numbers.",
+      },
+    ],
+    sources: [
+      { label: "Robinhood: Transfer types", url: "https://robinhood.com/us/en/support/articles/transfer-types/" },
+      { label: "Webull: Debit Card Deposits", url: "https://www.webull.com/help/faq/11061-Debit-Card-Deposit" },
+      { label: "StockBrokerReview: Broker Account Funding Methods", url: "https://stockbrokerreview.com/blog/broker-account-funding-methods-deposit-and-withdrawal-options/" },
+      { label: "Syntaqx: Funding and Account Transfers", url: "https://www.syntaqx.com/books/investing-and-digital-assets/funding-and-transfers" },
+    ],
+    status: "published",
   }
 ];
 

@@ -2428,6 +2428,131 @@ export const ARTICLES: Article[] = [
       { label: "Syntaqx: Funding and Account Transfers", url: "https://www.syntaqx.com/books/investing-and-digital-assets/funding-and-transfers" },
     ],
     status: "published",
+  },
+  {
+    slug: "truck-stock-inventory-app",
+    title: "Truck Stock Inventory App: How Field Service Teams Track Van Stock",
+    excerpt:
+      "A truck stock app treats each van as its own stock location. Here is what to carry, how to set par levels, and which apps field teams actually use.",
+    category: "stock-management",
+    primaryKeyword: "truck stock inventory app",
+    secondaryKeywords: ["trunk stock inventory", "truck stock inventory", "van stock inventory app", "trunk stock"],
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    readingMinutes: 9,
+    image: "/images/truck-stock-inventory-app.svg",
+    imageAlt:
+      "A service van with labelled parts bins, a phone scanning a barcode, and a stock list with reorder markers",
+    intro:
+      "Truck stock is the parts a field technician carries in the van so common jobs finish on the first visit. The names vary: truck stock, van stock, trunk stock and bin stock all mean the same thing. An app earns its place by treating each van as its own stock location, with a set list, a count, and a restock routine, instead of leaving it to memory.",
+    takeaways: [
+      "Truck stock, van stock, trunk stock and bin stock are the same thing: the parts a technician carries to finish common jobs on the first visit.",
+      "Build the stock list from your own job history, set a par level and a reorder point for each part, and give every van the same core list in the same bins.",
+      "The apps that do this well treat each van as a stock location, record transfers from the warehouse, scan parts onto jobs, and work offline.",
+      "Small teams usually do best with a dedicated inventory app such as Sortly alongside their scheduling tool, while larger shops get truck stock inside a full field service platform such as ServiceTitan or FieldPulse.",
+    ],
+    sections: [
+      {
+        heading: "What truck stock is, and why the names vary",
+        paragraphs: [
+          "Truck stock is the stock a field technician carries in the service vehicle: the fittings, filters, valves and consumables needed to finish the common jobs of the day without a trip to the supply house. The trade calls it several names. Truck stock and van stock describe the vehicle. Trunk stock is the older term, from the days when parts rode in the boot of a car. Bin stock describes how the parts are stored, in labelled bins and drawers inside the van. They all mean the same thing, and the search terms in this cluster point at the same question: how do you know what is on each van, and how do you keep it that way.",
+          "The reason it matters is the second visit. When the part a job needs is not on the van, the technician drives to the supply house or books a return visit, and the job costs twice the time for the same revenue. A stocked van finishes the job on the first visit, and field service guides call first-visit completion one of the biggest drivers of profit.",
+          "The losses run the other way too. Parts go missing when nobody records what left the van. Stock sits forgotten in a bin until it is obsolete. And ten vans each carrying too much of the same slow-moving part tie up cash that could be used elsewhere. The fix is the same in each case: know what is on each truck, set a target for each part, and replenish to that target on a rhythm. An app helps only if it supports those three habits.",
+        ],
+      },
+      {
+        heading: "What belongs on the truck",
+        paragraphs: [
+          "Start from your own job history, not from a supplier catalogue. Pull the last six to twelve months of invoices or job records and list every part that was fitted, ranked by how often it was used. The parts at the top of that list belong on every truck. The parts used a few times a year belong on one or two trucks, or stay in the shop until a job calls for them.",
+          "Split the list into three groups. Fast movers are the parts you fit every week: filters for an HVAC technician, common fuses for an electrician, fill valves for a plumber. Slow movers are needed now and then, so carry a small number and watch the usage. Obsolete stock is anything that has not moved in ninety days or more: pull it back to the warehouse, move it to a van that can use it, or write it off.",
+          "Give every van the same core list, stored in the same bins in the same place. A technician who borrows another van should be able to find a part without looking. Specialist vans, for drains, installs or commercial work, get the core list plus their own additions.",
+        ],
+        subsections: [
+          {
+            heading: "A sample par sheet for a plumbing van",
+            paragraphs: [
+              "A par level is the target quantity of a part you want on the truck at all times. The plumbing example below comes from a field service guide, and it shows the shape of a par sheet rather than a list to copy. Your numbers come from your own job history. Wax rings, six on board with a reorder point of two. Supply lines, ten with a reorder point of four. Fill valves, four with a reorder point of two. Common flappers, twelve with a reorder point of four. P-traps, four with a reorder point of two. Quarter-turn shutoff valves, eight with a reorder point of three. Pipe thread tape, ten with a reorder point of three.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Set par levels and reorder points",
+        paragraphs: [
+          "The par level answers how many should be on the truck. The reorder point answers at what count you restock. The simple rule is to set the reorder point at the average usage during the time a restock takes, plus a small safety buffer. A truck that uses about two fill valves a week, restocked weekly, sets its reorder point around two or three, so the technician is never down to nothing before the next replenishment. Cheap fast movers get a generous buffer. Slow, expensive or bulky parts get a lean one.",
+          "A second rule of thumb covers the same ground from the other side: the quantity to carry is the average daily usage multiplied by the lead time in days, plus safety stock. The numbers come from what your technicians actually use, and they change as the work changes, so review the list every quarter and adjust the parts that keep running out or never move.",
+          "Set the levels per item, per van. Six wax rings and one specialty pump are not the same decision, and a van that works a different territory may need a different mix. The point of writing the numbers down is that restocking stops being a judgement call: when a part hits its number, it goes on the restock list.",
+        ],
+      },
+      {
+        heading: "What a truck stock inventory app should do",
+        paragraphs: [
+          "An app is worth paying for when it does four things. It treats each van as its own stock location, with its own count, rather than one big pile for the whole company. It records every move between the warehouse and a van, so both counts stay right. It lets a technician log a part to a job in seconds, ideally by scanning a barcode, so the van count drops and the job gets its material cost at the same time. And it works offline, because vans spend their days in basements and on roofs where the signal is poor.",
+          "Two kinds of product do this. Dedicated inventory apps sit alongside whatever scheduling tool you already use. Full field service platforms bundle truck stock with dispatch, quoting and invoicing. Which kind fits depends on the size of the team and whether the scheduling side already works.",
+        ],
+        subsections: [
+          {
+            heading: "Sortly, the dedicated inventory app",
+            paragraphs: [
+              "Sortly is the best known dedicated option, and it is a good fit for a small team that already likes its scheduling tool. It is visual and phone-first: photograph an item, put it in a folder that mirrors a van or a warehouse shelf, print a QR label and scan it later. It supports barcode and QR scanning, low stock alerts, custom fields for serial numbers and costs, and offline access on the phone. Its free plan covers 100 unique items for one user, which is enough to test it on one van before paying. Our guide to stock management software for Mac covers Sortly in more detail.",
+            ],
+          },
+          {
+            heading: "ServiceTitan and FieldPulse, the full platforms",
+            paragraphs: [
+              "ServiceTitan has the most complete truck and warehouse inventory of the big field service platforms. Each truck and warehouse is a separate stock location, each item gets minimum and maximum reorder points at each location, and the system builds restock recommendations from what technicians use on jobs, which turn into replenishment purchase orders. Pricing is by quote, so it suits shops with eight or more vans rather than a two-van outfit.",
+              "FieldPulse takes a similar approach on a smaller scale. Its help centre describes inventory hubs that keep a separate count for each truck, van or warehouse, with each user tied to one hub so parts are deducted from the right vehicle when a job is invoiced, and purchase orders created when stock hits its reorder level. It is also priced by quote. A demo of either tool should show the truck count, the automatic deduction and a purchase order before you sign anything.",
+            ],
+          },
+          {
+            heading: "Jobber, Housecall Pro and the add-on route",
+            paragraphs: [
+              "Jobber and Housecall Pro are the scheduling tools most small trade businesses start with, and their inventory is thinner. A recent comparison of field service software found that Jobber, Housecall Pro and Kickserv document no full stock module: they handle materials on jobs, which helps with job costing, but they do not keep a live count per van. Jobber's Core plan is listed from $29 a month billed annually, with job costing on the higher Grow tier.",
+              "The usual answer for a small shop on Jobber or Housecall Pro is to add a dedicated inventory app rather than change the scheduling tool. Sortly pairs with either, and specialist tools such as Ply or Opsler are built for exactly this gap: they track stock across warehouses, trucks and job sites, set usage-based minimum and maximum levels with low-stock alerts, and connect to Jobber, Housecall Pro and QuickBooks. Service Fusion is the other published-price option, with inventory on its Plus plan, listed at $339 a month billed annually. Prices change, so read the vendor's own pricing page before deciding.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Running it day to day",
+        paragraphs: [
+          "The app is the easy half. The routine is the hard half, and it has three parts. Restock to par every week, as the backbone: each van is topped back up from the warehouse, fast movers stay stocked, and the counts reset to a known state. Count on a schedule between restocks: cycle counts spot-check a handful of items per van each week, so over a month the whole van has been counted without ever stopping work for a full inventory. And log every part to the job it went on, at the moment it is used, so the count drops in real time and the restock list builds itself.",
+          "Charge every part to a job. A part that leaves the van without a job attached is a cost nobody sees, and a job that shows no material cost looks more profitable than it is. When the part is logged to the job, the truck count drops and the part's cost lands on that job at the same time, so the margin you see is the margin you made.",
+          "Start with one van. Build its par sheet from your top twenty parts, set a par level and a reorder point for each, restock to par, and record every transfer from the warehouse. Run that van for a month and compare it with the others: fewer second visits, fewer supply house runs, and a count you can trust. Then roll the same list and the same routine out to the rest of the fleet. Our guide to barcode stock management software covers the scanning side of the same routine, and our guide to spare parts stock management covers reorder points and cycle counts from the storeroom side.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is trunk stock?",
+        a: "Trunk stock is the inventory a field service technician carries in the vehicle, so common jobs can be finished without a trip to the supply house. It is the same thing as truck stock, van stock or bin stock. It usually covers the fastest-moving parts for the trade, plus consumables such as screws, wire nuts and tape.",
+      },
+      {
+        q: "What is the best truck stock inventory app?",
+        a: "It depends on the size of the team. A small team that already likes its scheduling tool usually does best with a dedicated inventory app such as Sortly, which tracks stock per van with barcode scanning and a free plan for 100 items. A larger shop with eight or more vans usually gets more from a full platform such as ServiceTitan or FieldPulse, where truck stock, dispatch and invoicing sit in one system.",
+      },
+      {
+        q: "Can I track truck stock in a spreadsheet?",
+        a: "You can, for one van, for a while. A spreadsheet answers how many parts you own, but it cannot say which van holds them, it cannot record a transfer from the warehouse, and it cannot deduct a part when a technician fits it on a job. Once stock moves between a warehouse and more than one van, the spreadsheet goes stale. That is the point where an app earns its keep.",
+      },
+      {
+        q: "How often should I count van stock?",
+        a: "Restock to par every week as the backbone, and cycle count a handful of items per van each week so the whole van is counted over a month. The best case is logging parts as they are used, so counts stay current in real time. A full count of every van is worth doing when the numbers drift, or at least once a quarter.",
+      },
+      {
+        q: "How much does truck stock software cost?",
+        a: "Dedicated inventory apps start low: Sortly has a free plan for 100 items and one user, with paid plans from around $24 a month. Full field service platforms cost more and are usually priced by quote, with Service Fusion the cheapest published-price option at $339 a month billed annually for its Plus plan. Jobber's Core plan is listed from $29 a month billed annually, but its inventory is limited to materials on jobs rather than live counts per van.",
+      },
+    ],
+    sources: [
+      { label: "CRMb: How to Manage Truck Stock Inventory for Field Techs", url: "https://www.crmb.io/blog/truck-stock-inventory-for-field-techs" },
+      { label: "Field Service Software: Bin Stock and Van Inventory", url: "https://fieldservicesoftware.io/glossary/bin-stock-van-inventory/" },
+      { label: "Switchboard: How to Manage Van Inventory (Truck Stock)", url: "https://www.theswitchboard.io/resources/how-to-manage-van-inventory" },
+      { label: "Field Service Software: Trunk Stock Optimization", url: "https://fieldservicesoftware.io/glossary/trunk-stock-optimization/" },
+      { label: "Sortly: 5 Best Field Service Inventory Management Software for 2026", url: "https://www.sortly.com/blog/field-service-inventory-management-software/" },
+      { label: "Field Software Guide: Field Service Inventory Management Software (2026) Compared", url: "https://fieldsoftwareguide.com/guides/field-service-inventory-management-software" },
+    ],
+    status: "published",
   }
 ];
 

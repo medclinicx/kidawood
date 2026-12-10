@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Can international students invest in stocks: a passport and student ID beside a rising chart</title>
+  <desc id="d">A simple passport and student ID card, beside a rising chart line and the words Can International Students Invest in Stocks.</desc>
+  <rect width="1200" height="675" fill="#eef3f8"/>
+  <rect x="180" y="90" width="330" height="430" rx="14" fill="#0f2a4a"/>
+  <rect x="180" y="90" width="330" height="430" rx="14" fill="none" stroke="#0e7a5f" stroke-width="4"/>
+  <circle cx="345" cy="230" r="62" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="345" cy="215" r="22" fill="#ffffff"/>
+  <path d="M295 300 q50 -55 100 0 z" fill="#ffffff"/>
+  <rect x="225" y="345" width="240" height="20" rx="6" fill="#ffffff" opacity="0.85"/>
+  <rect x="225" y="385" width="170" height="16" rx="6" fill="#ffffff" opacity="0.55"/>
+  <text x="225" y="460" font-family="Arial, sans-serif" font-size="30" fill="#ffffff">PASSPORT</text>
+  <rect x="560" y="330" width="300" height="190" rx="12" fill="#ffffff" stroke="#0f2a4a" stroke-width="3"/>
+  <rect x="585" y="355" width="70" height="80" rx="8" fill="#0e7a5f"/>
+  <circle cx="620" cy="385" r="16" fill="#ffffff"/>
+  <path d="M595 430 q25 -28 50 0 z" fill="#ffffff"/>
+  <rect x="675" y="360" width="150" height="16" rx="6" fill="#0f2a4a" opacity="0.8"/>
+  <rect x="675" y="390" width="110" height="12" rx="6" fill="#0f2a4a" opacity="0.45"/>
+  <rect x="675" y="415" width="130" height="12" rx="6" fill="#0f2a4a" opacity="0.45"/>
+  <text x="585" y="480" font-family="Arial, sans-serif" font-size="24" fill="#0f2a4a">STUDENT ID</text>
+  <polyline points="920,420 980,360 1030,385 1090,300 1150,320" fill="none" stroke="#0e7a5f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1150" cy="320" r="9" fill="#0e7a5f"/>
+  <polyline points="920,470 980,470 980,520 1090,520" fill="none" stroke="#0f2a4a" stroke-width="3" opacity="0.25"/>
+  <text x="600" y="610" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#0f2a4a" text-anchor="middle">Can International Students Invest in Stocks?</text>
+</svg>

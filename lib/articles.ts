@@ -2553,6 +2553,122 @@ export const ARTICLES: Article[] = [
       { label: "Field Software Guide: Field Service Inventory Management Software (2026) Compared", url: "https://fieldsoftwareguide.com/guides/field-service-inventory-management-software" },
     ],
     status: "published",
+  },
+  {
+    slug: "can-international-students-invest-in-stocks",
+    title: "Can International Students Invest in Stocks? F-1 Rules, Taxes and Brokers",
+    excerpt:
+      "Yes, international students can buy US stocks. Investing is passive income, not work. Here are the visa rules, the taxes and the brokers that accept students.",
+    category: "investing",
+    primaryKeyword: "can international students invest in stocks",
+    secondaryKeywords: ["can international student invest in stocks", "f-1 visa invest in stocks", "international student stock market taxes", "invest in us stocks without ssn"],
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    readingMinutes: 9,
+    image: "/images/can-international-students-invest-in-stocks.svg",
+    imageAlt:
+      "A passport and a student ID card beside a rising stock chart and a brokerage account balance",
+    intro:
+      "Yes, international students can buy stocks in the United States. Buying shares for your own account counts as passive investing, not employment, so it does not break the work limits on an F-1 or J-1 visa. The part that needs care is tax. Your tax status decides how dividends and gains are taxed, and the broker you choose decides what ID you need to open an account.",
+    takeaways: [
+      "International students can legally buy US stocks. Investing is passive income, not employment, so it fits within F-1 and J-1 visa rules.",
+      "Most F-1 students are nonresident aliens for tax in their first five calendar years, which changes how dividends and capital gains are taxed.",
+      "Dividends from US companies are usually withheld at 30 percent, or a lower treaty rate, while gains from selling shares are often untaxed if you spent under 183 days in the US that year.",
+      "You can open a brokerage account with an SSN or an ITIN, and some brokers accept a passport with a W-8BEN form. Keep it passive and file the right tax forms each year.",
+    ],
+    sections: [
+      {
+        heading: "Yes, you can invest. Here is why the rules allow it",
+        paragraphs: [
+          "No US law stops a non-citizen from owning shares in a public company. The Securities and Exchange Commission regulates how markets work and how securities are sold. It does not set rules about the immigration status of the buyer. The barrier most students hit is not a law. It is a brokerage application that asks for a tax number they do not have yet.",
+          "The visa side is just as clear. An F-1 visa limits the work you can do, on campus jobs, curricular practical training and optional practical training, and it bars unauthorised off-campus employment. Those limits cover services and labour. Buying shares, holding them and collecting dividends involves no service to anyone, so immigration rules treat the returns as passive income rather than work.",
+          "The tax code backs that up. Under 26 U.S.C. section 864(b)(2), trading stocks or securities for your own account is excluded from the definition of a trade or business in the United States, even if you place the trades yourself or through a broker. IRS Publication 519, the tax guide for aliens, restates the same point in plain terms. If your only US business activity is trading shares for your own account, you are not engaged in a US trade or business.",
+          "The same logic applies across student visa types. F-1, J-1 and M-1 students all hold passive investment rights, and those rights do not change when you move onto curricular or optional practical training. What can change over time is your tax status, which is a separate question from your visa, and it is covered below.",
+        ],
+      },
+      {
+        heading: "Where the line sits: passive investing versus work",
+        paragraphs: [
+          "The safe ground is easy to describe. Buying shares in a company or a fund, holding them for months, and making an occasional trade is passive investing. Broad index funds and ETFs fit here naturally, because they need few trades and no daily attention. That is the pattern the rules are built around.",
+          "The risk starts when trading looks like a job. Dozens of trades a day, hours spent watching charts, and trading income as your main source of support can lead an immigration officer to see self-employment rather than investing. There is no published number of trades that marks the line. Officers look at how often and how systematically you trade, how much time it takes, and whether the activity resembles a business.",
+          "Two habits keep you on the safe side. First, keep the volume low, a few trades a month or a quarter rather than a few a day. Second, never offer trading services to other people, even for free. Advertising a service or managing someone else's money crosses from personal investing into work, and that is where visa trouble starts.",
+          "If an officer asks about your income at a visa renewal or a green card interview, be ready to explain it plainly. Investment income from a personal brokerage account is a normal answer. Keep your trade records and tax filings so the explanation is easy to back up.",
+        ],
+      },
+      {
+        heading: "Work out your tax status before you trade",
+        paragraphs: [
+          "Tax status and immigration status are two different things, and the tax side decides what you owe. The IRS sorts foreign nationals into resident aliens and nonresident aliens, and the test it uses is the substantial presence test. You meet it if you were in the US for at least 31 days in the current year and 183 days over a three-year window, counting all days this year, a third of last year's days and a sixth of the year before.",
+          "Students get a long head start. People on F, J, M or Q student visas are exempt individuals for their first five calendar years, so those days do not count toward the test at all. Any part of a calendar year counts as a full year for this purpose, so a student who arrived in December still uses up one of the five years. Most F-1 students are therefore nonresident aliens for tax in their first years in the US.",
+          "After the five years run out, your days start counting, and many long-term students become resident aliens. That changes the tax picture completely. A resident alien is taxed much like a US citizen, files Form 1040, and gives the broker a W-9. A nonresident alien files Form 1040-NR, files Form 8843 as an exempt individual while the exemption lasts, and gives the broker a W-8BEN instead.",
+          "Get this step right before you open an account, because the broker will ask for the matching form. Your university's international student office can usually confirm which category you fall in, and a tax adviser is worth the cost if your history is complicated, for example if you studied in the US before, changed visa types, or spent years here already.",
+        ],
+      },
+      {
+        heading: "How dividends and capital gains are taxed",
+        paragraphs: [
+          "Dividends and capital gains are taxed in very different ways for a nonresident alien, and the split catches many new investors by surprise. Dividends from US companies are US-source income, taxed at a flat 30 percent, or at a lower rate if your home country has a tax treaty with the US. For many treaty countries the rate is 15 percent. Your broker withholds the tax before the money reaches you and reports it on Form 1042-S, so you usually never handle the payment yourself.",
+          "Gains from selling shares are treated far more lightly. If you were in the United States for less than 183 days during the tax year, capital gains are generally exempt, unless they are connected with a US trade or business. A student who arrived in August and sold shares in December would normally owe no US tax on the gain. The exemption comes from the sourcing rules: a gain on personal property such as shares is generally sourced to the seller's country of residence, not to where the trade happened.",
+          "The picture flips at 183 days of presence in the tax year. Your net gain from sales of capital assets, gains minus losses, is then taxed at 30 percent, or at a lower treaty rate. Note that this 183-day capital gains rule is a separate test from the 183-day substantial presence test, even though the number is the same. A student can be a nonresident alien for tax and still trip the capital gains rule by spending most of the year in the US.",
+          "Federal tax is only half the picture. Some states tax investment income as well, and state rules do not follow the federal exemptions, so check the rules in the state where you live and study. And remember that your home country may tax the same income too. A treaty can reduce double taxation, but the US rules in this article are only the US side of the story.",
+        ],
+        subsections: [
+          {
+            heading: "The split at a glance",
+            paragraphs: [
+              "Dividends from US companies: taxed at 30 percent, or a lower treaty rate, withheld by your broker. Gains from selling shares, under 183 days in the US that year: generally exempt for a nonresident alien. Gains from selling shares, 183 days or more in the US that year: net gain taxed at 30 percent, or a lower treaty rate. Interest-related dividends and some short-term capital gain dividends from US mutual funds can also escape the 30 percent tax, and the fund says so in writing when that applies.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Opening a brokerage account without an SSN",
+        paragraphs: [
+          "Every US broker has to collect a tax identification number before opening an account. If you have work authorisation, an on-campus job, curricular practical training or optional practical training, you can get a Social Security number, and that opens the door at almost every broker. Without work authorisation, the route is an Individual Taxpayer Identification Number, an ITIN, which you apply for from the IRS with Form W-7 and your passport. It takes several weeks, so start it early.",
+          "As a nonresident alien you will also complete Form W-8BEN, which certifies your foreign status to the broker and claims any lower treaty withholding rate. The form is normally completed during the application, online or on paper, and it needs renewing every three years. A resident alien fills in a W-9 instead, so getting your tax status right first really does matter.",
+          "Broker policies vary, and they change, so treat this as a starting point rather than a guarantee. Interactive Brokers is the most widely recommended option for students without an SSN. It accepts non-resident applicants with a passport and a W-8BEN, and its cash accounts have a zero minimum deposit. Fidelity accepts an ITIN in place of an SSN. Charles Schwab runs an international account for non-US residents, also on a W-8BEN. Robinhood and several other popular apps generally require an SSN, so they are usually out of reach until you have one.",
+          "If an online application will not accept your ITIN, do not take that as a final answer. Call the broker or ask for a paper application, which often works when the web form does not. You will fund the account from a US bank account by ACH transfer, or by international wire transfer if your bank is abroad. Our guide to buying stocks with a debit card covers funding a brokerage account from a card, and the limits that come with it.",
+        ],
+      },
+      {
+        heading: "A simple way to start",
+        paragraphs: [
+          "Start small, with money you can afford to leave invested for a year or more. Tuition, rent and living costs come first, and the market can fall as well as rise, so money you need next semester should never be in shares. A broad ETF or index fund is the usual first step for a beginner, because one purchase spreads your money across hundreds of companies and needs little attention after that.",
+          "Keep a record of every trade, every dividend and every form you file. Your broker will send a 1099 or a 1042-S each year, and you will need those numbers at tax time. File a tax return every year you have US income, even if you owe nothing, and file Form 8843 while you are an exempt individual. The forms are the proof that your investing was above board.",
+          "Tell your broker your correct tax status and keep the W-8BEN current. If your status changes, after five years in the US for example, tell the broker and switch to the matching form. And if anything about your situation is unusual, a second visa, a previous stay, or income from your home country, ask your university's international office or a tax adviser before you trade. A short conversation now is cheaper than a tax or visa problem later.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need a Social Security number to invest as an international student?",
+        a: "Not always. An SSN makes it easiest, and you can get one if you have work authorisation such as an on-campus job, CPT or OPT. Without one, apply for an ITIN from the IRS with Form W-7, or choose a broker that opens accounts for non-residents with a passport and a W-8BEN form, such as Interactive Brokers.",
+      },
+      {
+        q: "Will investing affect my F-1 visa status?",
+        a: "No, as long as it stays passive. Buying and holding shares for your own account is not employment, so it does not break the work limits on an F-1 visa. It becomes a risk only if trading turns into something that looks like a job, with frequent trades, long hours and trading as your main income, or if you start offering trading services to others.",
+      },
+      {
+        q: "Do international students pay tax on stocks?",
+        a: "It depends on the type of income and your tax status. As a nonresident alien, dividends from US companies are usually withheld at 30 percent, or a lower treaty rate. Gains from selling shares are generally exempt if you spent under 183 days in the US that year, and taxed at 30 percent on the net gain if you spent 183 days or more. File Form 1040-NR each year you have US investment income.",
+      },
+      {
+        q: "Can I use Robinhood as an international student?",
+        a: "Usually not without an SSN, because Robinhood's application generally requires one. Brokers with more flexible requirements for international students include Interactive Brokers, which accepts a passport and a W-8BEN, Fidelity, which accepts an ITIN, and Charles Schwab's international account. Check the broker's current requirements before applying, because policies change.",
+      },
+      {
+        q: "What tax forms do international student investors need?",
+        a: "Give your broker a W-8BEN if you are a nonresident alien, or a W-9 if you are a resident alien. Each year, file Form 8843 while you are an exempt individual, and file Form 1040-NR if you have US investment income. Your broker will send a 1042-S showing dividends and withholding, or a 1099 if you are a resident alien.",
+      },
+    ],
+    sources: [
+      { label: "IRS Publication 519 (2025), U.S. Tax Guide for Aliens", url: "https://www.irs.gov/publications/p519" },
+      { label: "ISOA: Can International Students Invest in the U.S. Stock Market?", url: "https://www.isoa.org/blog/can-international-students-invest-in-the-us-stock-market" },
+      { label: "LegalClarity: Can F1 Students Invest in Stocks? Rules and Taxes", url: "https://legalclarity.org/can-f1-students-invest-in-stocks-in-the-u-s/" },
+      { label: "UC San Diego: Taxes, Residency for Tax Purposes", url: "https://blink.ucsd.edu/sponsor/hr/divisions-units/data/hr-payroll/foreign/visitors/residency.html" },
+      { label: "ITIN.net: U.S. Stock Taxes for Nonresidents, Dividends vs Capital Gains", url: "https://www.itin.net/blog/us-stock-dividends-capital-gains-tax-nonresidents" },
+    ],
+    status: "published",
   }
 ];
 

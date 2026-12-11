@@ -2669,6 +2669,116 @@ export const ARTICLES: Article[] = [
       { label: "ITIN.net: U.S. Stock Taxes for Nonresidents, Dividends vs Capital Gains", url: "https://www.itin.net/blog/us-stock-dividends-capital-gains-tax-nonresidents" },
     ],
     status: "published",
+  },
+  {
+    slug: "stock-barcode-system",
+    title: "Stock Barcode System: Labels, Scanners and Software Explained",
+    excerpt:
+      "A stock barcode system is labels, scanners, a printer and software working together. Here is what each part does and how to set one up without waste.",
+    category: "stock-management",
+    primaryKeyword: "stock barcode system",
+    secondaryKeywords: ["barcode system for stock", "stock barcode scanner", "barcode labels for stock", "inventory barcode system"],
+    publishedAt: "2026-12-11",
+    updatedAt: "2026-12-11",
+    readingMinutes: 10,
+    image: "/images/stock-barcode-system.svg",
+    imageAlt:
+      "A warehouse shelf with barcode labels on boxes, a handheld scanner, and a label printer printing a fresh stock label",
+    intro:
+      "A stock barcode system is four parts working together: a code for each product or location, labels that carry the code, scanners that read them, and software that keeps the count. Most businesses do not need all of it on day one. Start with the codes and labels you already have, add scanning where stock moves most, and let the software record each move as it happens.",
+    takeaways: [
+      "A barcode is only a printed number. The system around it, the product record, the scan points and the routine, is what keeps the stock count right.",
+      "Use the manufacturer barcode already on a product where you can. You only need your own codes for unlabelled stock, shelf locations, cases and items you make or pack yourself.",
+      "For new scanners, a 2D handheld imager is the safe default. It reads ordinary barcodes, QR codes and codes on phone screens, where a 1D laser scanner cannot.",
+      "Match the label to how long it must last. Direct thermal suits short-life shipping labels, while thermal transfer suits stock, bin and asset labels that stay in place.",
+    ],
+    sections: [
+      {
+        heading: "What a stock barcode system actually is",
+        paragraphs: [
+          "People often use the phrase to mean the scanner, or the software, but a working system has four parts. First, a code that stands for each product, and often for each shelf, bin or van as well. Second, a label that carries that code in a form a scanner can read. Third, a scanner, which may be a handheld device, a counter scanner or a phone camera. Fourth, software that holds the product record and updates the count every time a code is scanned.",
+          "The barcode itself holds very little. As GS1 US puts it, a linear barcode such as a UPC is a pattern of lines and spaces representing a number, the Global Trade Item Number, or GTIN. The scanner reads the number, and the software looks the number up in its database to find the product name, price, location and quantity. That is why the same label can drive a till, a stock count and a reorder list at once: all three are reading the same number and asking the database a different question.",
+          "This also explains where systems fail. A perfect label on the wrong box, a product record with the wrong code typed in, or a scan point that staff skip when they are busy will all put the count wrong, and no scanner can fix that. Our guide to barcode stock management software covers the software side in detail. This article covers the whole setup, hardware and labels included, so the parts match each other before you spend money.",
+        ],
+      },
+      {
+        heading: "The codes: use what is on the product first",
+        paragraphs: [
+          "Most packaged goods already carry a manufacturer barcode, usually a UPC-A in the United States and Canada or an EAN-13 in most other countries. If your software can record that number against the product, you may not need to label those items at all. Receiving, selling and counting can all scan the code that is already there. Relabelling everything is slow, and every new label is a chance to put the right code on the wrong product.",
+          "You need your own codes for the gaps: loose or unlabelled stock, items you make, assemble or pack yourself, shelf and bin locations, cases and pallets, and individual items you track by serial number. For labels only your own team will scan, a simple internal code in Code 128, or a QR code where labels are small or phones do the scanning, is usually enough. Nobody outside the business needs to recognise those numbers, so there is nothing to register.",
+          "Registering matters when the product leaves your building under your own brand and other shops or marketplaces must recognise it. That is where GS1 comes in. GS1 US licenses a single GTIN for $30 with no annual renewal fee, for businesses with only a few products, and a GS1 Company Prefix from $250 plus $50 a year for 10 numbers, rising with the number of products you need to identify. Each size, colour and pack count is a separate product and needs its own number, so count variants, not product lines, before choosing. Prices can change, so check the GS1 US page before you buy.",
+        ],
+        subsections: [
+          {
+            heading: "Which barcode type for which job",
+            paragraphs: [
+              "A short guide to the types you will meet. UPC-A and EAN-13 are the retail product codes, read at tills everywhere. Code 128 is the general purpose choice for internal stock, shelf and asset labels, because it holds letters and numbers in a compact label. GS1-128 is its structured cousin for cartons and pallets, where the label also carries batch numbers, dates or a pallet identity. QR codes and GS1 DataMatrix are 2D codes: they hold more data in a small square, read well from phone cameras, and suit small labels, serialised items and anything a customer might scan. ITF-14 appears on outer cases, including cases printed directly onto cardboard.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Scanners: the choice that shapes the routine",
+        paragraphs: [
+          "The first decision is 1D or 2D. A 1D laser scanner reads ordinary barcodes and nothing else. It cannot read a QR code, and laser models cannot read codes shown on a phone or tablet screen. A 2D imager reads 1D barcodes as well as QR codes and DataMatrix, reads screens, and usually copes better with damaged or poorly printed labels. For a new purchase the price gap is small, so a 2D imager is the sensible default unless you are certain you will only ever scan retail barcodes.",
+          "The second decision is how the scanner is held and connected. A corded handheld suits a till, a packing bench or a receiving desk where the operator stays in one place, and it needs no charging. A cordless handheld, connected by Bluetooth, suits stockrooms and warehouses where staff walk to the stock. A presentation scanner sits on the counter and reads items passed in front of it, which suits busy checkouts. Wearable ring scanners leave both hands free for picking and packing. A mobile computer, a rugged handheld with its own screen and apps, suits stock counts and picking where staff need to see quantities and locations, not just scan.",
+          "Zebra's DS2200 series shows what a general purpose handheld looks like in practice: the DS2208 is corded, the DS2278 is the Bluetooth version, both are 2D imagers, and Zebra states a scanning range of about 0.5 to 14.5 inches with no need to line the scanner up with the barcode. The DS2278 can pair with a Bluetooth computer, tablet or phone, and charge from a cable or a presentation cradle that also allows hands-free scanning. You do not need that exact model. You need to check the same points on any model: code types read, range, corded or cordless, drop and dust protection for your building, and whether your software accepts it.",
+          "Phones deserve an honest mention. A phone camera with your stock app is fine for light use, a small stockroom, a van, or a weekly count. It is slower than a dedicated scanner at a busy bench, it ties up a phone, and it struggles in poor light. Many businesses start with phones, prove the routine, then buy handheld scanners for the two or three places where scans happen all day. Our guide to truck stock inventory apps covers the phone-first route for field teams.",
+        ],
+      },
+      {
+        heading: "Labels and printers: match the label to its life",
+        paragraphs: [
+          "Label printing comes in two thermal types, and the difference is how long the label stays readable. Direct thermal printing darkens heat-sensitive label stock, with no ink or ribbon to load. It is simple and cheap to run, and it suits shipping labels, receipts and anything thrown away within weeks. Zebra warns that direct thermal labels are sensitive to heat, sunlight and rubbing, and are not used for lifetime identification, because overexposure can darken the label until the barcode cannot be read.",
+          "Thermal transfer printing melts ink from a ribbon onto the label. With the right label material and ribbon matched together, Zebra describes the result as the most durable label available, resistant to heat and moisture, with an image that cannot be rubbed off. That is the right choice for stock labels, bin and shelf labels, asset tags and anything that goes outdoors, into a freezer or near chemicals. It costs more per label, because you buy ribbon as well as labels, and the ribbon and label material must suit each other.",
+          "Size and placement matter as much as print type. A barcode needs clear space around it, a flat surface where possible, and print dark and sharp enough for the scanner at the distance staff will use. Put the human-readable code and product name on the label too, so a damaged label can still be typed in and replaced. Then test before you commit: print a small batch, stick labels on real stock in real places, and scan them with the actual scanners and phones your team will use, in the actual light of the stockroom.",
+        ],
+      },
+      {
+        heading: "Setting the system up, in a sensible order",
+        paragraphs: [
+          "Start with the product list, not the hardware. Clean up names, remove duplicates, and record the barcode number against each product, starting with the manufacturer codes already on your stock. Decide your own code pattern for unlabelled items and locations, and write it down so new products follow the same pattern. A tidy list is dull work, but every later step depends on it.",
+          "Next, choose your scan points: the moments when stock changes. For most businesses that is goods arriving, stock moving to a shelf or another site, items picked or sold, and items written off or returned. Each scan point needs a scanner or phone within reach and a screen that makes the right action the easy action. If recording a move takes longer than the move itself, staff will batch it, guess it or skip it, and the count will drift.",
+          "Then pilot it in one area. One aisle, one product range or one van, labelled and scanned properly for a few weeks, will show you the label sizes that peel, the codes that will not read, and the steps staff find slow, while the cost of fixing them is small. Count that area by hand at the start and again after a month. If the system count and the shelf agree more closely than before, roll the same pattern out to the rest of the stock. Our stock management section has related guides for pharmacies, grocery stores and spare parts, where the same system is set up around expiry dates, fast turnover or storeroom bins.",
+        ],
+      },
+      {
+        heading: "What it costs, and where people overspend",
+        paragraphs: [
+          "The honest answer is that cost follows scope. A small shop can start with phone scanning, a basic stock app and a roll of labels for very little. A warehouse with several scan points, cordless rugged scanners, a thermal transfer printer and location labels for every bin is a different budget. The parts to price are the software subscription, scanners for each scan point plus a spare, the printer, labels and ribbon as running costs, and GS1 numbers if you sell own-brand products through other retailers or marketplaces.",
+          "The common overspends are easy to avoid. Buying rugged warehouse scanners for a quiet stockroom. Relabelling products that already carry a usable manufacturer barcode. Printing shelf labels in direct thermal, then reprinting them when they fade. And buying hardware before checking that the software reads the code types and connects to the scanner models you chose. Price the whole system on paper, pilot one area, and let the pilot tell you where the money earns its keep.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What do I need for a stock barcode system?",
+        a: "Four parts: a code for each product and location, labels carrying those codes, scanners or phones to read them, and stock software that updates the count with each scan. Many businesses already have part of this, because packaged goods carry a manufacturer barcode and staff carry phones that can scan.",
+      },
+      {
+        q: "Do I need to register barcodes with GS1 for my own stock?",
+        a: "Not for internal use. Codes your own team scans, for stock, shelves and bins, can be your own numbers in Code 128 or QR form. GS1 registration matters when products under your brand must be recognised by other retailers or marketplaces. GS1 US licenses a single GTIN for $30 with no annual fee, and company prefixes from $250 plus $50 a year for 10 numbers.",
+      },
+      {
+        q: "Should I buy a 1D or 2D barcode scanner?",
+        a: "For most new purchases, buy a 2D imager. It reads ordinary 1D barcodes, QR codes and DataMatrix, reads codes on phone screens, and handles damaged labels better. A 1D laser scanner is cheaper but reads only linear barcodes and cannot read screens, which limits you later.",
+      },
+      {
+        q: "Can staff use phones instead of barcode scanners?",
+        a: "Yes, for light use. A phone camera with a stock app suits a small stockroom, a van or a weekly count. At a busy till, packing bench or receiving door, a dedicated handheld scanner is faster, works in poorer light and does not tie up a phone.",
+      },
+      {
+        q: "Direct thermal or thermal transfer labels for stock?",
+        a: "Thermal transfer for stock, bin and asset labels that must stay readable for months or years, or face heat, moisture, sunlight or chemicals. Direct thermal suits short-life labels such as shipping labels and receipts, because heat and light can darken it until the barcode will not scan.",
+      },
+    ],
+    sources: [
+      { label: "GS1 US: Create a Barcode, GTINs and Company Prefix pricing", url: "https://www.gs1us.org/upcs-barcodes-prefixes/create-a-barcode" },
+      { label: "GS1: Ten Steps to GS1 Barcode Implementation", url: "https://www.gs1.org/sites/default/files/ten_steps_to_barcode_implementation.pdf" },
+      { label: "Zebra: DS2200 Series Handheld Imagers specification sheet", url: "https://www.zebra.com/gb/en/products/spec-sheets/scanners/general-purpose-scanners/handheld/ds2200-series.html" },
+      { label: "Zebra: Direct Thermal vs Thermal Transfer Printing", url: "https://www.zebra.com/ap/en/resource-library/faq/difference-between-direct-thermal-and-thermal-transfer-printing.html" },
+    ],
+    status: "published",
   }
 ];
 

@@ -2779,6 +2779,112 @@ export const ARTICLES: Article[] = [
       { label: "Zebra: Direct Thermal vs Thermal Transfer Printing", url: "https://www.zebra.com/ap/en/resource-library/faq/difference-between-direct-thermal-and-thermal-transfer-printing.html" },
     ],
     status: "published",
+  },
+  {
+    slug: "canadian-stock-brokers-for-non-residents",
+    title: "Canadian Stock Brokers for Non-Residents: Who Will Open an Account?",
+    excerpt:
+      "Most Canadian brokers want Canadian residents. Questrade may open a margin account for some non-residents, and international brokers reach the TSX from abroad.",
+    category: "investing",
+    primaryKeyword: "canadian stock brokers for non residents",
+    secondaryKeywords: ["can non-residents open a brokerage account in canada", "questrade non-resident account", "buy canadian stocks from outside canada", "canadian brokerage account non-resident tax"],
+    publishedAt: "2026-12-12",
+    updatedAt: "2026-12-12",
+    readingMinutes: 11,
+    image: "/images/canadian-stock-brokers-for-non-residents.svg",
+    imageAlt:
+      "A Canadian flag beside a Toronto skyline, a passport, and a stock chart showing Canadian shares bought from abroad",
+    intro:
+      "Most Canadian stock brokers are built for people who live in Canada, so a non-resident often hits a residency wall before reaching any fees or features. There are still workable routes. Questrade says international residents can in most cases open a margin account only, while a large international broker can usually give you Toronto Stock Exchange access from your home country. Which route fits depends on where you live now, whether you used to live in Canada, and whether you need Canadian registered accounts.",
+    takeaways: [
+      "Wealthsimple is clear that it is not licensed to hold accounts for people living outside Canada, including Canadian citizens living abroad, and it requires a valid Social Insurance Number.",
+      "Questrade is the main Canadian exception worth checking. International residents can in most cases open a margin account only, and US residents in most cases cannot open an account at all, apart from possible exemptions for Canadian expats with an active RRSP.",
+      "If you simply want Canadian shares, an international broker that accepts your country of residence and offers Toronto Stock Exchange and TSX Venture trading is often the simpler route.",
+      "Canadian dividends paid to a non-resident face 25 percent Part XIII withholding tax before any treaty reduction, so your tax residence and the broker paperwork matter as much as the account itself.",
+    ],
+    sections: [
+      {
+        heading: "Start with residency, not with fees",
+        paragraphs: [
+          "Search results for Canadian brokers usually rank commissions, apps and account types. For a non-resident, none of that matters until the broker confirms it can legally hold an account for someone with your address and tax residence. Canadian investment dealers are regulated in Canada, and many are only set up to serve clients in Canadian provinces and territories. A Canadian passport does not fix that. Citizenship and residency are different tests, and brokers generally apply the residency one.",
+          "Wealthsimple states the position plainly. To open an account you must live in Canada as a Canadian citizen or with a valid Canadian visa, meet the age rule for your province or territory, and have a valid Social Insurance Number. It also says it is not licensed to hold accounts for individuals living outside Canada, including Canadian citizens living abroad. If you already hold an account there and move abroad, tell the firm and expect the account to be updated or closed rather than quietly carried on.",
+          "Bank-owned brokers and other Canadian platforms follow the same broad pattern, even when their pages talk to newcomers, students and foreign workers. Those offers are for people who now live in Canada, usually with a work permit, study permit or permanent residence and a Social Insurance Number. They are not an invitation to open an account from another country with a foreign address. Read the eligibility page, not the marketing headline, and ask the broker in writing if your country is not named.",
+        ],
+      },
+      {
+        heading: "Questrade: the Canadian broker that may take non-residents",
+        paragraphs: [
+          "Questrade publishes more detail than most Canadian brokers, and it is the first Canadian name a non-resident should check. Its account guidance says international residents, in most cases, are only able to open margin accounts. Special exemptions may apply for Canadian expats, or active military personnel with active RRSP accounts. That is a narrow door, not a general welcome, and margin is a borrowing account, so you should understand margin interest and the risk of a margin call even if you never plan to borrow.",
+          "US residents face a harder line. Questrade says US residents, in most cases, are unable to open Questrade accounts, with special exemptions that may apply for Canadian expats with active RRSP accounts. So a Canadian who has moved to the United States should not assume a new Questrade account is available. An existing account, an existing RRSP and a move to a third country are each different cases, and the firm decides them on its own rules.",
+          "The paperwork is the practical hurdle. For non-residents with a foreign permanent address, Questrade asks for valid identification and, if available, a financial document from a Canadian financial institution. That document must be dated within the last three months, match the account name exactly, show a visible account number or other unique identifier, and not be an investment account. A chequing or savings statement, a credit card statement, or a loan or mortgage statement with recent activity can work. If you cannot provide a Canadian financial document, Questrade says your passport will need to be attested by one of its agency lawyers around the world, and that agent may charge a fee paid directly to the agent.",
+          "Identification rules are strict as well. Foreign passports are accepted, while foreign driver licences and foreign identity cards are not accepted on their own unless reviewed and attested by an authorised agent in the country where the ID was issued. Before you spend time on an application, contact the new accounts team with your country of residence, citizenship, tax residence and account type, and ask whether you are eligible at all. A short written answer saves a long failed application.",
+        ],
+      },
+      {
+        heading: "The international broker route to Canadian shares",
+        paragraphs: [
+          "Many non-residents do not need a Canadian broker. They need Canadian shares. A large international broker that accepts residents of your country and offers Canadian market access can buy Toronto Stock Exchange and TSX Venture listings without a Canadian address. Interactive Brokers is the usual example. It says it accepts applications from citizens and residents of most countries, apart from sanctioned or higher-risk places, and the Interactive Brokers company that carries your account is generally based on your country of legal residency. That means a non-resident of Canada is normally served by another Interactive Brokers company, not by Interactive Brokers Canada.",
+          "Check the market list before you apply. You want the Toronto Stock Exchange for large Canadian companies, TSX Venture if you buy smaller resource and early-stage companies, and Canadian dollar cash handling so you are not forced into a currency conversion on every trade. Interactive Brokers also confirms trading on the TSX Venture Exchange. Market data can cost extra, and delayed quotes may be enough for a long-term investor, but confirm what you will see before you place orders.",
+          "There is a second shortcut for large companies. Many major Canadian banks, railways, energy companies and miners also list in the United States, so a broker with US market access may already reach them. The trade-off is currency and tax paperwork. A US listing is priced in US dollars, dividends may pass through US withholding rules, and the share class may not be identical in every detail. For a company listed only in Toronto, or for a Canadian ETF, you still need proper Canadian market access.",
+          "Protection also changes with the route. A Canadian investment dealer sits inside Canadian regulation, with the Canadian Investment Regulatory Organization and the Canadian Investor Protection Fund in the background. An account with a broker in your home country sits under that country's regulator and compensation scheme instead. Neither is automatically better. Read which legal company holds your account, where cash and securities are held, and what compensation applies if the firm fails. Our investing section covers account basics, and the guide for international students shows how residency and tax status can pull in different directions.",
+        ],
+      },
+      {
+        heading: "Registered accounts are the hard limit",
+        paragraphs: [
+          "The accounts non-residents ask about most are usually the ones they cannot use in the normal way. A TFSA, RRSP, FHSA and RESP are Canadian tax accounts. They are built around Canadian residence, Canadian tax reporting and a Social Insurance Number. A foreign broker cannot offer them, and a Canadian broker that accepts a non-resident margin account is not thereby offering you a new TFSA or FHSA.",
+          "If you already have a TFSA and become a non-resident, the Canada Revenue Agency says you may keep the existing TFSA and withdraw funds without Canadian tax on the withdrawal. The trap is putting money back in. Only residents of Canada may contribute to a TFSA tax-free, and a contribution made while you are a non-resident is subject to a 1 percent tax for each month it remains in the account, with a possible extra 1 percent monthly tax if it also exceeds your contribution room. You also do not build new contribution room for a year in which you are a non-resident for the whole year.",
+          "An RRSP needs separate advice. Canadians who move abroad often keep an existing RRSP in Canada, and some brokers support that, which is why Questrade mentions expats with active RRSP accounts. But contributions, withdrawals, withholding tax and recognition in your new country all depend on the treaty and on local rules. In the United States, for example, treaty treatment and reporting have their own conditions. Do not collapse, contribute to or move a registered account on the strength of a broker marketing page. Get cross-border tax advice first, especially before a move.",
+        ],
+      },
+      {
+        heading: "Tax on dividends, gains and paperwork",
+        paragraphs: [
+          "Canada taxes many investment payments to non-residents at source. Part XIII tax is a withholding tax on certain amounts paid or credited to non-residents, and the standard rate is 25 percent. Dividends from a Canadian corporation are the common example for a stock investor. A tax treaty between Canada and your country of residence often reduces the rate, commonly to 15 percent for a portfolio investor, but the reduction is not automatic. The payer or broker needs recent and sufficient information showing that you are the beneficial owner, resident in the treaty country and eligible for treaty benefits.",
+          "Form NR301 is the declaration an individual non-resident uses for that purpose, with NR302 for partnerships and NR303 for hybrid entities. The Canada Revenue Agency notes that these forms are not prescribed forms, and equivalent information can be accepted, but the information still has to be there before a reduced rate is applied. If the paperwork is missing, expect 25 percent to be withheld and a refund claim to be your problem later. Keep the NR4 slip or other tax slip the broker issues, because your home country will usually want proof of Canadian tax withheld when you claim a foreign tax credit.",
+          "Capital gains are different. A non-resident is generally taxed in Canada on taxable Canadian property, a defined category that is narrower than every Canadian share. Ordinary listed shares held by a small portfolio investor usually fall outside it, while Canadian real property, certain unlisted shares and large holdings in companies whose value comes mainly from Canadian real or resource property can fall inside it. Your home country may still tax the gain in full. Keep purchase records, sale records and exchange rates, because a foreign broker may not produce the exact slips your tax return needs.",
+          "Currency is part of the return as well. A Canadian share can rise in Canadian dollars and still disappoint in your home currency. Decide whether you will hold Canadian dollars in the account, convert before each trade, or accept the broker conversion spread. Small conversion costs are easy to ignore and hard to recover. For a long-term holder, a clean currency routine matters more than saving a small commission.",
+        ],
+      },
+      {
+        heading: "A practical order to apply in",
+        paragraphs: [
+          "First, write down your position in one line: country of residence, tax residence, citizenship, whether you have a Social Insurance Number, whether you already hold Canadian accounts, and whether you want a taxable account or a registered one. That one line decides most of the answer. Then check Questrade if you want a Canadian broker and can accept a margin account, and check an international broker that serves your country if you mainly want Toronto-listed shares. If you live in the United States, start from the assumption that new Canadian accounts will be difficult and ask about expat exemptions directly.",
+          "Second, confirm the details that cost money later: account fees for non-residents, transfer-out fees, currency conversion spreads, market data charges, minimums, and how you withdraw cash to a bank in your country. Some Canadian brokers list a separate non-resident account fee, so do not rely on a headline commission. Ask how tax slips are delivered, which withholding rate will be applied to Canadian dividends, and what form the broker needs from you to apply a treaty rate.",
+          "Third, keep the account honest. Use your real residential address and tax residence, update the broker when you move, and never borrow a Canadian address to pass an eligibility check. A broker that discovers a false residency claim can restrict or close the account, and a forced transfer at a bad time is worse than a refusal at the start. If your situation involves a move, a US person status, a large RRSP or a company account, take advice before you apply. The right broker is the one that can hold your account openly, in your own name, from the country where you actually live.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can a non-resident open a brokerage account in Canada?",
+        a: "Sometimes, but the choice is narrow. Most Canadian brokers serve people who live in Canada. Questrade says international residents can in most cases open a margin account only, with extra identification and financial document checks. US residents in most cases cannot open a Questrade account, apart from possible exemptions for Canadian expats with an active RRSP. Always confirm eligibility for your country before applying.",
+      },
+      {
+        q: "Can I use Wealthsimple if I live outside Canada?",
+        a: "No. Wealthsimple says you must live in Canada to open an account, with a valid Social Insurance Number, and that it is not licensed to hold accounts for individuals living outside Canada, including Canadian citizens living abroad.",
+      },
+      {
+        q: "How can I buy Canadian stocks from another country?",
+        a: "Use a broker that accepts residents of your country and offers Toronto Stock Exchange and TSX Venture access, such as an international broker, or buy the US listing of a large Canadian company if one exists. Check Canadian dollar handling, market data costs and dividend withholding before you trade.",
+      },
+      {
+        q: "Can a non-resident open a TFSA or RRSP in Canada?",
+        a: "Do not plan on it. TFSAs, RRSPs and similar accounts are Canadian tax accounts built for Canadian residents. If you already have a TFSA and become a non-resident, you may keep it and withdraw without Canadian tax, but contributions while non-resident face a 1 percent tax for each month they stay in the account. Existing RRSPs need treaty and tax advice before you contribute, withdraw or move them.",
+      },
+      {
+        q: "How much tax is withheld on Canadian dividends for non-residents?",
+        a: "The standard Part XIII withholding rate is 25 percent. A tax treaty often reduces it, commonly to 15 percent for a portfolio investor, but the broker or payer needs information proving beneficial ownership, treaty residence and eligibility, often through Form NR301 or equivalent information. Without that paperwork, expect the full 25 percent to be withheld.",
+      },
+    ],
+    sources: [
+      { label: "Questrade: Photo ID, non-residents and ID requirements", url: "https://www.questrade.com/learning/using-questrade/photo-id" },
+      { label: "Wealthsimple: Eligibility requirements to open an account", url: "https://help.wealthsimple.com/hc/en-ca/articles/4404721755287-Eligibility-requirements-to-open-an-account-with-Wealthsimple" },
+      { label: "Interactive Brokers: Assistance with application, applicants by country", url: "https://www.interactivebrokers.com/support/faq/articles/28216814" },
+      { label: "Canada Revenue Agency: Part XIII tax, treaty benefits and forms NR301, NR302 and NR303", url: "https://www.canada.ca/en/revenue-agency/services/forms-publications/pending-updates-ic76-12-applicable-rate-part-xiii-tax-on-amounts-paid-credited-persons-countries-which-canada-a-tax-convention-related-forms-nr301.html" },
+      { label: "Canada Revenue Agency: How non-residency affects your TFSA", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/non-resident.html" },
+    ],
+    status: "published",
   }
 ];
 

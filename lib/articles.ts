@@ -2885,6 +2885,116 @@ export const ARTICLES: Article[] = [
       { label: "Canada Revenue Agency: How non-residency affects your TFSA", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/non-resident.html" },
     ],
     status: "published",
+  },
+  {
+    slug: "stock-labeling",
+    title: "Stock Labeling: Label Types, Materials, Printers and Placement",
+    excerpt:
+      "Stock labeling works when the label type, material, adhesive and printer match the job. Here is how to choose stock labels that stay readable.",
+    category: "stock-management",
+    primaryKeyword: "stock labeling",
+    secondaryKeywords: ["stock labelling", "stock label", "inventory stock labels", "shelf and bin labels"],
+    publishedAt: "2026-12-13",
+    updatedAt: "2026-12-13",
+    readingMinutes: 10,
+    image: "/images/stock-labeling.svg",
+    imageAlt:
+      "Warehouse bins and boxes with stock labels showing product names and barcodes, beside a roll of blank labels",
+    intro:
+      "Stock labeling is the practice of putting a clear, durable label on every product, box, shelf and bin so staff can identify stock at a glance and scan it without guessing. The label itself is simple. Getting it right means matching four things to the job: what the label says, the material it is printed on, the adhesive that holds it, and the printer that produces it. A label that fades, peels or will not scan costs more than a better label would have.",
+    takeaways: [
+      "Label the location as well as the product. A shelf or bin label that never moves is often worth more than a fresh label on every item.",
+      "Paper labels suit dry, indoor, short-life jobs. Polyester and other plastic films suit moisture, chemicals, cold stores and labels that must last for years.",
+      "Permanent adhesive is for labels that should stay put. Removable adhesive suits pricing, temporary bins and anything that changes often.",
+      "Print method decides label life. Direct thermal suits short-life labels, while thermal transfer with a matched ribbon and material suits long-life stock, bin and asset labels.",
+    ],
+    sections: [
+      {
+        heading: "What stock labeling covers",
+        paragraphs: [
+          "Stock labeling, spelled stock labelling in the UK, covers every label a business puts on its physical stock and the places that stock lives. That includes product labels on individual items, case and carton labels, shelf edge and bin labels, location labels on racking, asset tags on equipment, and temporary labels for counts, quarantine areas and goods awaiting inspection. Each one answers a simple question for the person standing in front of it: what is this, where does it belong, and what should happen to it next.",
+          "Good labeling is quiet infrastructure. It shortens picking time because staff stop reading handwriting and opening boxes to check contents. It makes stock counts faster and more accurate, because each item and location can be identified the same way by every person. It also protects the count in your software. Our guide to barcode stock management software explains the software side, and the stock barcode system guide covers scanners and codes. This article stays with the labels themselves, because they are the part staff touch every day.",
+          "Start by listing the jobs your labels do, not by shopping for a printer. A small shop may need shelf labels and price labels only. A warehouse may need location labels on every rack position, case labels at goods in, and pallet labels at dispatch. A workshop may need bin labels that survive oil and dust. The list decides the sizes, materials and quantities, and it stops you buying one label type and forcing it into every job.",
+        ],
+      },
+      {
+        heading: "The main types of stock label",
+        paragraphs: [
+          "Product labels identify the item itself. They carry the product name, your stock code, and usually a barcode or QR code. Use the manufacturer barcode already printed on packaged goods where you can, and print your own product label only for unlabelled stock, items you make or pack, and products where the original code is damaged or hidden. Every extra label is labour, and a label put on the wrong product is worse than no label at all.",
+          "Shelf and bin labels identify the location, and they earn their keep because they do not move. A clear location label lets a new starter find stock, lets pickers confirm they are at the right bin before they scan, and shows at once when something has been put back in the wrong place. Keep the location code large, add the product name in smaller text if the bin holds one product, and use a barcode so the location can be scanned during counts and putaway.",
+          "Case, carton and pallet labels identify a group of items moving together. They usually carry the product, quantity, batch or expiry date where that matters, and a code the receiving team can scan without opening the box. Asset labels identify equipment, tools and returnable containers rather than stock for sale. Temporary labels cover the short jobs: count tags, price changes, quarantine, returns awaiting a decision, and boxes in transit between sites. Temporary labels should look temporary, in a different colour or size, so nobody treats a count tag as a permanent record.",
+        ],
+        subsections: [
+          {
+            heading: "What to print on a stock label",
+            paragraphs: [
+              "Keep it short and consistent. A product label needs the product name, stock code, and barcode, with size, colour or variant where products look alike. A location label needs the location code first and largest. Add batch, expiry or serial numbers only where staff act on them. Print the human-readable code under every barcode, so a damaged label can still be typed in and replaced. GS1 makes the same point in its barcode implementation guide: the text under the symbol is the backup when the barcode itself is damaged or poor quality. Colour can help, for example one colour per zone or product family, but colour should support the text, never replace it, because colours fade and not every member of staff sees colour the same way.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Label materials: paper, polyester and other films",
+        paragraphs: [
+          "Material decides where a label can live. Brady, which makes industrial labels, puts it plainly in its label material guide: paper labels are cost-effective and suit indoor use and temporary labeling, while polyester labels resist moisture and chemicals and suit product labeling and outdoor settings. Polypropylene balances durability and cost and resists water and chemicals, and vinyl is flexible, resists moisture, and adheres well to curved surfaces. Those four materials cover most stock labeling jobs.",
+          "Paper is the right default for dry indoor stock that turns over quickly: carton labels, shelf labels in a clean stockroom, and labels on packaging that leaves the building. It is cheap, prints well, and is easy to write on. Its limits are water, grease, tearing and time. A paper bin label in a damp warehouse, a cold store or a workshop will curl, stain and become unreadable, and reprinting it three times costs more than one film label.",
+          "Choose a plastic film when the label must last or the conditions are hard. Polyester suits asset tags, equipment labels, outdoor stock and anything exposed to moisture or cleaning chemicals. Polypropylene suits bottles, jars and packaging that gets wet. Vinyl suits curved surfaces and signage. Avery makes the same split in its material comparison for sheet labels: plain matt paper for everyday labels, waterproof plastic for bottles, jars and outdoor use, and heavy duty waterproof film for tools and equipment in tougher environments. Match the material to the worst week the label will face, not the average day.",
+        ],
+      },
+      {
+        heading: "Adhesive: permanent, removable and the surface underneath",
+        paragraphs: [
+          "Adhesive is where labels quietly fail. Permanent adhesive creates a strong, lasting bond and suits shelf, bin, asset and product labels that should stay in place for months or years. Brady notes that permanent adhesives resist chemicals, water and solvents and hold up through temperature extremes and washdowns. Removable adhesive holds securely, then peels away cleanly without residue, which suits pricing labels, temporary bins, seasonal locations and anything that changes often. It is designed for stable indoor conditions, not extremes.",
+          "The surface matters as much as the adhesive type. Labels stick best to clean, dry, flat, smooth surfaces. Dust, oil, frost, textured plastic and powder-coated metal all weaken the bond, and some plastics, such as polypropylene storage boxes, are hard for ordinary adhesives to grip. Curved surfaces need a flexible material and a label small enough not to lift at the edges. In a freezer, check whether the label and adhesive are rated to be applied cold, or whether they must be applied at room temperature and then chilled. Those are different products, and the wrong one peels off in the first week.",
+          "Test before you commit to a roll of thousands. Apply sample labels to the real boxes, bins and shelves, in the real building, and leave them for a week or two. Check the edges, try to scan them, and try to remove one if it is meant to come off. A short test with the actual surface and temperature tells you more than any product description.",
+        ],
+      },
+      {
+        heading: "Printers: sheet labels, roll labels and thermal printing",
+        paragraphs: [
+          "There are two broad ways to print stock labels. Sheet labels go through an office laser or inkjet printer, a page at a time. They suit small quantities, shelf labels printed in batches, and businesses that already own a printer. The catch is matching material to printer. Avery's comparison table shows why: some materials are laser only, some inkjet only, and waterproof and heavy duty films are made for one printer type or the other. The wrong pairing gives smudged print, labels peeling inside the printer, or a jam that wastes the sheet.",
+          "Roll labels go through a dedicated label printer, one label at a time, which suits goods in, packing benches and anywhere labels are printed as stock moves. Most roll printers are thermal. Direct thermal printing darkens heat-sensitive label stock with no ink or ribbon, so it is simple and cheap to run. Zebra warns that direct thermal labels are sensitive to heat, sunlight and rubbing, and are not used for lifetime identification, because overexposure can darken the label until the barcode cannot be read. That makes direct thermal right for shipping labels and short-life carton labels, and wrong for bin and asset labels.",
+          "Thermal transfer printing melts ink from a ribbon onto the label. With the label material and ribbon matched together, Zebra describes the result as the most durable label available, resistant to heat and moisture, with an image that cannot be rubbed off. It costs more per label because you buy ribbon as well as labels, and the ribbon must suit the material. For stock, shelf, bin and asset labels that must stay readable for years, it is usually the right choice. Whichever route you choose, print a test batch and scan every label type with the scanners and phones your team actually uses, in the light of the actual stockroom.",
+        ],
+      },
+      {
+        heading: "Size, placement and keeping labels readable",
+        paragraphs: [
+          "Size follows reading distance. A bin label read at arm's length can be small. A rack location label read from the floor, or from a forklift, needs large text and a barcode big enough to scan at that distance. Leave clear space around the barcode, keep it on a flat area away from folds, seams and box edges, and print dark bars on a light background. A barcode squeezed against a border or wrapped around a corner is a barcode staff will type in by hand, and hand typing is where errors enter.",
+          "Placement should be boring and consistent. Same corner of every box, same position on every bin, same height on every rack upright. Consistency is what lets staff scan without hunting, and it makes a missing or damaged label obvious. Clean the surface before applying, press the label down firmly from the centre out, and avoid covering vents, seams, expiry dates or the manufacturer barcode you still rely on. Where an old label carries wrong information, remove it or cover it fully with an opaque label. Two barcodes on one box will eventually be scanned in the wrong order.",
+          "Finally, treat labeling as maintenance, not a one-off project. Keep spare labels and ribbon where the work happens, replace damaged labels during counts rather than noting them for later, and review label types when you change packaging, bins or buildings. Our stock management section has related guides on barcode systems, spare parts bins and pharmacy and grocery stock, where the same labeling rules apply around expiry dates, fast turnover and small parts. A label that is easy to read, hard to peel and quick to replace will quietly keep your stock count honest.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is stock labeling?",
+        a: "Stock labeling is putting clear, durable labels on products, boxes, shelves and bins so staff can identify stock quickly and scan it accurately. It covers product labels, shelf and bin labels, location labels, case and pallet labels, asset tags and temporary labels for counts or quarantine. It is spelled stock labelling in the UK.",
+      },
+      {
+        q: "What should a stock label include?",
+        a: "The product name, your stock code and a barcode for product labels, and the location code in large text for shelf and bin labels. Add size, variant, batch or expiry date only where staff act on it. Always print the human-readable code under the barcode so a damaged label can be typed in and replaced.",
+      },
+      {
+        q: "Paper or polyester labels for stock?",
+        a: "Paper suits dry, indoor, short-life jobs such as carton labels and clean stockroom shelf labels, and it is the cheapest option. Polyester and other plastic films suit moisture, chemicals, cold stores, outdoor stock and labels that must last for years, such as bin, asset and equipment labels.",
+      },
+      {
+        q: "Permanent or removable adhesive?",
+        a: "Permanent adhesive for labels that should stay put, such as shelf, bin, asset and long-life product labels. Removable adhesive for pricing, temporary bins and locations that change often, because it peels away cleanly without residue. Removable labels suit stable indoor conditions rather than heat, cold or washdowns.",
+      },
+      {
+        q: "Which printer is best for stock labels?",
+        a: "Sheet labels through a laser or inkjet printer suit small batches, as long as the material matches the printer type. A roll label printer suits labels printed as stock moves. Direct thermal suits short-life labels such as shipping labels, while thermal transfer with a matched ribbon suits long-life stock, bin and asset labels.",
+      },
+    ],
+    sources: [
+      { label: "Brady: Label Material Types, Guide to Choosing the Proper One", url: "https://www.bradyid.com/labels/label-material-guide" },
+      { label: "Zebra: Direct Thermal vs Thermal Transfer Printing", url: "https://www.zebra.com/ap/en/resource-library/faq/difference-between-direct-thermal-and-thermal-transfer-printing.html" },
+      { label: "Avery: Blank Labels and Label Material Comparison Guide", url: "https://www.avery.co.uk/blank-labels" },
+      { label: "GS1: Ten Steps to GS1 Barcode Implementation", url: "https://www.gs1.org/sites/default/files/ten_steps_to_barcode_implementation.pdf" },
+    ],
+    status: "published",
   }
 ];
 

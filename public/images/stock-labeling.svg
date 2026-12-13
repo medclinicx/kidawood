@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Warehouse bins and boxes with stock labels beside a roll of blank labels</title>
+  <desc id="d">Shelves of bins with large location labels, boxes with product labels and barcodes, and a roll of blank stock labels.</desc>
+  <rect width="1200" height="675" fill="#f2f7f5"/>
+  <rect x="90" y="580" width="1020" height="14" fill="#0f2a4a"/>
+  <text x="600" y="80" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#0f2a4a" text-anchor="middle">The right label for every product, shelf and bin</text>
+  <g>
+    <rect x="90" y="140" width="600" height="400" rx="12" fill="#ffffff" stroke="#0f2a4a" stroke-width="4"/>
+    <rect x="90" y="140" width="600" height="52" rx="12" fill="#0f2a4a"/>
+    <text x="390" y="174" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">Stockroom shelves</text>
+    <g stroke="#0f2a4a" stroke-width="4">
+      <rect x="130" y="225" width="240" height="130" rx="8" fill="#0e7a5f"/>
+      <rect x="410" y="225" width="240" height="130" rx="8" fill="#e8a13a"/>
+      <rect x="130" y="385" width="240" height="130" rx="8" fill="#ffffff"/>
+      <rect x="410" y="385" width="240" height="130" rx="8" fill="#ffffff"/>
+    </g>
+    <g fill="#ffffff" stroke="#0f2a4a" stroke-width="3">
+      <rect x="165" y="255" width="170" height="70" rx="4"/>
+      <rect x="445" y="255" width="170" height="70" rx="4"/>
+      <rect x="165" y="415" width="170" height="70" rx="4"/>
+      <rect x="445" y="415" width="170" height="70" rx="4"/>
+    </g>
+    <g font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#0f2a4a" text-anchor="middle">
+      <text x="250" y="288">A3-01</text>
+      <text x="530" y="288">A3-02</text>
+      <text x="250" y="448">A3-03</text>
+      <text x="530" y="448">A3-04</text>
+    </g>
+    <g fill="#0f2a4a">
+      <rect x="205" y="298" width="7" height="20"/><rect x="218" y="298" width="4" height="20"/><rect x="228" y="298" width="10" height="20"/><rect x="244" y="298" width="4" height="20"/><rect x="254" y="298" width="7" height="20"/><rect x="267" y="298" width="4" height="20"/>
+      <rect x="485" y="298" width="7" height="20"/><rect x="498" y="298" width="4" height="20"/><rect x="508" y="298" width="10" height="20"/><rect x="524" y="298" width="4" height="20"/><rect x="534" y="298" width="7" height="20"/><rect x="547" y="298" width="4" height="20"/>
+      <rect x="205" y="458" width="7" height="20"/><rect x="218" y="458" width="4" height="20"/><rect x="228" y="458" width="10" height="20"/><rect x="244" y="458" width="4" height="20"/><rect x="254" y="458" width="7" height="20"/><rect x="267" y="458" width="4" height="20"/>
+      <rect x="485" y="458" width="7" height="20"/><rect x="498" y="458" width="4" height="20"/><rect x="508" y="458" width="10" height="20"/><rect x="524" y="458" width="4" height="20"/><rect x="534" y="458" width="7" height="20"/><rect x="547" y="458" width="4" height="20"/>
+    </g>
+  </g>
+  <g>
+    <circle cx="880" cy="300" r="120" fill="#ffffff" stroke="#0f2a4a" stroke-width="4"/>
+    <circle cx="880" cy="300" r="48" fill="#f2f7f5" stroke="#0f2a4a" stroke-width="4"/>
+    <path d="M 985 365 L 1085 430 L 1085 505 L 945 445 Z" fill="#ffffff" stroke="#0f2a4a" stroke-width="4"/>
+    <g fill="#0f2a4a">
+      <rect x="1005" y="445" width="7" height="34"/><rect x="1018" y="445" width="4" height="34"/><rect x="1028" y="445" width="10" height="34"/><rect x="1044" y="445" width="4" height="34"/><rect x="1054" y="445" width="7" height="34"/>
+    </g>
+    <text x="880" y="495" font-family="Arial, sans-serif" font-size="20" fill="#0f2a4a" text-anchor="middle">Roll of stock labels</text>
+  </g>
+</svg>

@@ -2995,6 +2995,106 @@ export const ARTICLES: Article[] = [
       { label: "GS1: Ten Steps to GS1 Barcode Implementation", url: "https://www.gs1.org/sites/default/files/ten_steps_to_barcode_implementation.pdf" },
     ],
     status: "published",
+  },
+  {
+    slug: "ubisoft-stock-where-to-buy",
+    title: "Ubisoft Stock: Where to Buy It in the US and Europe",
+    excerpt:
+      "Ubisoft stock trades in Paris as UBI. US buyers can use a broker with Euronext access, or the thinner OTC lines UBSFF and UBSFY.",
+    category: "stocks",
+    primaryKeyword: "ubisoft stock where to buy",
+    secondaryKeywords: ["ubisoft stock ticker", "ubi euronext paris", "ubsff ubsfy otc", "how to buy ubisoft shares from the us"],
+    publishedAt: "2026-12-14",
+    updatedAt: "2026-12-14",
+    readingMinutes: 9,
+    image: "/images/ubisoft-stock-where-to-buy.svg",
+    imageAlt:
+      "A game controller beside a Paris skyline and a stock chart, showing Ubisoft shares bought through Euronext Paris or a US OTC line",
+    intro:
+      "Ubisoft stock is listed in Paris, not in New York. The main listing is Ubisoft Entertainment on Euronext Paris under the ticker UBI, priced in euros, with ISIN FR0000054470. If you are in the United States, you generally have two routes: buy the Paris line through a broker that offers Euronext access, or buy one of the US over-the-counter lines, UBSFF or UBSFY, through a US broker that allows OTC trading. The Paris line is where most trading happens, so it is usually the cleaner price to judge the others against.",
+    takeaways: [
+      "Ubisoft Entertainment trades on Euronext Paris as UBI, in euros, under ISIN FR0000054470. Data sites often show it as UBI.PA.",
+      "A broker with Euronext Paris access lets you buy the main Paris line directly. Interactive Brokers is one example, and it notes that delayed French market data is free when available and you can still trade without a real-time subscription.",
+      "In the US, UBSFF is the OTC line for the foreign ordinary shares and UBSFY is an unsponsored ADR line. Both can be far less liquid than Paris, with wider spreads, so check the live bid and ask before ordering.",
+      "An ADR is not the same as the Paris share. The SEC notes that an ADR may represent a fraction of a share or several shares, and depositary banks charge custody fees, so check the ratio and fees for UBSFY before you compare its price with UBI.",
+    ],
+    sections: [
+      {
+        heading: "The listing to look for: UBI on Euronext Paris",
+        paragraphs: [
+          "Ubisoft Entertainment SA is the French video game company behind Assassin's Creed, Far Cry, Just Dance, Rainbow Six and The Division. Its shares trade on Euronext Paris, the main French stock exchange, under the symbol UBI. Euronext lists the security under ISIN FR0000054470, and Ubisoft's own announcements carry the same identifiers: Euronext Paris, symbol UBI, ISIN FR0000054470. If a quote site shows UBI.PA, the PA suffix simply marks the Paris listing.",
+          "That ISIN is the most useful check you have. Tickers repeat across countries and data feeds, but an ISIN identifies one security. When you search inside a broker app, confirm the result shows Ubisoft Entertainment, Euronext Paris, euros, and ISIN FR0000054470 before you place an order. It takes a few seconds and prevents the common mistake of buying a similarly named fund, a bond, or a line on a different exchange with thin trading.",
+          "Ubisoft is a real operating company with real scale, and also a company under financial pressure. In its 9 December 2026 announcement, Ubisoft said it generated net bookings of 1.53 billion euros in the 2025-26 fiscal year. The same announcement described a 448 million euro investment from Tencent, aimed at strengthening liquidity and addressing upcoming debt maturities, with completion expected in the coming months subject to regulatory review. None of that tells you whether the shares are cheap or dear. It does tell you to read the latest results and announcements on the Euronext page before treating this as a simple games story. Our stocks section covers how to check listings like this one, and the same habit applies here: start with the exchange page, not a social media post.",
+        ],
+      },
+      {
+        heading: "Route one: buy the Paris line through a broker with Euronext access",
+        paragraphs: [
+          "The direct route is a brokerage account that lets you trade on Euronext Paris. Many large international brokers offer this, and some US brokers offer foreign market access on request or through a specific international trading feature. Interactive Brokers is the example most often used for this kind of purchase. Its help pages confirm that French stocks sit under the Euronext market data subscription, and that if you do not subscribe to real-time data, you receive free delayed data when available and can still trade. In plain terms, you may need to enable French or Euronext trading permissions in your account settings, but you do not always need a paid data package to place an order.",
+          "Expect to deal in euros. You will either convert dollars to euros in the account first, or the broker will convert for you at its exchange rate and possibly a conversion fee. Holding euros in the account makes the cost clearer, because you can see the rate you got and keep sale proceeds in euros if you plan to buy European shares again. Either way, currency is part of your return. Ubisoft can rise in euros and still disappoint in dollars if the euro weakens, and the reverse is also true.",
+          "Order type matters more on a foreign line than on a large US stock. Paris trading hours run on Central European time, so the market is open in the US morning and closed by the US afternoon. A market order placed while Paris is closed can fill at the next open, after overnight news. A limit order, where you set the highest price in euros you are willing to pay, gives you control over that risk. Check the commission for Euronext trades, any minimum fee, and any foreign settlement or custody charge, because a small order can carry costs that look large as a percentage.",
+        ],
+      },
+      {
+        heading: "Route two: the US OTC lines, UBSFF and UBSFY",
+        paragraphs: [
+          "If your US broker does not offer Euronext access, you may still see Ubisoft quoted in dollars over the counter. Two symbols come up. UBSFF is the OTC line linked to the foreign ordinary shares, so its price should track the Paris share converted into dollars. UBSFY is an American depositary receipt, or ADR, line. Quote sites describe UBSFY as an unsponsored ADR, which means a depositary bank set it up without a formal agreement with Ubisoft. Neither line trades on the New York Stock Exchange or Nasdaq, and some US brokers restrict or charge extra for OTC orders, so the symbol appearing in a search does not guarantee your account can buy it.",
+          "The ADR point needs care. The SEC explains that an ADR is a security representing shares of a non-US company held by a US depositary bank, and that an ADR may represent the underlying shares one for one, or a fraction of a share, or several shares. That is why the UBSFY price can look far lower than the Paris price without being a bargain. The ratio is different. Depositary banks also charge custody fees, sometimes called depositary services fees, for holding the shares and handling registration, dividends and recordkeeping. Before comparing prices, check the ratio and fees your broker shows for UBSFY, and compare like with like against UBI in euros converted at the current exchange rate.",
+          "Liquidity is the other catch. OTC lines in foreign shares often trade in small volume, with a wide gap between the bid price buyers offer and the ask price sellers want. A quote that looks close to the Paris price can still fill poorly if you use a market order. If you use the OTC route, look at the live bid and ask, check recent volume, and use a limit order. If the spread is wide, the Paris route through a broker with Euronext access may cost less overall even after currency conversion. This is general information about how the routes work, not a recommendation to buy Ubisoft shares by any route.",
+        ],
+      },
+      {
+        heading: "A simple order of checks before you buy",
+        paragraphs: [
+          "First, decide which line you are buying and write down its identifiers: UBI on Euronext Paris with ISIN FR0000054470, or UBSFF, or UBSFY in the US OTC market. Second, confirm your broker can actually trade that line from your account type, and ask what commission, currency conversion cost, OTC fee or ADR custody fee applies. Third, check the live quote in the right currency and, for the OTC lines, the spread and recent volume. Fourth, read the latest Ubisoft announcement on Euronext, including results and any financing news, so you know what has changed since the last headline you saw.",
+          "Tax and account type deserve a short check as well. Shares bought in Paris are held under French market rules, and any future dividend could face French withholding tax before it reaches you, with treaty relief depending on your country and paperwork. In a US retirement account, foreign shares and OTC lines may be limited by the broker even where a taxable account allows them. Keep records of the euro price, the exchange rate and the dollar cost, because your broker statement may not present all three in the form your tax return needs.",
+        ],
+        subsections: [
+          {
+            heading: "Which route suits which buyer",
+            paragraphs: [
+              "If you already hold an account with Euronext access, or you plan to buy European shares more than once, the Paris line is the straightforward choice. You get the main market, the euro price, and no ADR ratio to untangle. If you only have a US broker and want a small position in dollars, UBSFF or UBSFY may be available, but only after you check spreads, volume, fees and, for UBSFY, the ADR ratio. If neither route is available in your account, the honest answer is that your broker cannot sell you Ubisoft stock, and a different broker is the fix, not a different ticker with a similar name.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Risks and recent context worth knowing",
+        paragraphs: [
+          "Ubisoft shares have been volatile, and the company has been restructuring around its main franchises. The December 2026 Tencent agreement is a good example of why the details matter. Ubisoft said the 448 million euro investment is split across Vantage Studios, the unit holding Assassin's Creed, Far Cry and Rainbow Six, and a convertible bond issued by Ubisoft Entertainment itself. Tencent's stake in Vantage Studios would rise on completion, and the convertible bond carries limits linked to a standstill undertaking running until September 2030. A buyer who only reads the headline misses that much of the money is tied to a subsidiary and to convertible instruments, not simply to buying ordinary shares on the market.",
+          "For a small investor, the practical risks are simpler. The share price can move sharply on results, game delays or financing news. The euro can move against the dollar. An OTC line can be hard to sell quickly at a fair price. And a foreign listing means French disclosure rules and announcements, mostly in English from Ubisoft and Euronext, but on a French timetable. Read the half-year and full-year results, check the debt and cash position in plain terms, and size any position as money you can afford to see fall. If you are comparing Ubisoft with other game publishers, our investing section and the guide to buying Canadian stocks from abroad cover the same foreign market checks in a different setting.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the Ubisoft stock ticker?",
+        a: "The main ticker is UBI on Euronext Paris, priced in euros, with ISIN FR0000054470. Quote sites often show it as UBI.PA. In the United States, Ubisoft also appears over the counter as UBSFF for the foreign ordinary shares and UBSFY for an unsponsored ADR line.",
+      },
+      {
+        q: "Can I buy Ubisoft stock in the US?",
+        a: "Yes, if your broker allows it. You can buy the Paris line, UBI, through a broker that offers Euronext Paris access, or buy the US OTC lines UBSFF or UBSFY through a US broker that permits OTC trading. Check spreads, volume and fees first, because the OTC lines can be much less liquid than Paris.",
+      },
+      {
+        q: "Why is UBSFY priced so much lower than UBI?",
+        a: "Because UBSFY is an ADR, and an ADR may represent a fraction of a share rather than one whole share. The SEC notes that ADRs can represent shares one for one, a fraction, or several shares. Check the UBSFY ratio and any depositary custody fee before comparing its dollar price with the euro price of UBI.",
+      },
+      {
+        q: "Is Ubisoft listed on Nasdaq or the New York Stock Exchange?",
+        a: "No. Ubisoft Entertainment's main listing is Euronext Paris under UBI. The US symbols UBSFF and UBSFY trade over the counter, not on Nasdaq or the New York Stock Exchange, and some brokers restrict OTC orders.",
+      },
+      {
+        q: "What should I check before buying Ubisoft shares?",
+        a: "Confirm the exact line and ISIN, your broker's commission and currency conversion cost, the live bid and ask spread, and the latest Ubisoft results and announcements on Euronext. In December 2026 Ubisoft announced a 448 million euro Tencent investment tied to refinancing and its Vantage Studios unit, so recent financing news is part of the picture.",
+      },
+    ],
+    sources: [
+      { label: "Euronext: Ubisoft Entertainment, FR0000054470, Euronext Paris", url: "https://live.euronext.com/en/product/equities/FR0000054470-xpar" },
+      { label: "Ubisoft via Euronext, 9 December 2026: c.450 million euro investment from Tencent", url: "https://live.euronext.com/en/products/equities/company-news/2026-12-09-ubisoft-announces-ceu450-million-investment-tencent" },
+      { label: "Interactive Brokers: market data for French stocks and Euronext", url: "https://www.interactivebrokers.com/support/faq/content/market-data-package-need-see-35796985" },
+      { label: "SEC Investor Bulletin: American Depositary Receipts", url: "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-88" },
+    ],
+    status: "published",
   }
 ];
 

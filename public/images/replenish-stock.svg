@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Shelves being replenished with boxes, with a reorder point chart</title>
+  <desc id="d">Warehouse shelves with stock boxes, a delivery trolley bringing new boxes, and a simple chart showing stock falling to a reorder point and rising again after replenishment.</desc>
+  <rect width="1200" height="675" fill="#f2f7f5"/>
+  <rect x="90" y="580" width="1020" height="14" fill="#0f2a4a"/>
+  <text x="600" y="80" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#0f2a4a" text-anchor="middle">Reorder before the shelf runs empty</text>
+  <g>
+    <rect x="90" y="140" width="520" height="400" rx="12" fill="#ffffff" stroke="#0f2a4a" stroke-width="4"/>
+    <rect x="90" y="140" width="520" height="52" rx="12" fill="#0f2a4a"/>
+    <text x="350" y="174" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">Stockroom shelves</text>
+    <g stroke="#0f2a4a" stroke-width="4">
+      <rect x="130" y="230" width="130" height="100" rx="8" fill="#0e7a5f"/>
+      <rect x="285" y="230" width="130" height="100" rx="8" fill="#e8a13a"/>
+      <rect x="440" y="230" width="130" height="100" rx="8" fill="#ffffff"/>
+      <rect x="130" y="370" width="130" height="100" rx="8" fill="#ffffff"/>
+      <rect x="285" y="370" width="130" height="100" rx="8" fill="#0e7a5f"/>
+      <rect x="440" y="370" width="130" height="100" rx="8" fill="#e8a13a"/>
+    </g>
+    <g font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#0f2a4a" text-anchor="middle">
+      <text x="195" y="288">Full</text>
+      <text x="350" y="288">Low</text>
+      <text x="505" y="288">Reorder</text>
+      <text x="195" y="428">Count</text>
+      <text x="350" y="428">Full</text>
+      <text x="505" y="428">Top up</text>
+    </g>
+  </g>
+  <g>
+    <rect x="670" y="140" width="440" height="400" rx="12" fill="#ffffff" stroke="#0f2a4a" stroke-width="4"/>
+    <rect x="670" y="140" width="440" height="52" rx="12" fill="#0f2a4a"/>
+    <text x="890" y="174" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">Stock level over time</text>
+    <line x1="720" y1="480" x2="1060" y2="480" stroke="#0f2a4a" stroke-width="4"/>
+    <line x1="720" y1="480" x2="720" y2="230" stroke="#0f2a4a" stroke-width="4"/>
+    <line x1="720" y1="410" x2="1060" y2="410" stroke="#e8a13a" stroke-width="4" stroke-dasharray="10 8"/>
+    <polyline points="730,260 830,380 870,380 870,260 970,380 1010,380 1010,260 1050,320" fill="none" stroke="#0e7a5f" stroke-width="6"/>
+    <text x="1045" y="400" font-family="Arial, sans-serif" font-size="18" fill="#0f2a4a" text-anchor="end">Reorder point</text>
+    <text x="890" y="525" font-family="Arial, sans-serif" font-size="18" fill="#0f2a4a" text-anchor="middle">Order, wait for delivery, shelf fills again</text>
+  </g>
+</svg>

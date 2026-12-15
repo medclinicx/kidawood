@@ -3095,6 +3095,115 @@ export const ARTICLES: Article[] = [
       { label: "SEC Investor Bulletin: American Depositary Receipts", url: "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-88" },
     ],
     status: "published",
+  },
+  {
+    slug: "replenish-stock",
+    title: "Replenish Stock: Reorder Points, Safety Stock and Methods That Work",
+    excerpt:
+      "To replenish stock well, set a reorder point for each item: daily use times lead time, plus safety stock. Here is the method in plain terms.",
+    category: "stock-management",
+    primaryKeyword: "replenish stock",
+    secondaryKeywords: ["replenishing stock", "stock replenishment", "reorder point formula", "safety stock"],
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    readingMinutes: 11,
+    image: "/images/replenish-stock.svg",
+    imageAlt:
+      "Warehouse shelves with full and low stock boxes beside a chart showing stock falling to a reorder point and rising again after delivery",
+    intro:
+      "To replenish stock without running out or overbuying, give each item a reorder point and order when stock reaches it. The basic sum is average daily use multiplied by supplier lead time in days, plus a safety stock buffer for busy days and late deliveries. SAP and Oracle NetSuite both describe the reorder point in the same way, which is reassuring: the method is simple, and the hard part is honest numbers for use and lead time.",
+    takeaways: [
+      "Reorder point equals average daily use times lead time in days, plus safety stock. Order when available stock plus stock already on order falls to that level.",
+      "Safety stock covers excess demand and late delivery during the lead time. It is part of the reorder point, not a separate pile you add afterwards.",
+      "Count what you can actually sell or use. Committed, damaged and incoming stock are not the same as available stock, and mixing them up causes both stockouts and double orders.",
+      "Review the numbers on a rhythm. Sales, suppliers and lead times change, so a reorder point set once and forgotten will drift out of date.",
+    ],
+    sections: [
+      {
+        heading: "What replenishing stock means in practice",
+        paragraphs: [
+          "Replenishing stock means replacing what has been sold or used, in time for the next sale or job, without tying up cash in shelves of slow-moving goods. It sounds obvious. In practice it is where small businesses lose money in both directions: empty shelves and missed sales on one side, and stockrooms full of items nobody wants on the other. A clear replenishment method turns the decision from a guess, or a panic when the last box is opened, into a routine that any member of staff can follow.",
+          "The routine has three parts. First, know how much you hold and where it is. Second, decide in advance the level that triggers a new order for each item. Third, decide how much to order when that trigger is hit. Software can help with all three, and our stock management section covers the tools in detail, including barcode stock management software and stock labeling. But the method works on paper or in a spreadsheet too, as long as the counts are honest and someone owns the routine.",
+          "Start with your fastest-moving and most important lines. A shop, pharmacy, grocery store or workshop may hold hundreds of items, but a small share of them usually drives most sales and most stockouts. Set reorder points for those first, get the habit working, then extend it. Trying to set perfect levels for every screw and sachet on day one is how replenishment projects stall.",
+        ],
+      },
+      {
+        heading: "The reorder point formula, with a worked example",
+        paragraphs: [
+          "The reorder point is the stock level at which you place the next order, set high enough that the stock you still hold lasts until the delivery arrives. SAP defines it plainly in its reorder point planning material: the reorder point is the expected demand during the replenishment lead time, plus safety stock. In formula form, reorder point equals safety stock plus expected daily demand multiplied by replenishment lead time. Oracle NetSuite uses the same structure in its inventory calculations: reorder point equals safety stock level plus average lead time multiplied by average daily demand, rounded up to a whole number.",
+          "Take a simple example. A product sells about 6 units a day. The supplier takes 5 days from order to delivery on the shelf. Expected demand during that wait is 6 times 5, which is 30 units. You keep 12 units of safety stock, about two extra days of sales, for a busy spell or a late van. The reorder point is 30 plus 12, which is 42. When your available stock, plus anything already on order, falls to 42, you order again. If sales run at the average and the supplier delivers on time, the new stock arrives just as you reach the safety buffer, and the buffer stays untouched.",
+          "Two details make the formula work. Lead time means the full wait until stock is ready to sell or use, not just the supplier's quoted shipping time. Include the day you spend raising the order, weekends, goods-in checks and putting stock away. Daily use should come from recent sales or usage, not from hope. If an item was out of stock for part of the period, its recorded sales understate real demand, so note that before you set the level. A reorder point built on a stockout period will order too late again.",
+        ],
+        subsections: [
+          {
+            heading: "How much to order when you hit the point",
+            paragraphs: [
+              "The reorder point answers when to order. A separate decision answers how much. A common approach is to order enough to cover a set number of days, for example two or four weeks of average use, then round up to the supplier's case size or minimum order. NetSuite calls the target a preferred stock level: safety stock plus a chosen number of days of average daily demand. It also warns that the preferred level should sit above the reorder point, which makes sense, because ordering only back up to the reorder point would trigger another order almost at once. Balance the order size against shelf space, cash, expiry dates and how fast the item goes out of date or out of fashion. Bigger orders may earn a discount and save delivery fees, but only if the stock will sell.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Safety stock: how much buffer is enough",
+        paragraphs: [
+          "Safety stock is the buffer inside the reorder point. SAP describes its job clearly: it covers excess demand during the replenishment lead time, and it can be used if a delivery is late. In a normal cycle you should not touch it. If you dip into safety stock every week, either demand has risen, lead times have slipped, or the buffer was set too low. If you never touch it and the item is expensive, the buffer may be larger than it needs to be.",
+          "The simplest way to set safety stock is days of cover. Decide how many extra days you want to withstand, and multiply by average daily use. Three days of cover on an item selling 6 a day is 18 units. Cheap, fast-moving, must-never-run-out items deserve a generous buffer. Expensive, slow, bulky or short-dated items deserve a lean one. Pharmacy and grocery stock, for example, often needs care with expiry dates, so a large buffer can turn into waste. Our guides to pharmacy stock management software and grocery stock management software cover those trade-offs in their own settings.",
+          "Larger businesses set safety stock from variability and a service level, meaning how often they accept running out. NetSuite calculates it from the variation in daily demand and lead time, scaled by a factor tied to the chosen service level. Its documentation notes that a 95 percent service level uses a factor of about 1.65, and higher service levels produce higher safety stock. It also warns that the maths assumes demand follows a normal pattern, so results are approximate for intermittent, promotional, strongly seasonal or skewed demand. For most small businesses, days of cover, reviewed against real stockouts, is enough. The key is to choose the buffer on purpose, item by item, rather than adding a flat percentage to everything.",
+        ],
+      },
+      {
+        heading: "Count the right stock before you order",
+        paragraphs: [
+          "Replenishment decisions go wrong when the count mixes up different kinds of stock. Shopify's inventory states are a useful plain-English model, whatever system you use. On hand is everything physically at a location. Available is what you can sell. Committed stock is set aside for unfulfilled orders. Unavailable stock is damaged, in quality checks, or held as safety stock. Incoming stock is on its way from a transfer or purchase order, and it is not available to sell until it has been received. A shelf can look full while available stock is nearly gone, and a low shelf can be fine if a delivery is already incoming.",
+          "So compare the reorder point with the right figure: available stock plus stock already on order, minus anything already promised to customers. Ordering from the on-hand figure alone double-counts committed stock. Ordering without checking incoming stock is how businesses end up with two deliveries of the same item in one week. If several locations hold the same item, set levels per location or be clear about which location the reorder point covers. Stock in another branch does not help a customer standing in yours, unless transfers are fast and routine.",
+          "Accuracy matters more than clever maths. A reorder point of 42 is useless if the system says 50 and the shelf holds 20. Cycle counting, where staff count a small set of items each day or week, keeps records honest without closing for a full stocktake. Clear labels help too, because staff can identify and scan the right item and location. Our stock labeling guide and stock barcode system guide cover that side. When a count and the system disagree, fix the record and ask why, rather than quietly adjusting and moving on.",
+        ],
+      },
+      {
+        heading: "Replenishment methods: which one fits your business",
+        paragraphs: [
+          "The reorder point method, also called a min and max system when paired with a maximum level, suits most shops, stores and workshops. Stock is checked continuously or daily, and an order is placed when an item hits its minimum. The order brings stock back up towards the maximum. It works well when demand is fairly steady and suppliers deliver in days rather than months. Most inventory software supports it with low-stock alerts and suggested purchase orders, so staff act on a list instead of walking the shelves looking for gaps.",
+          "Periodic review suits businesses that order on a fixed rhythm, for example a weekly supplier order or a monthly van round. At each review, you order enough to cover demand until the next review, plus the lead time, plus safety stock. Because the wait between reviews adds risk, levels need to be higher than in a continuous system. Par levels are a simpler cousin, common in hospitality and field service: each item has a set level, and staff top it back up to par on a schedule. Our truck stock inventory app guide shows par levels at work in vans, where the same idea applies in miniature.",
+          "Two-bin and visual methods suit small parts, consumables and workshop stock. Stock sits in two bins, or behind a marked line on the shelf. When the first bin empties, or stock falls to the line, that is the signal to order, and the second bin covers the wait. It is low technology and hard to misunderstand, which is its strength. Whatever method you choose, write it down in one page: who checks, how often, what triggers an order, who approves it, and what to do when a supplier is late. A method that lives in one person's head stops working when that person is away.",
+        ],
+      },
+      {
+        heading: "Keeping replenishment levels up to date",
+        paragraphs: [
+          "Reorder points are not set once. Review fast movers monthly and slower lines each quarter, or whenever something material changes: a supplier changes lead time, a product is promoted, a season turns, or a line is discontinued. Watch for the warning signs. Repeated stockouts mean the level or the buffer is too low, or counts are wrong. Repeated overstock means demand has fallen or order quantities are too large. Safety stock that is always untouched on an expensive item is cash sitting still.",
+          "Keep a short record of lead times as they actually happen, from order date to shelf-ready date, for each main supplier. A supplier who quotes three days and delivers in six will break every reorder point based on the quote. The same record helps in supplier conversations, because you can show dates rather than argue from memory. Where a supplier is unreliable and the item matters, the honest fixes are a larger buffer, a second supplier, or a different product, in that order of cost.",
+          "Finally, treat replenishment as part of customer service, not back-office housekeeping. Every stockout is a sale handed to a competitor or a job delayed. Every overstocked shelf is cash that cannot be spent on staff, marketing or better stock. A simple reorder point for each important item, an honest count, and a regular review will not make stock management perfect. It will make it predictable, and predictable is what lets a small business grow without the stockroom running the show.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What does replenish stock mean?",
+        a: "It means replacing stock that has been sold or used, in time for the next sale or job, without overbuying. In practice it means setting a reorder point for each item, ordering when stock reaches that level, and ordering enough to cover a sensible period until the next cycle.",
+      },
+      {
+        q: "How do you calculate a reorder point?",
+        a: "Reorder point equals average daily use multiplied by lead time in days, plus safety stock. For example, an item selling 6 a day with a 5-day lead time and 12 units of safety stock has a reorder point of 42. SAP and Oracle NetSuite both define the reorder point this way.",
+      },
+      {
+        q: "What is safety stock?",
+        a: "Safety stock is a buffer held inside the reorder point to cover excess demand or a late delivery during the lead time. A simple way to set it is days of cover: average daily use multiplied by the extra days you want to withstand. Cheap, critical items get a larger buffer than expensive, slow or short-dated ones.",
+      },
+      {
+        q: "How often should you replenish stock?",
+        a: "It depends on the method. With reorder points, you order whenever an item hits its level, which may be daily for fast movers. With periodic review or par levels, you order on a fixed rhythm, such as weekly, and set levels high enough to cover the gap between reviews plus lead time.",
+      },
+      {
+        q: "Why do businesses still run out of stock with software?",
+        a: "Usually because the inputs are wrong, not the software. Common causes are inaccurate counts, lead times based on supplier quotes rather than real deliveries, demand figures taken from a period when the item was out of stock, and reorder points that were set once and never reviewed as sales changed.",
+      },
+    ],
+    sources: [
+      { label: "SAP Learning: Understanding the Net Requirements Calculation for Reorder Point Planning", url: "https://learning.sap.com/courses/consumption-based-planning-and-forecasting-in-sap-cloud-erp/understanding-the-net-requirements-calculation-for-reorder-point-planning" },
+      { label: "Oracle NetSuite: Inventory Optimization Calculations", url: "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_0702045810.html" },
+      { label: "Shopify Help Center: How inventory states work", url: "https://help.shopify.com/en/manual/inventory-and-locations/fundamentals/inventory-states" },
+    ],
+    status: "published",
   }
 ];
 

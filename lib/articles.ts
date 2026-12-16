@@ -3204,6 +3204,115 @@ export const ARTICLES: Article[] = [
       { label: "Shopify Help Center: How inventory states work", url: "https://help.shopify.com/en/manual/inventory-and-locations/fundamentals/inventory-states" },
     ],
     status: "published",
+  },
+  {
+    slug: "borrow-against-private-stock",
+    title: "Borrow Against Private Stock: How Pledged Share Loans Work",
+    excerpt:
+      "You can sometimes borrow against private stock without selling it, but only a fraction of its paper value, and company rules may block a pledge.",
+    category: "investing",
+    primaryKeyword: "borrow against private stock",
+    secondaryKeywords: ["loan against private company shares", "pledged private stock", "non-recourse stock loan", "private share liquidity"],
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readingMinutes: 12,
+    image: "/images/borrow-against-private-stock.svg",
+    imageAlt:
+      "A private company share certificate pledged as collateral beside a loan document, a cash advance and a warning about transfer restrictions",
+    intro:
+      "Yes, it is sometimes possible to borrow against private stock, but it is nothing like borrowing against shares in a brokerage account. A specialist lender or funding provider values your vested shares, advances a fraction of that value, and takes a claim on the shares or a share of the future proceeds. Whether it works at all depends on your company documents, because many private companies restrict pledging shares just as they restrict selling them.",
+    takeaways: [
+      "Private shares are illiquid and often restricted. The SEC notes that securities of privately held companies may not be freely traded, and restricted shares usually carry a legend setting out the resale limits.",
+      "A bank or broker securities-backed line of credit is built for listed shares in an investment account. FINRA describes eligible collateral as stocks, bonds and mutual funds in fully paid cash accounts, which private shares are not.",
+      "Specialist providers use different structures. Some take a pledge over the shares and charge interest, while non-recourse funding providers advance cash and take their money back plus a percentage of the equity value only if there is a successful exit.",
+      "The key question is recourse. A recourse loan can reach your other assets if the shares fall short, while a non-recourse arrangement limits the lender to the shares or their proceeds, usually in exchange for a larger share of the upside.",
+    ],
+    sections: [
+      {
+        heading: "Why private stock is hard to borrow against",
+        paragraphs: [
+          "A lender wants collateral it can value today and sell tomorrow if you do not repay. Listed shares meet that test. They have a live price, a ready market, and a broker who can sell them in minutes. Private company shares meet none of it. There is no exchange price, no standing buyer, and often no right to transfer the shares at all without the company agreeing first.",
+          "The SEC puts the point plainly in its guidance on private secondary markets. Companies that raise capital through exempt, private offerings issue securities that are often illiquid, and unlike securities of publicly traded companies, they may not be freely traded by investors. Depending on how the shares were issued, they may be restricted securities, not freely tradeable, and typically marked with a restrictive legend that notes the resale limitations. Shares from private placements and many employee benefit plans fall into that group.",
+          "On top of securities law, your own paperwork may say no. A charter, bylaws, shareholder agreement, stock restriction agreement or equity plan document can require company consent, give the company or other shareholders a right of first refusal, or define a transfer broadly enough to include a pledge, lien or encumbrance. That last point catches people out. You may think you are only borrowing, not selling, but if the agreement treats a pledge as a transfer, the company can object before any lender gets involved. Read the documents you signed, or ask the company, before you sign anything with a lender.",
+        ],
+      },
+      {
+        heading: "Route one: a normal securities-backed line will not take private shares",
+        paragraphs: [
+          "People often start with their bank or broker, because securities-backed lines of credit, known as SBLOCs, are marketed as an easy way to borrow against an investment account without selling. FINRA explains how they work. The line is revolving, you make monthly interest-only payments, and a typical agreement permits borrowing from 50 to 95 percent of the value of the assets in the account, depending on what you hold. Firms often require a portfolio worth 100,000 dollars or more.",
+          "The catch is the collateral. FINRA says securities eligible for an SBLOC are generally stocks, bonds and mutual funds held in fully paid-for cash accounts. Private shares sitting on a company cap table are not in a brokerage account, have no market price the lender can monitor, and cannot be sold quickly to meet a maintenance call. So an SBLOC is useful if you also hold listed investments, and those listed holdings can be the collateral instead. It is not a route to borrowing against the private shares themselves.",
+          "FINRA's warnings about SBLOCs still matter if you go that way. If the pledged securities fall in value, you can receive a maintenance call and typically have two or three days to post more collateral or repay, and if you cannot, the firm can sell your securities. SBLOCs are also demand loans, which means the lender may call the loan at any time, and the proceeds cannot be used to purchase or trade securities. Borrowing against listed holdings to avoid selling private shares is possible, but it swaps one risk for another.",
+        ],
+      },
+      {
+        heading: "Route two: a pledged loan from a specialist lender",
+        paragraphs: [
+          "Where private shares are accepted as collateral, it is usually by a specialist lender that understands startup equity. The mechanics are simple to describe. The lender values your vested shares, often starting from the company's most recent funding round or valuation work, then applies its own discount for illiquidity and risk. It advances a fraction of that value, called the loan-to-value ratio. You sign a promissory note and a pledge agreement, and the shares stand as security until you repay.",
+          "Expect the fraction to be conservative, and expect the lender to be choosy. Unvested shares and unexercised options are weak collateral because you do not fully own them yet, and options may expire if you leave. A company with no recent funding, no clear path to an exit, or documents that ban pledging may not qualify at any price. The lender is taking the risk that the shares can never be sold, so it prices that risk into a lower advance, a higher interest rate, fees, or all three. Interest may be paid monthly, or added to the balance, in which case the amount owed grows while you wait for an exit that may be years away.",
+          "Two terms decide how much danger you are in. The first is recourse. With a recourse loan, if the shares are worth less than the debt at the end, the lender can pursue your other assets. With a non-recourse loan, the lender's recovery is limited to the shares themselves. The second is what happens before the end. Some agreements let the lender demand more collateral or repayment if the company's value falls, and some set a fixed maturity date whether or not the company has exited. A loan that comes due before any liquidity event can force you to repay from savings, refinance, or hand over shares you wanted to keep.",
+        ],
+        subsections: [
+          {
+            heading: "A simple example",
+            paragraphs: [
+              "Suppose you hold vested shares that a lender values at 400,000 dollars on paper, after its own discount. At a 25 percent loan-to-value ratio, the advance is 100,000 dollars. If interest and fees add up over several years, you may owe well above 100,000 dollars by the time the company is sold or lists. If your shares then realise 300,000 dollars, you repay the debt and keep the rest. If they realise 60,000 dollars and the loan is recourse, you still owe the shortfall. If it is non-recourse, the lender takes the shares or their proceeds and you owe nothing further, but you have also lost the shares. The numbers are illustrative only, because every lender sets its own valuation and terms.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Route three: non-recourse funding that is not quite a loan",
+        paragraphs: [
+          "A related structure is common for startup employees. Instead of a traditional loan with interest, a funding provider advances cash against your shares and is paid only if the company reaches a liquidity event such as an IPO, acquisition, tender offer or secondary sale. ESO Fund describes its version on its own site. It provides non-recourse funding against private company shares, the shares remain in your name with no transfer, and instead of interest or upfront fees it takes its money back plus a percentage of your equity value only if there is a successful exit. If the company never exits, you owe nothing.",
+          "That structure solves two problems. Because the shares stay in your name, the provider says no board or company approval is needed, unlike a secondary sale, which typically requires company approval and a qualified buyer. And because it is non-recourse, a failed company does not leave you with a debt. The cost shows up in a different place. Giving up a percentage of your equity value at exit can cost far more than loan interest if the company does very well, and the percentage is set by the provider based on your company, your equity and the amount you take.",
+          "Providers in this market differ on pricing, eligibility and what they will fund, including option exercise costs, related taxes, vested shares and some RSUs. Treat any single provider's description as its own marketing, and compare the full cost at several exit values before signing. Ask what percentage you give up, whether that percentage applies to all your shares or only the funded portion, what counts as a liquidity event, and what happens if you leave the company, the shares are repurchased, or the company is acquired for stock rather than cash.",
+        ],
+      },
+      {
+        heading: "Borrowing compared with selling, and the tax point",
+        paragraphs: [
+          "Borrowing and selling solve the same problem in opposite ways. Selling some shares in a secondary transaction gives you cash with no debt and no repayment date, but you give up the future upside on the shares sold, and the sale usually needs company approval, a buyer, and compliance with securities law. The SEC notes that private secondary resales rely on exemptions with conditions, such as Rule 144, which can limit how long shares must be held, how they are sold and how much can be sold at one time. Our investing section covers related routes, including how private companies such as TerraCycle and LiquidPiston have no public stock to sell in the first place.",
+          "Borrowing keeps your shares and your upside, but adds a creditor. That can suit someone who needs a modest amount of cash, believes in the company, and can repay from other income if the exit never comes. It suits far fewer people when the loan is recourse, the advance is large relative to their savings, or the cash is for spending that will not produce an income to repay it. Keeping upside is only valuable if you can afford the downside.",
+          "On tax, a genuine loan is generally not income when you receive it, because the cash is matched by an obligation to repay. That is one reason people borrow rather than sell and trigger a capital gain. But the edges matter. If debt is forgiven or settled for less than the balance, the cancelled amount can be taxable. A forced sale of pledged shares can trigger the gain you were trying to avoid. And non-recourse funding repaid from exit proceeds has its own tax treatment that depends on the structure. This is general information only, not tax advice, so take advice on your own facts before you sign.",
+        ],
+      },
+      {
+        heading: "Checks to run before you sign anything",
+        paragraphs: [
+          "Start with permission. Read your shareholder, stock restriction and equity documents for any ban or consent requirement covering a pledge, lien or encumbrance, and confirm the position with the company if the wording is unclear. Then confirm what you actually own: how many shares are vested, whether any are subject to repurchase, and whether options need exercising first, with the cost and tax that involves.",
+          "Then price the whole deal, not just the advance. Ask for the valuation the lender is using, the loan-to-value ratio, the interest rate and whether it is fixed or variable, all fees, the maturity date, any right to demand more collateral, and exactly what happens on an IPO, an acquisition, a tender offer, a down round and a failure. Put recourse in writing in plain terms: can the lender reach your house, savings or future income, or only the shares. FINRA's SBLOC questions are a good model even for a private loan, including who the lender is, what you are agreeing to, and how the seller is paid.",
+          "Finally, compare the boring alternatives. Selling a small part of the holding, borrowing against listed investments or property, a personal loan, or simply waiting may each be cheaper once the full cost is counted. Private stock feels like wealth, and sometimes it becomes wealth. Until there is a buyer, it is a promise, and borrowing against a promise should be done slowly, in writing, and with independent legal and tax advice.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can you borrow against private company stock?",
+        a: "Sometimes, through a specialist lender or non-recourse funding provider, if your shares are vested and your company documents allow a pledge. A normal bank or broker securities-backed line generally will not accept private shares, because FINRA describes eligible collateral as stocks, bonds and mutual funds in fully paid cash accounts.",
+      },
+      {
+        q: "How much can you borrow against private shares?",
+        a: "Only a fraction of the paper value. The lender values the shares, applies a discount for illiquidity and risk, then advances a loan-to-value percentage of that reduced figure. The percentage varies by lender, company stage and your documents, so any figure you are quoted should come with the valuation behind it.",
+      },
+      {
+        q: "What is the difference between recourse and non-recourse?",
+        a: "With a recourse loan, the lender can pursue your other assets if the shares do not cover the debt. With a non-recourse loan or funding arrangement, recovery is limited to the shares or their proceeds. Non-recourse protection usually costs more, through a lower advance or a larger share of the upside at exit.",
+      },
+      {
+        q: "Do you need company approval to pledge private shares?",
+        a: "Often, yes. Shareholder and stock restriction agreements may require consent or treat a pledge or encumbrance as a transfer. Some non-recourse funding structures keep shares in your name and say no approval is needed, but you should still check your own documents before relying on that.",
+      },
+      {
+        q: "Is borrowing against private stock taxed like selling?",
+        a: "Generally no. A genuine loan is not income when received because it must be repaid, while a sale can trigger capital gains tax. Forgiven debt, a forced sale of pledged shares, or repayment from exit proceeds can each change the tax picture, so take tax advice on the specific structure.",
+      },
+    ],
+    sources: [
+      { label: "SEC: Private Secondary Markets", url: "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/private-secondary-markets" },
+      { label: "FINRA: Securities-Backed Lines of Credit Explained", url: "https://www.finra.org/investors/insights/securities-backed-lines-credit" },
+      { label: "ESO Fund: Liquidity for your private company shares", url: "https://www.esofund.com/liquidity" },
+    ],
+    status: "published",
   }
 ];
 

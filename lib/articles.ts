@@ -3313,6 +3313,116 @@ export const ARTICLES: Article[] = [
       { label: "ESO Fund: Liquidity for your private company shares", url: "https://www.esofund.com/liquidity" },
     ],
     status: "published",
+  },
+  {
+    slug: "stock-boxes",
+    title: "Stock Boxes: How to Choose Stock Corrugated Boxes by Size and Strength",
+    excerpt:
+      "Stock boxes are ready-made corrugated cartons in set sizes. Choose by inside dimensions, packed weight and board grade, not by the outside of the box.",
+    category: "stock-management",
+    primaryKeyword: "stock boxes",
+    secondaryKeywords: ["stock corrugated boxes", "corrugated box sizes", "32 ECT box", "box maker certificate"],
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    readingMinutes: 8,
+    image: "/images/stock-boxes.svg",
+    imageAlt:
+      "Stock corrugated boxes in ready-made sizes labelled with inside dimensions, beside a round box maker certificate showing a 32 ECT rating",
+    intro:
+      "Stock boxes are ready-made corrugated cartons sold in set sizes, so you can order a bundle today instead of paying for a custom box run. To choose well, start with the inside dimensions your product needs, including room for cushioning, then match the board grade to the packed weight. A common everyday choice is a 32 ECT single-wall box, but the stamp on the box and your carrier's packing rules are what decide whether a grade is strong enough.",
+    takeaways: [
+      "Stock means ready-made and held by the supplier. Sizes are normally listed as inside length by width by height, and the outside will be a little larger because of the board thickness.",
+      "Most stock corrugated boxes are regular slotted containers, the standard four-flap shipping box. The Fibre Box Association calls it the most common box style, with very little manufacturing waste.",
+      "Strength is printed on the box maker certificate, usually on a bottom flap. UPS says never to exceed the maximum gross weight printed there, and its chart pairs 32 ECT single-wall board with loads up to 30 pounds.",
+      "Leave room for cushioning. UPS asks for at least two inches of cushioning around internal items, and FedEx asks for sturdy, undamaged boxes with all flaps intact and double-wall boxes for heavier items.",
+    ],
+    sections: [
+      {
+        heading: "What stock boxes are, and why businesses buy them",
+        paragraphs: [
+          "A stock box is a carton a supplier already makes and holds in its warehouse, in sizes other businesses also buy. That is the whole point. You order a bundle, it ships flat, and your staff fold and tape boxes as orders come in. Custom boxes, printed or cut to an exact product size, can fit better and look smarter, but they usually need a larger order, a longer wait and money tied up in packaging stock. For a small shop, an online seller or a warehouse packing mixed goods, ready-made sizes are normally the sensible starting point.",
+          "Stock corrugated boxes suit shipping, storage and moving stock around a building. Corrugated board has a wavy fluted layer between flat outer sheets, and that structure is what gives a light box its strength. A plain brown shipping carton is not the same as a gift box or a shoe box. FedEx is clear on this point in its packing guide: chipboard boxes such as gift or shoe boxes must be packed inside a corrugated fiberboard outer box, and your own boxes are acceptable only if they are sturdy and undamaged with all flaps intact.",
+          "The trade-off is fit. A stock size will rarely match a product exactly, so you either accept some empty space and fill it, or you keep several sizes and pick the closest each time. Keeping too many sizes creates its own problem. Boxes take up room even when flat, staff pick the wrong one, and slow sizes sit in the corner for a year. Most businesses do better with a small set of sizes that cover their real orders, reviewed now and then against what they actually ship. Our stock management section covers the wider system, from counting stock to packing it.",
+        ],
+      },
+      {
+        heading: "How stock box sizes are listed",
+        paragraphs: [
+          "Box sizes are normally written as length by width by height, and for stock shipping boxes those figures are the inside dimensions, the usable space. The outside is slightly bigger in every direction because the board has thickness, and the flaps add a little more to the height. That small difference matters twice. It decides whether a product with cushioning fits inside, and it decides the outside measurements a carrier uses for pricing and size limits. Measure a packed box on the outside, not from the size printed in a catalog.",
+          "Suppliers hold a wide spread of ready-made sizes. Uline, one of the large US packaging suppliers, lists a 12 by 12 by 12 inch box in several grades on the same page, including a 200 pound test version and a lighter 32 ECT version, alongside nearby sizes such as 12 by 10 by 6, 12 by 10 by 8 and 12 by 12 by 6 inches. The lesson is not that one size is right. It is that the same footprint comes in different heights and different strengths, so size and grade are separate choices. A taller box is not a stronger box.",
+          "Work from your products, not from a catalog page. Measure the items you ship most, in the packaging they will travel in, then add cushioning. UPS asks for at least two inches of appropriate cushioning to protect items from each other and from the corners, sides, top and bottom of the container. That means a product 8 inches long needs a box at least 12 inches long inside if it needs cushioning on both ends, which surprises people who buy a box the same size as the product. Soft, tough goods such as clothing need less. Glass, electronics and anything with sharp corners need more, and sometimes a second box.",
+        ],
+        subsections: [
+          {
+            heading: "A simple way to pick your size set",
+            paragraphs: [
+              "List your ten most common orders, with the packed size and weight of each. Group them into two or three box sizes that cover most orders with room for cushioning, then add one larger size for the awkward orders you get every week. Check the empty space in a typical pack. A box that is half air costs more to ship, needs more void fill, and lets goods move and break. A box that bulges when closed has lost strength and may split. If one product line never fits the set, that is the candidate for a custom box later, once its volume is proven.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "The standard box style, and the variants worth knowing",
+        paragraphs: [
+          "Most stock corrugated boxes are regular slotted containers, known as RSCs. The Fibre Box Association describes the style plainly: all flaps have the same length, and the two outer flaps are half the container's width, so they meet at the center of the box when folded. It calls the RSC a highly efficient design with very little manufacturing waste, usable for most products, and the most common box style. When you picture a brown shipping box with four flaps on top and four underneath, that is an RSC, style code 0201 in the international case code.",
+          "A few variants are worth knowing by name, because suppliers list them and they solve specific problems. A half slotted container, code 0200, is an RSC without top flaps, useful as an open bin or with a separate cover. A full overlap container, code 0203, has outer flaps that overlap across the full width, giving extra board on the top and bottom for heavy or roughly handled loads. Telescope boxes, the 03 series, use a separate top or bottom that fits over the body, which helps with tall items you lift out from above. Die-cut mailer boxes with locking covers suit small, light orders that should open neatly.",
+          "For most stock buying, start with the RSC and only move away from it for a reason you can name: a long thin product, a heavy load that needs the extra flap layers, or a presentation need at the customer's door. Style names also help when you compare quotes. Two suppliers may describe the same box differently, but an RSC in a stated size and grade is the same thing in both catalogs, so you can compare price, bundle quantity and delivery on equal terms.",
+        ],
+      },
+      {
+        heading: "Board strength: ECT, burst test and the stamp on the flap",
+        paragraphs: [
+          "Two strength ratings appear on stock boxes. Edge crush test, or ECT, measures how much load the board edge can take before it crushes, in pounds per inch of width. It is a good guide to stacking strength, which is what boxes in a warehouse, a van or a carrier network mostly need. Burst test, often called the Mullen test, measures the pressure needed to rupture the face of the board, in pounds per square inch, and boxes are described as 200 pound test or 275 pound test. The ratings measure different things, so treat any simple conversion between them as a rough pairing, not an exact swap.",
+          "The rating that matters for a specific box is printed on it. UPS tells shippers to use a container strong enough for the contents and never to exceed the maximum gross weight limit printed on the box maker's certificate on the bottom flap of most boxes. Gross weight means the packed box, contents, cushioning, tape and all. Its box strength chart pairs single-wall board rated 200 pound burst or 32 ECT with weights from 0 to 30 pounds and a size limit under 75 inches, then steps up to 250 pound or 44 ECT single-wall for 31 to 50 pounds, with double-wall board above that. Read the chart as a carrier guideline for parcel shipping, not as a promise that a box loaded to the limit will survive any journey.",
+          "That is why a 32 ECT box is a sensible everyday default for light and mid-weight parcels, and also why it is not the answer for everything. Dense goods such as books, tools, bottles and spare parts reach a weight limit in a small box. Fragile goods may need stronger board plus better cushioning, because the box has to keep its shape for the cushioning to work. FedEx gives the same direction in plain words: use double-wall boxes for heavier items. If your packed weight is close to a limit, step up a grade. The price difference between grades is small next to a damaged order, a return and a second shipment.",
+        ],
+      },
+      {
+        heading: "Packing, storage and reordering stock boxes",
+        paragraphs: [
+          "A good box packed badly still fails. Fill empty space so goods cannot move, wrap items separately where they could rub or knock, and keep fragile items away from the walls, corners, top and bottom. For sharp or fragile goods, UPS describes a two-box method: pack the item in an inner box, then use an outer box 6 inches greater in depth, width and length, with 3 inches of cushioning around the inner box. FedEx describes a similar box-in-box method for fragile items, with at least 3 inches of cushioning in and around the smaller box. Seal with proper shipping tape across the center seam and the edge seams, top and bottom. UPS rules out masking, cellophane and duct tape, string and paper over-wrap, and FedEx rules out cellophane, duct and masking tape, string and rope.",
+          "Store flat boxes dry, off the floor and away from damp walls. Corrugated board loses strength when it gets wet, and a box that has already been crushed, torn or soaked should not go out with a customer's order. UPS advises avoiding reused boxes and using new or almost new packaging, and FedEx says to remove old labels from reused boxes and check for holes, tears and corner dents. Reuse has its place for internal storage and moving stock, where a failure costs little. For customer shipments, the saving is rarely worth the risk.",
+          "Treat boxes as stock like anything else you sell or use. Give each size a location, label the shelf or bay clearly, and set a reorder point based on how fast you use them, so packing never stops for want of a carton. Our guides to stock labeling and replenish stock cover those habits, and barcode stock management software can track packaging lines alongside products if your volumes justify it. Count bundles, not loose boxes, and note the grade as well as the size in your records. A shelf of 12 by 12 by 12 boxes in the wrong grade is still the wrong stock.",
+        ],
+      },
+      {
+        heading: "Common mistakes when buying stock corrugated boxes",
+        paragraphs: [
+          "The first mistake is buying on outside dimensions, or on no dimensions at all, and finding the product plus cushioning does not fit. The second is buying one large size for everything. It feels simpler, but you pay to ship air, you buy more void fill, and goods move inside a box that is too big for them. The third is the opposite: a tight box with no cushioning room, closed by force, with bulging sides and tape doing the work the board should do.",
+          "The fourth mistake is ignoring weight. A box can be the right size and the wrong strength, especially for dense goods. Check the packed weight against the certificate on the flap and your carrier's chart, and remember that stacking in storage adds load the parcel chart does not cover. The fifth mistake is forgetting the rest of the packing bench: tape that suits the board, cushioning, labels and a way to mark sizes so staff pick the right carton first time. Boxes are one line in a small system, and the system is what gets orders out intact.",
+          "None of this needs a packaging engineer. Measure your common orders, add cushioning room, choose two or three RSC sizes in a grade that suits the packed weight, and test pack your typical orders before you buy in bulk. Keep the set small, store it dry, reorder before you run out, and review the sizes when your product range changes. Stock boxes earn their keep by being ready, right sized and strong enough, every day, without anyone having to think hard about them.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What are stock boxes?",
+        a: "Stock boxes are ready-made cartons in set sizes that a supplier holds in its warehouse, sold in bundles and shipped flat. They are the alternative to custom boxes made to an exact size or printed design, which usually need a larger order and a longer wait.",
+      },
+      {
+        q: "Are stock box sizes inside or outside dimensions?",
+        a: "They are normally the inside dimensions, written as length by width by height. The outside is slightly larger because of board thickness and flaps, so measure a packed box on the outside for carrier size and pricing checks.",
+      },
+      {
+        q: "What does 32 ECT mean on a box?",
+        a: "ECT is edge crush test, a measure of how much load the board edge can take before crushing, in pounds per inch of width. UPS pairs 32 ECT single-wall board with packed weights up to 30 pounds in its box strength chart, and the limit printed on the box maker certificate is the one to respect.",
+      },
+      {
+        q: "How much bigger than the product should a shipping box be?",
+        a: "Big enough for cushioning on all sides. UPS asks for at least two inches of cushioning around internal items, so a product may need a box about four inches larger in each dimension. Fragile goods may need a two-box pack with about 3 inches of cushioning around the inner box.",
+      },
+      {
+        q: "Can you reuse corrugated boxes for shipping?",
+        a: "Carriers advise against it for customer shipments. UPS says to avoid reusing boxes and to use new or almost new packaging. FedEx allows sturdy, undamaged boxes with all flaps intact, with old labels removed and no holes, tears or corner dents. Reused boxes are safer for internal storage than for parcels.",
+      },
+    ],
+    sources: [
+      { label: "UPS: Packaging Guidelines", url: "https://www.ups.com/assets/resources/webcontent/en_US/Packaging_Guidelines.pdf" },
+      { label: "FedEx: General Packaging Guidelines", url: "https://www.fedex.com/content/dam/fedex/apac-asia-pacific/downloads/fedex-comprehensive-packing-guide-en-kr.pdf" },
+      { label: "Fibre Box Association: Box Styles Basics", url: "https://www.paperonweb.com/Documents/Fibrebox_Association_Box-Styles_Basics.pdf" },
+      { label: "Uline: Shipping Boxes", url: "https://www.uline.com/product/guidednav?t=184360&p=5" },
+    ],
+    status: "published",
   }
 ];
 

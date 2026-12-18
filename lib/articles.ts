@@ -3423,6 +3423,108 @@ export const ARTICLES: Article[] = [
       { label: "Uline: Shipping Boxes", url: "https://www.uline.com/product/guidednav?t=184360&p=5" },
     ],
     status: "published",
+  },
+  {
+    slug: "selling-privately-held-stock",
+    title: "Selling Privately Held Stock: How to Sell Pre-IPO Shares",
+    excerpt:
+      "Selling privately held stock takes a buyer, company consent and a resale exemption. Here is how pre-IPO share sales work, and what can stop one.",
+    category: "investing",
+    primaryKeyword: "selling privately held stock",
+    secondaryKeywords: ["sell pre ipo stock", "sell private company shares", "private secondary market", "right of first refusal shares"],
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    readingMinutes: 8,
+    image: "/images/selling-privately-held-stock.svg",
+    imageAlt:
+      "A private share certificate moving through company approval and a right of first refusal check toward a buyer, with notes on price, fees and tax",
+    intro:
+      "You can sometimes sell privately held stock before an IPO, but there is no exchange and no sell button. A sale needs a willing buyer, a price you both accept, company consent where your documents require it, and a legal basis for reselling restricted shares. The realistic routes are a company-run tender offer, a private secondary marketplace or broker, or a direct sale to an existing shareholder or another approved buyer.",
+    takeaways: [
+      "Private shares are often illiquid and restricted. The SEC says securities of privately held companies may not be freely traded, and restricted shares usually carry a legend setting out the resale limits.",
+      "Company paperwork can matter more than finding a buyer. Board consent, a right of first refusal and lock-up terms can delay a sale, redirect it to the company, or block it.",
+      "Price is negotiated, not quoted. Buyers look at the last funding round, recent secondary trades and the share class, and common shares usually lack the rights attached to preferred shares.",
+      "A completed sale is usually a capital gain or loss. The IRS treats a gain on an asset held for more than one year as long-term, and a gain on an asset held for one year or less as short-term.",
+    ],
+    sections: [
+      {
+        heading: "Why selling private stock is not like selling listed stock",
+        paragraphs: [
+          "Listed shares trade on an exchange, with a live price and a crowd of buyers. Private shares sit on a company cap table. There is no public quote, no standing market, and often no right to transfer the shares freely. That is why a search for how to sell pre-IPO stock leads to brokers, tender offers and legal documents rather than a brokerage order screen. Our investing section covers the listed side of that contrast, including how short selling works when shares do trade publicly.",
+          "Securities law is the first limit. The SEC explains that startups and other companies that raise capital through exempt, private offerings issue securities that are often illiquid, and that, unlike securities of publicly traded companies, they may not be freely traded by investors. Depending on how the shares were first sold, they may be restricted securities. Examples include shares from private placements and certain employee benefit plans. Restricted shares are not freely tradeable and typically bear a restrictive legend that notes the resale limits.",
+          "A resale therefore needs a legal pathway, not just a handshake. The SEC lists several federal exemptions used in private secondary transactions, including Section 4(a)(1) for resales by a person other than an issuer, underwriter or dealer, Rule 144 for restricted securities, and Section 4(a)(7), which has conditions on the types of purchasers, how the securities are sold and information for prospective purchasers. State securities law can also apply. In practice, a broker, the company or a lawyer checks which route fits before anyone signs.",
+        ],
+      },
+      {
+        heading: "Check what you own and what your documents allow",
+        paragraphs: [
+          "Start with the holding itself. Confirm how many shares you own, the share class, how many are vested, and whether any are subject to repurchase if you leave or have left. Options are not shares. Unexercised options usually cannot be sold as stock, and exercising them costs money and can create tax before you have any sale proceeds. Restricted stock units in a private company raise their own questions, because settlement may be tied to a liquidity event. Your grant paperwork, exercise records and the cap table entry are the proof a buyer or broker will ask for.",
+          "Then read the transfer rules. A charter, bylaws, shareholder agreement, right of first refusal and co-sale agreement, stock restriction agreement or equity plan can require board consent, limit who may buy, set a minimum holding, or give the company and existing investors first chance to buy on the same terms. Forge, which runs a private share marketplace, describes that right of first refusal plainly: the company or early investors can purchase the shares ahead of an external buyer on the terms you have agreed. If they exercise it, you still sell, but to them rather than to your buyer.",
+          "Timing restrictions matter too. A company may pause transfers around a funding round, an audit, a tender offer or IPO preparation, and insiders may face blackout rules if they hold material non-public information. Selling while you know something important that the buyer does not is a legal risk, not a clever trade. If you are a founder, officer, director or large holder, expect extra questions about affiliate status and disclosure. When the documents are unclear, ask the company in writing before you spend weeks finding a buyer for a sale it will not approve.",
+        ],
+        subsections: [
+          {
+            heading: "A short checklist before you look for a buyer",
+            paragraphs: [
+              "Gather proof of ownership, the share class and vesting position, your cost basis and acquisition dates, and every agreement that mentions transfer, consent, repurchase or a right of first refusal. Note any lock-up or blackout period, and whether the company runs its own liquidity programme. That file answers most first questions from a broker or buyer, and it protects you from agreeing a price for shares you are not yet free to sell.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "The three realistic routes to a sale",
+        paragraphs: [
+          "The cleanest route is a company-sponsored liquidity programme, often a tender offer. Nasdaq Private Market describes a tender offer as a defined window in which the company, third-party buyers, or both offer to buy shares from eligible shareholders at a set price. The company decides who may sell, how much they may sell, at what price and to whom. That control is why tender offers suit employers. For a seller, the appeal is a clear price, approved buyers and paperwork handled in one process. The limits are just as clear: you can only sell if you are eligible, only up to the stated amount, and only during the window.",
+          "The second route is a private secondary marketplace or broker. Forge gives a useful picture of the mechanics. A seller registers, verifies the holding, sets an asking price or responds to buyer interest, negotiates, signs a selling agreement, and then the company is notified so any right of first refusal can run. Forge says a direct transaction often takes about 45 to 60 calendar days or more once matched, and that most offers to sell start around 100,000 dollars, with smaller offers sometimes needing to be bundled with other sellers. Treat those figures as one marketplace's current terms, not a market rule, and check fees before you list. Forge states a seller brokerage commission of 1.5 percent on the portion of a trade up to 1 million dollars and 1 percent on any amount above that, with possible extra fees for fund vehicles.",
+          "The third route is a direct sale to someone you already know, such as a co-founder, an existing investor or a family office introduced through your network. It can avoid marketplace fees, but it does not avoid the hard parts. The buyer still needs to be eligible, the price still needs support, the company still needs to consent or waive its rights, and the transfer still needs documents and a cap table update. A casual payment followed by a promise to sort the paperwork later is how sellers end up with tax questions, a disputed cap table and no clean record of what was sold. Our guide to borrowing against private stock covers the related option when you need cash but do not want to sell.",
+        ],
+      },
+      {
+        heading: "How the price is set, and why it may disappoint",
+        paragraphs: [
+          "There is no official price for most private shares, so both sides build one from references. The last primary funding round is the obvious anchor, but it usually priced preferred shares with rights that common shares do not have, such as a liquidation preference. A 409A valuation, used for tax and option pricing, values common stock for a different purpose and may be months old. Recent secondary trades, a tender offer price and bids on a marketplace are closer to what a buyer will pay today, though a single trade in a thin market proves little.",
+          "Forge suggests sellers compare the lowest current asking price, the discount or premium to the last funding round or tender offer, the last matched price and when it happened, and how often the shares have traded. That is sound practice on any route. Buyers also discount for risk: they cannot resell freely, they may receive limited company information, and the exit may never come. A price below the headline valuation per share is normal, especially for common stock in a company with several preferred rounds ahead of it.",
+          "Be careful with information while you negotiate. Do not share confidential company material to support your price unless the company permits it and the buyer is under a non-disclosure agreement. Buyers in this market are usually accredited or institutional investors who understand restricted shares, and a good broker will handle eligibility checks. If a buyer asks you to split the sale into odd pieces, backdate documents, hide the price from the company or route payment through a third party, stop. Those requests put the transfer, and you, at risk.",
+        ],
+      },
+      {
+        heading: "Closing, tax and records",
+        paragraphs: [
+          "Closing is paperwork, then payment. Expect a stock transfer agreement, company consent or waiver documents, buyer eligibility forms, tax forms and instructions to update the cap table. Funds may move through escrow or directly by wire once documents are signed and any right of first refusal period has ended. Forge says that, for a direct transaction, funds are distributed after the stock transfer agreement is signed, usually within about one to five business days depending on banking details and holidays. Do not treat a signed term sheet or a matched bid as money in the bank. The sale is done when the transfer is recorded and the cash has cleared.",
+          "Tax follows the gain. The IRS explains that when you sell a capital asset, the difference between your adjusted basis and the amount you realised is a capital gain or loss. Hold the asset for more than one year and the gain or loss is generally long-term. Hold it for one year or less and it is short-term, taxed as ordinary income. Employee equity adds layers: option exercises, restricted stock, an 83(b) election, incentive stock options and qualified small business stock can each change basis or character. This article is general information only, so take tax advice before you sign if the amount is material.",
+          "Keep the full file after closing: agreements, consents, proof of payment, basis records, acquisition dates and any tax forms you receive. Report the sale as your tax adviser directs, and set money aside for estimated tax if needed. Then step back and judge the result on net proceeds and certainty, not on the highest headline valuation you once saw. Selling some private shares early can turn paper wealth into real diversification. It can also cap your gain if the company later lists at a far higher price. Both outcomes are possible, which is why the decision deserves the same care as the paperwork.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can you sell privately held stock before an IPO?",
+        a: "Sometimes. The usual routes are a company tender offer, a private secondary marketplace or broker, or a direct sale to an approved buyer. The sale still needs company consent where your documents require it, a buyer who is eligible to hold restricted shares, and a legal basis for the resale.",
+      },
+      {
+        q: "What is a right of first refusal on private shares?",
+        a: "It gives the company, and sometimes existing investors, the right to buy your shares on the same terms you agreed with an outside buyer, before that buyer can. Forge notes that if the right is exercised, you sell to the company or existing stockholder instead of your original buyer.",
+      },
+      {
+        q: "How long does selling pre-IPO stock take?",
+        a: "Weeks rather than minutes. Forge says a direct transaction on its marketplace often takes about 45 to 60 calendar days or more once matched with an investor, with the right of first refusal usually the longest step. A company tender offer runs to its own stated window.",
+      },
+      {
+        q: "Why is the private sale price lower than the last valuation?",
+        a: "The last funding round usually priced preferred shares with extra rights, while employees and early holders often sell common shares. Buyers also discount for illiquidity, limited information and exit risk. Recent secondary trades and tender prices are better guides than a headline valuation.",
+      },
+      {
+        q: "How is selling private stock taxed?",
+        a: "Generally as a capital gain or loss, based on the difference between your adjusted basis and the amount you realised. The IRS treats a gain on an asset held for more than one year as long-term and a gain on an asset held for one year or less as short-term. Option and restricted stock history can change the answer, so take advice on your facts.",
+      },
+    ],
+    sources: [
+      { label: "SEC: Private Secondary Markets", url: "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/private-secondary-markets" },
+      { label: "Forge: How to sell private shares on Forge, a complete guide", url: "https://forgeglobal.com/insights/private-market-education/how-to-sell-private-shares-on-forge-a-complete-guide/" },
+      { label: "Nasdaq Private Market: Private Company Tender Offers", url: "https://www.nasdaqprivatemarket.com/liquidity/" },
+      { label: "IRS: Topic no. 409, Capital gains and losses", url: "https://www.irs.gov/taxtopics/tc409" },
+    ],
+    status: "published",
   }
 ];
 

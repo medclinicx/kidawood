@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Steel bar stock in a vertical rack beside cantilever arms</title>
+  <desc id="d">Upright steel bars in divided bays next to horizontal cantilever arms holding round and flat bar, labelled with length, weight and arm capacity.</desc>
+  <rect width="1200" height="675" fill="#f2f7f5"/>
+  <rect x="90" y="580" width="1020" height="14" fill="#0f2a4a"/>
+  <text x="600" y="80" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#0f2a4a" text-anchor="middle">Store bar stock by length, weight and picking style</text>
+  <g>
+    <rect x="90" y="140" width="480" height="400" rx="12" fill="#ffffff" stroke="#0f2a4a" stroke-width="4"/>
+    <rect x="90" y="140" width="480" height="52" rx="12" fill="#0f2a4a"/>
+    <text x="330" y="174" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">Vertical rack, short lengths</text>
+    <g stroke="#0f2a4a" stroke-width="4">
+      <rect x="150" y="240" width="26" height="240" fill="#e8a13a"/>
+      <rect x="205" y="220" width="26" height="260" fill="#0e7a5f"/>
+      <rect x="300" y="260" width="26" height="220" fill="#7fb3d5"/>
+      <rect x="355" y="230" width="26" height="250" fill="#e8a13a"/>
+      <rect x="450" y="250" width="26" height="230" fill="#0e7a5f"/>
+      <line x1="130" y1="480" x2="530" y2="480"/>
+      <line x1="270" y1="210" x2="270" y2="480"/>
+      <line x1="420" y1="210" x2="420" y2="480"/>
+    </g>
+    <text x="330" y="525" font-family="Arial, sans-serif" font-size="18" fill="#0f2a4a" text-anchor="middle">One size and grade per bay, labelled</text>
+  </g>
+  <g>
+    <rect x="630" y="140" width="480" height="400" rx="12" fill="#ffffff" stroke="#0f2a4a" stroke-width="4"/>
+    <rect x="630" y="140" width="480" height="52" rx="12" fill="#0f2a4a"/>
+    <text x="870" y="174" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">Cantilever arms, full lengths</text>
+    <g stroke="#0f2a4a" stroke-width="5">
+      <line x1="700" y1="220" x2="700" y2="500"/>
+      <line x1="700" y1="280" x2="1020" y2="280"/>
+      <line x1="700" y1="380" x2="1020" y2="380"/>
+      <line x1="700" y1="480" x2="1020" y2="480"/>
+    </g>
+    <g fill="#e8a13a" stroke="#0f2a4a" stroke-width="3">
+      <circle cx="760" cy="258" r="16"/><circle cx="800" cy="258" r="16"/><circle cx="840" cy="258" r="16"/>
+      <rect x="740" y="348" width="240" height="22" fill="#0e7a5f"/>
+      <rect x="740" y="448" width="240" height="22" fill="#7fb3d5"/>
+    </g>
+    <text x="870" y="525" font-family="Arial, sans-serif" font-size="18" fill="#0f2a4a" text-anchor="middle">Check capacity per arm and per upright</text>
+  </g>
+</svg>

@@ -3525,6 +3525,116 @@ export const ARTICLES: Article[] = [
       { label: "IRS: Topic no. 409, Capital gains and losses", url: "https://www.irs.gov/taxtopics/tc409" },
     ],
     status: "published",
+  },
+  {
+    slug: "bar-stock-storage",
+    title: "Bar Stock Storage: How to Choose a Bar Stock Rack for Steel Bar",
+    excerpt:
+      "Bar stock storage works best in a rack matched to length, weight and picking style. Compare vertical, horizontal and cantilever steel bar racks.",
+    category: "stock-management",
+    primaryKeyword: "bar stock storage",
+    secondaryKeywords: ["bar stock rack", "steel bar stock storage racks", "vertical bar rack", "cantilever rack bar stock"],
+    publishedAt: "2026-12-19",
+    updatedAt: "2026-12-19",
+    readingMinutes: 7,
+    image: "/images/bar-stock-storage.svg",
+    imageAlt:
+      "Steel bar stock stored upright in a vertical rack beside horizontal cantilever arms, with labels for length, weight and arm capacity",
+    intro:
+      "Good bar stock storage keeps long metal lengths off the floor, separated by size and grade, and secured so they cannot roll, slide or fall. For short cut lengths picked one piece at a time, a vertical bar rack usually saves the most floor space. For full lengths and heavy bundles, a horizontal or cantilever rack is normally the safer choice, provided each arm and upright is rated for the load.",
+    takeaways: [
+      "Match the rack to the longest and heaviest material you hold, not the average piece. Length, bundle weight, arm depth and picking method decide the design.",
+      "Vertical racks suit shorter lengths and one-piece picking. One all-steel model stores bars up to 10 feet long with a 3,000 pound capacity, while a combination model stores bars up to 12 feet.",
+      "On a cantilever rack, capacity falls as arm length rises. In one published range, a 12 inch arm is rated at 1,000 pounds and a 48 inch arm at 300 pounds in the same series.",
+      "Stored material must not create a hazard. Federal rules require tiered bundles to be stable and secure against sliding or collapse, and aisles to stay clear.",
+    ],
+    sections: [
+      {
+        heading: "Start with the bar, not the rack catalog",
+        paragraphs: [
+          "Bar stock is awkward stock. It is long, dense and often smooth, so a small pile can weigh far more than it looks and round bar can roll without much encouragement. Before you compare steel bar stock storage racks, list what you actually hold. Note the longest length, the heaviest bundle, the shapes involved, such as round, flat, square, hex, tube and angle, and how often each size is picked. A workshop cutting short lengths for daily jobs has a different problem from a distributor receiving full bundles by forklift.",
+          "Separate full lengths from offcuts in that list. Full lengths need support along their length and room to load and remove them safely. Offcuts and drops need quick access, clear labels and a limit on how long they stay. Mixing the two in one bay is how useful material disappears behind newer stock, and how staff end up pulling a lower bar out from under a pile. Our stock management section covers the wider system, and the stock labeling guide covers the labels that keep each bay honest.",
+          "Also measure the route, not just the storage footprint. A rack can fit against a wall and still be unusable if a 12 foot bar cannot turn from the door, clear a machine or pass a column. Check ceiling height for vertical storage, forklift turning space for horizontal storage, and whether bar ends will project into a walkway. OSHA guidance on materials handling says not to store pipes and bars in racks that face main aisles, because removing supplies can create a hazard for passersby. That one layout point rules out many convenient-looking wall positions.",
+        ],
+      },
+      {
+        heading: "Vertical bar racks for shorter lengths and daily picking",
+        paragraphs: [
+          "A vertical bar rack stores lengths upright in divided bays, a little like books on a shelf. It suits machine shops, maintenance stores and fabricators who keep a range of sizes and pick one or two pieces at a time. Because the bars stand on end, the floor footprint stays small and each size can have its own divider. The trade-off is height and handling. Staff lift or tilt each length out by hand, so very long or heavy bars become hard to control, and the top of the bar needs clear space above the rack.",
+          "Catalog examples show the scale. Kleton all-steel racks listed by Tenaquip include a vertical model with four 24 inch deep dividers, overall dimensions of 48 inches wide by 24 inches deep by 60 inches high, for bars up to 10 feet long and a 3,000 pound capacity. A combination vertical rack in the same range stores bars up to 12 feet long, adds three shelves for small parts, and is also rated at 3,000 pounds. Treat those figures as examples of one range, not as a standard. Another maker may rate a similar-looking rack quite differently.",
+          "Vertical storage works best when each bay holds one size and grade, with the label at eye level and the shortest usable offcuts at the front. Keep heavy, large-diameter bar low in the sense that it should be easy to reach without climbing, and never let bars lean at a steep angle against a divider that was meant only to separate them. If staff need a step to reach the top of a bar, or two people struggle to control a length as it comes out, the material has outgrown vertical storage and belongs in a horizontal rack.",
+        ],
+        subsections: [
+          {
+            heading: "When vertical storage is the wrong answer",
+            paragraphs: [
+              "Avoid upright storage for full bundles, for bar that arrives and leaves by forklift, and for lengths that staff cannot lower safely by hand. It is also a poor fit where bars vary widely in length, because short pieces sink out of sight behind long ones. A separate offcut rack near the saw, with a clear rule for scrapping or reusing drops, usually works better than one tall rack trying to do both jobs.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Horizontal and cantilever racks for full lengths and bundles",
+        paragraphs: [
+          "A horizontal bar rack stores lengths lying flat on arms or shelves. Small workshop models use fixed levels. The Kleton horizontal rack in the Tenaquip listing stores bars up to 10 feet long on 9 inch deep arms, with nine storage levels at 6 inch intervals and a capacity of 1,800 pounds. That kind of rack suits a shop with a modest range of sizes, where each level holds one size and staff slide pieces out from the end or lift them from the front.",
+          "For longer, heavier or more varied stock, cantilever racking is the usual step up. Arms project from upright columns with no front beam in the way, so a forklift or crane can place a bundle across several arms and staff can see each level from the aisle. CustomMHS, a distributor of MECO cantilever racks, describes the system as storage for lumber, pipe, tubing, bar stock and other long or irregular material, with single-sided and double-sided uprights and arm lengths from 12 to 60 inches across selected models. Single-sided racks sit near a wall and load from one side. Double-sided racks stand in open floor space and load from both sides.",
+          "Arm shape matters for round stock. Straight arms suit flat bar, angle and other material that stays where it is put. Inclined arms, often with a retaining lip, are made for pipe, tube and round bar that could roll. A lip is there to retain material, not to carry its weight, so the bundle still needs to sit properly on the arm. If round bar can roll off the front when a neighboring piece is removed, the rack, the arm angle or the loading pattern needs to change.",
+        ],
+      },
+      {
+        heading: "Capacity: the number that decides whether a rack is safe",
+        paragraphs: [
+          "Rack capacity is not one number. On a cantilever rack you need the rating for each arm at its actual length, the rating for each upright with all its levels loaded, and the weight each bundle places on the arms under it. A bundle spread evenly across four arms loads each arm with roughly a quarter of its weight. The same bundle resting mainly on two arms, because the bar is short or the arms are unevenly spaced, loads those two arms far more. Short, dense bar is often the case that catches people out.",
+          "Arm length changes the rating a lot. In the MECO figures published by CustomMHS, Series 1000 straight arms are rated at 1,000 pounds at 12 inches, 600 pounds at 24 inches and 300 pounds at 48 inches. A heavier series in the same table rates a 24 inch arm at 2,000 pounds. The lesson is plain. Choose the shortest arm that supports the depth of material you store, then check the rating at that length. A deep arm bought for flexibility can quietly halve the load the rack may carry.",
+          "The same care applies to simple bar racks. A total capacity of 3,000 pounds does not mean every bay, level or divider can take 3,000 pounds, and a mobile rack rating usually assumes the load is evenly distributed. The Tenaquip listing says exactly that for its mobile pipe and bar racks. Ask the supplier what the rating covers, whether it is per level, per bay or for the whole unit, and how the rack must be anchored. MECO, for example, requires Series 1000 upright bases to be anchored to the floor through the holes provided, and says uprights must never be attached to walls, columns or other structures.",
+        ],
+      },
+      {
+        heading: "Layout, labeling and day-to-day control",
+        paragraphs: [
+          "Place the rack where material arrives and where it is used, with a clear loading zone that is not also a walkway. Keep bar ends inside the rack footprint or guard them where people pass, because a projecting end at head or shoulder height is easy to miss. Leave room to pull a length straight out before turning it. If staff have to angle a bar across an aisle to free it, the rack is too close to whatever stands opposite, whatever the floor plan says.",
+          "Label every bay and level with material, grade, size and length, and keep one size per location where you can. Color coding by grade can help, but the written label is what prevents a costly mistake when two alloys look alike. Record the location in your stock system as well. Barcode stock management software can track bar by bundle or length if your volumes justify it, and our replenish stock guide covers reorder points, which matter here because long lead times tempt shops to overstock heavy material in the wrong rack.",
+          "Set a simple rule for offcuts. Mark the grade and size on the bar itself when it is cut, put it in the offcut rack the same day, and review that rack on a schedule. Unmarked drops become scrap in practice, because no one can trust what they are, and they still take up the safest, most accessible space. Good bar stock storage is as much about removing what you no longer need as it is about buying the right rack.",
+        ],
+      },
+      {
+        heading: "Safety checks that should become routine",
+        paragraphs: [
+          "Federal rules set the baseline in plain terms. Under 29 CFR 1910.176, storage of material shall not create a hazard, and bundles stored in tiers must be stacked, blocked, interlocked and limited in height so they are stable and secure against sliding or collapse. Aisles and passageways must be kept clear, with safe clearances where mechanical handling equipment is used. OSHA guidance adds a point written for this exact material: stack and block poles, structural steel, bar stock and other cylindrical materials to prevent spreading or tilting, unless they are in racks.",
+          "Turn that into a short inspection habit. Look for bent arms, cracked welds, loose anchors, leaning uprights and damaged dividers, and take a damaged rack out of use until the maker or a qualified person says it is fit to load again. Check that loads sit evenly, that no level is loaded past its rating, and that round bar cannot roll. Keep the floor around the rack clear of offcuts, banding and oil, and make sure gloves and eye protection are used when handling cut ends, which are often sharp and burred.",
+          "Finally, train the people who load the rack, not just the people who pick from it. Most rack damage happens during loading, when a forklift places a bundle unevenly or clips an arm. Agree where each size lives, how bundles are spread across arms, and who may change the layout. A bar stock rack chosen for the longest, heaviest and most awkward material you hold, labeled clearly and inspected often, will keep steel where it belongs and make the right length easy to find.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the best way to store bar stock?",
+        a: "Store it in a rack matched to its length, weight and picking style. Vertical racks suit shorter lengths picked one piece at a time. Horizontal and cantilever racks suit full lengths and heavy bundles. In every case, separate sizes and grades, label each location, and secure round bar so it cannot roll.",
+      },
+      {
+        q: "How much weight can a bar stock rack hold?",
+        a: "It depends on the model and how the rating is stated. Examples in one all-steel range include a vertical rack rated at 3,000 pounds and a horizontal rack rated at 1,800 pounds. On cantilever racks, check the rating per arm at its actual length and the rating per upright, not just a headline total.",
+      },
+      {
+        q: "Should steel bar be stored vertically or horizontally?",
+        a: "Vertically for shorter lengths that staff can lift and lower safely by hand, where floor space is tight. Horizontally for full lengths, heavy bundles and forklift handling. If a length is hard to control coming out of a vertical rack, it belongs in horizontal storage.",
+      },
+      {
+        q: "What arm length do you need for cantilever bar storage?",
+        a: "The shortest arm that supports the depth of material on that level. Longer arms carry less: in one published range, capacity falls from 1,000 pounds at 12 inches to 300 pounds at 48 inches in the same series. Confirm the rating at the exact arm length before ordering.",
+      },
+      {
+        q: "Can bar stock be stored on the floor?",
+        a: "It is a poor practice and can breach safety rules. OSHA guidance says to stack and block bar stock and other cylindrical materials to prevent spreading or tilting unless they are in racks, and federal rules require stored material to be stable and secure against sliding or collapse. A rack also protects the material and keeps aisles clear.",
+      },
+    ],
+    sources: [
+      { label: "Tenaquip: Kleton Bar Storage Racks", url: "https://www.tenaquip.com/pdfs/bgt21/eng/1816.pdf?1619021160=" },
+      { label: "CustomMHS: MECO Cantilever Racks for Lumber, Pipe and Bar Stock", url: "https://www.custommhs.com/cantilever-racking" },
+      { label: "OSHA: Materials Handling and Storage, Publication 2236", url: "https://obis.osha.gov/Publications/OSHA2236/osha2236.html" },
+      { label: "Cornell LII: 29 CFR 1910.176, Handling materials, general", url: "https://www.law.cornell.edu/cfr/text/29/1910.176" },
+    ],
+    status: "published",
   }
 ];
 

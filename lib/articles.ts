@@ -3635,6 +3635,109 @@ export const ARTICLES: Article[] = [
       { label: "Cornell LII: 29 CFR 1910.176, Handling materials, general", url: "https://www.law.cornell.edu/cfr/text/29/1910.176" },
     ],
     status: "published",
+  },
+  {
+    slug: "stock-fraud-attorneys",
+    title: "Stock Fraud Attorneys: How to Choose One and What They Charge",
+    excerpt:
+      "Stock fraud attorneys assess broker misconduct and pursue recovery, often in FINRA arbitration. Here is how to choose one and what fees to expect.",
+    category: "finance",
+    primaryKeyword: "stock fraud attorneys",
+    secondaryKeywords: ["stock fraud attorney", "attorney stock fraud", "securities arbitration attorney", "FINRA arbitration attorney"],
+    publishedAt: "2026-12-20",
+    updatedAt: "2026-12-20",
+    readingMinutes: 7,
+    image: "/images/stock-fraud-attorneys.svg",
+    imageAlt:
+      "Account statements, trade confirmations and notes beside a checklist of questions to ask a stock fraud attorney about experience, fees, forum and deadlines",
+    intro:
+      "A stock fraud attorney represents investors who believe a broker, adviser or firm misled them or mishandled their account. Most brokerage disputes are decided in FINRA arbitration rather than court, and many investor attorneys work on a contingency fee, so they are paid a percentage only if money is recovered. Choose one with investor-side securities experience, and get the fee, case costs and filing deadline confirmed in writing before you sign.",
+    takeaways: [
+      "FINRA says you should consider hiring an attorney for arbitration or mediation, because brokerage firms are generally represented by an attorney even if you are not.",
+      "Claim size shapes the FINRA process. Claims of up to 50,000 dollars may use simplified arbitration on written materials, while claims over 100,000 dollars require a hearing before three arbitrators.",
+      "Contingency fees are common but not standard. One investor firm states its percentage usually ranges from 25 percent to 40 percent, depending on size, complexity and stage of resolution, with case costs handled separately.",
+      "Recovery is never guaranteed. The SEC notes that not all harmed investors recover money, and those who do may receive substantially less than their losses.",
+    ],
+    sections: [
+      {
+        heading: "What a stock fraud attorney actually does",
+        paragraphs: [
+          "Stock fraud is a broad label. In practice, an attorney stock fraud search usually means the investor thinks someone in the securities business caused the loss, not simply that a share price fell. Common claims involve misrepresentation, unsuitable recommendations, excessive trading, unauthorized trades, failure to supervise, or selling a product whose risks were not explained. A market loss on a suitable investment is painful, but it is not by itself a legal claim. The first job of the attorney is to separate those two situations.",
+          "That assessment starts with documents. Expect to be asked for account opening forms, monthly statements, trade confirmations, prospectuses or offering documents, emails, text messages and notes of conversations. The attorney compares what you were told, what your stated goals and risk tolerance were, and what happened in the account. PIABA, the Public Investors Advocate Bar Association, advises investors to gather documents and details about what occurred before a consultation, and to ask about experience in cases like their own. Our finance section covers the wider services around the market, and this guide sits in that part of the site for the same reason. Hiring a lawyer is a regulated, fact-specific decision.",
+          "If the claim has merit, the attorney identifies who can be pursued and where. A claim against a FINRA member brokerage firm or its broker usually goes to FINRA arbitration, because account agreements commonly require it. A claim against an investment adviser who is not a FINRA member may follow the advisory agreement into another arbitration forum or court. A claim about a public company whose stock collapsed after fraud came to light may belong in a securities class action instead. Those routes have different defendants, deadlines and costs, so forum selection is legal work, not paperwork.",
+        ],
+      },
+      {
+        heading: "FINRA arbitration, mediation and court",
+        paragraphs: [
+          "FINRA describes arbitration as similar to going to court, but more efficient and less complex. There is a discovery process, there may be hearings, parties may testify under oath, and arbitrators issue a final and binding decision. FINRA also notes that an arbitration typically takes about 12 months. That is a guide, not a promise for any one case. Settlement can end a case much sooner, and a contested hearing can take longer to schedule.",
+          "The amount claimed decides how the case is heard. FINRA states that claims involving more than 100,000 dollars require a hearing decided by a panel of three arbitrators. Smaller claims are decided by one arbitrator, and claims of up to 50,000 dollars may be decided through simplified arbitration, with the arbitrator reviewing written materials without a hearing. For a smaller claim, the quality of the written statement and documents matters a great deal, because there may be no chance to explain the story in person.",
+          "Mediation is different. Both sides must agree to it, a neutral mediator helps them negotiate, and nothing is binding until a settlement agreement is signed. FINRA reports that more than 80 percent of its mediations result in a settlement and that most take a little over three months. That figure describes cases that entered mediation, not every investor claim. An attorney can advise whether mediation makes sense early, after documents are exchanged, or not at all. Court remains relevant for some adviser, issuer and non-member claims, and for class actions, but an attorney should explain why a case belongs there before filing.",
+        ],
+        subsections: [
+          {
+            heading: "Deadlines can decide the case before the merits",
+            paragraphs: [
+              "Time limits are strict and they are not all the same. FINRA arbitration has a six-year eligibility rule for claims, and federal and state laws set their own limitation periods, some of them shorter. A complaint to FINRA, the SEC or a state regulator does not by itself file your claim for money. If the events are more than a few years old, ask about deadlines at the first call, not after weeks of document gathering.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What stock fraud attorneys charge",
+        paragraphs: [
+          "Many investor attorneys offer a free first consultation and take accepted cases on contingency. That means no attorney fee unless money is recovered by settlement or award, in exchange for a percentage of the recovery. Percentages vary by firm and case. As one published example, Pasieczny Law LLC states that its contingency percentage usually ranges from 25 percent to 40 percent, depending on the size and complexity of the case and where in the process it is resolved. Treat that as one firm's stated range, not a market rate you are entitled to. A smaller or harder case may be offered different terms, or declined.",
+          "Ask what the percentage applies to and what sits outside it. Case costs can include FINRA filing fees, hearing fees, expert witnesses, travel and document costs. The same firm notes that clients usually pay out-of-pocket expenses, that filing fees and expert fees are often the largest, and that significant costs need prior agreement under its fee agreement. Other firms advance costs and deduct them from any recovery. Either approach can be fair. What matters is that the written agreement says who pays, when, whether costs are owed if the case is lost, and whether the percentage changes if the case settles early or goes to a hearing.",
+          "Hourly and flat fees also exist. Hourly billing suits an investor who wants advice only, or a large claim where paying by the hour could cost less than a percentage. A flat fee can suit limited work, such as preparing a smaller claim to be decided on the papers. If you cannot afford an attorney and have a smaller claim, FINRA lists law school securities arbitration clinics that represent qualified parties under attorney supervision. Each clinic sets its own eligibility rules, including claim size and household income, so check those limits before relying on that route.",
+        ],
+      },
+      {
+        heading: "How to choose an attorney, step by step",
+        paragraphs: [
+          "Start with investor-side experience. Securities arbitration has its own rules, discovery practice and arbitrator selection process, and a general litigator may not know them. FINRA points investors to the American Bar Association, PIABA and state, county or city bar associations for referrals, while making clear that FINRA staff cannot endorse or recommend a specific attorney. PIABA says it was formed in 1990 to represent investors in securities industry disputes, and its directory can be searched by state or ZIP code. A directory listing is a starting point for a shortlist, not proof that a lawyer suits your case.",
+          "Then interview two or three attorneys if the amount justifies it. Ask how much of their practice is for investors rather than firms, how many FINRA cases they have handled, who will do the work, how they value losses, and what weaknesses they see in your facts. A careful attorney will ask about your investment experience, income needs, risk tolerance and what the broker said, because the defence will. Be wary of anyone who guarantees recovery, quotes a settlement figure before seeing statements, or pressures you to sign the same day. Past results do not guarantee a similar outcome.",
+          "Check the basics as you would with any professional. Confirm the attorney is licensed and in good standing, ask whether local counsel is needed if the hearing is in another state, and read the fee agreement in full. FINRA notes that in some jurisdictions an out-of-state attorney cannot represent a client in arbitration without being admitted to the appropriate bar. That is a routine point for experienced firms to handle, but it should be addressed openly. Also ask how often you will hear updates and who to contact with questions. A claim can run for a year, and silence is hard to live with when the money matters.",
+        ],
+      },
+      {
+        heading: "What recovery can look like, and its limits",
+        paragraphs: [
+          "Recovery can come from a negotiated settlement, a mediation settlement, an arbitration award, a court judgment, a class action settlement, or a regulator-led distribution. The SEC explains that successful enforcement actions can lead to disgorgement funds or Fair Funds for harmed investors, and that private class actions are separate from SEC actions. It also gives the honest limit in plain terms: not all harmed investors will be able to recover money, and investors who do may receive substantially less than their losses. Where the wrongdoer has spent the money or has no assets, even a strong claim may collect little.",
+          "That is why the attorney should assess collectability as well as liability. A claim against a solvent brokerage firm for a broker's misconduct is different from a claim against an unregistered scammer overseas. In the second situation, reporting to regulators and law enforcement may still help others, but a contingency attorney may not be able to recover funds that no longer exist. The SEC also warns that harmed investors are targeted by recovery scams and government impersonators who demand upfront payment. A legitimate attorney will have a verifiable licence, a written fee agreement and no reason to ask you to pay a stranger to release your own money.",
+          "Bring a clean file to the first consultation and you will get a better answer faster. Include a short timeline, the account statements covering the period, any document you signed, and anything in writing that shows what you were promised. Keep originals and send copies. This article is general information only, not legal or financial advice. For a decision about your own claim, speak to a licensed attorney who has seen your documents and can apply the deadlines and rules of your state to your facts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a stock fraud attorney cost?",
+        a: "Many work on contingency, taking a percentage of any recovery and no attorney fee if nothing is recovered. One investor firm states its percentage usually ranges from 25 percent to 40 percent depending on size, complexity and stage. Case costs such as filing and expert fees may be separate, so read the written fee agreement before signing.",
+      },
+      {
+        q: "Do stock fraud cases go to court or FINRA arbitration?",
+        a: "Claims against FINRA member brokerage firms and their brokers usually go to FINRA arbitration, because account agreements commonly require it. Claims against some investment advisers, issuers or unregistered parties may go to another arbitration forum or court, and public company fraud may lead to a class action. An attorney should identify the right forum from your agreements.",
+      },
+      {
+        q: "How long does FINRA arbitration take?",
+        a: "FINRA says an arbitration typically takes about 12 months, and most mediations take a little over three months. Settlement can end a case sooner. The timetable for a specific claim depends on its size, the documents, arbitrator scheduling and whether it settles.",
+      },
+      {
+        q: "Can I file a FINRA claim without an attorney?",
+        a: "Yes, investors may represent themselves. FINRA still advises considering an attorney, because brokerage firms are generally represented by one. For smaller claims that cannot support a contingency fee, FINRA lists law school securities arbitration clinics that help qualified parties under attorney supervision.",
+      },
+      {
+        q: "Will reporting stock fraud to the SEC or FINRA get my money back?",
+        a: "Not by itself. Regulators can investigate, bring enforcement actions and sometimes distribute recovered funds, but the SEC notes that not all harmed investors recover money and some receive substantially less than their losses. A regulatory complaint also does not replace filing your own claim before its deadline.",
+      },
+    ],
+    sources: [
+      { label: "FINRA: Find an Attorney", url: "https://www.finra.org/arbitration-mediation/about/find-attorney" },
+      { label: "FINRA: Overview of Arbitration and Mediation", url: "https://www.finra.org/arbitration-mediation/about/arbitration-vs-mediation" },
+      { label: "Investor.gov: How Victims of Securities Law Violations May Recover Money", url: "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investor-bulletin-how-victims-securities-law-violations-may-recover-money-1" },
+      { label: "PIABA: Your Guide to Finding an Attorney Through the PIABA Network", url: "https://piaba.org/finding-an-attorney/" },
+      { label: "Pasieczny Law LLC: Questions and Answers", url: "https://www.investordefenders.com/questions-answers/" },
+    ],
+    status: "published",
   }
 ];
 

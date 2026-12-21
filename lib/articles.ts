@@ -3738,6 +3738,116 @@ export const ARTICLES: Article[] = [
       { label: "Pasieczny Law LLC: Questions and Answers", url: "https://www.investordefenders.com/questions-answers/" },
     ],
     status: "published",
+  },
+  {
+    slug: "stock-picking-ladder",
+    title: "Stock Picking Ladder and Stock Picking Carts: How to Choose the Right One",
+    excerpt:
+      "A stock picking ladder combines steps with shelves for picked stock. Compare ladder carts and picking carts by height, capacity and aisle space.",
+    category: "stock-management",
+    primaryKeyword: "stock picking ladder",
+    secondaryKeywords: ["stock picking carts", "stock picking ladder cart", "order picking cart", "rolling stock picking ladder"],
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    readingMinutes: 7,
+    image: "/images/stock-picking-ladder.svg",
+    imageAlt:
+      "A rolling stock picking ladder with shelves under the steps beside a multi-shelf stock picking cart, labelled with top step height and load limits",
+    intro:
+      "A stock picking ladder is a rolling ladder with built-in shelves, so a worker can climb to high stock, place picked items on a shelf, and move to the next bay without carrying cartons down the steps. A stock picking cart has no steps. It is a multi-shelf trolley for carrying several orders at ground level. Choose the ladder cart when height is the problem, and the plain cart when sorting and carrying are the problem.",
+    takeaways: [
+      "Stock picking ladders in current ranges run from 6 to 12 steps, with top step heights from 60 to 120 inches. Two shelves are typical on 6 to 7 step models and three shelves on taller models.",
+      "Capacity has three numbers, not one. One range allows 450 pounds on the stairway and platform and 600 pounds in total, while another allows 300 pounds on the ladder, 200 pounds on the shelves and 500 pounds combined.",
+      "A plain stock picking cart can carry far more weight at ground level. One multi-shelf order picking truck is rated at 3,600 pounds, with three to five shelves for keeping orders apart.",
+      "OSHA treats a rolling ladder as a mobile ladder stand. It must be locked against movement before climbing, inspected before first use in each shift, and never moved while a worker is on it.",
+    ],
+    sections: [
+      {
+        heading: "Ladder cart or picking cart: name the job first",
+        paragraphs: [
+          "These two products solve different halves of the same shift. The stock picking ladder cart gives safe access to stock stored above shoulder height and a place to stage what you pick. The shelves usually sit under or behind the steps, so picked cartons travel with the ladder instead of being carried down one at a time. That matters in parts rooms, retail stockrooms and distribution centres where the same worker picks, moves and picks again all day.",
+          "A stock picking cart, also sold as an order picking cart or truck, stays on the floor. Its job is to carry several orders, totes or categories in one run and keep them apart. If your pickers already reach the stock from the floor and the real cost is walking back to a packing bench, a cart will help more than a ladder. If they climb a stepladder with a carton in one hand, the ladder cart is the safer answer. Our stock management section covers the wider system around both, from labels to replenishment.",
+          "Some operations need both. A ladder cart works the high bays in one aisle, while a multi-shelf cart collects completed orders at the aisle end. Buying one of each in the right size usually beats buying a tall ladder cart and then using it as a general trolley, because the ladder shelves are sized for staging picks, not for moving bulk stock across the building.",
+        ],
+      },
+      {
+        heading: "How stock picking ladders are sized",
+        paragraphs: [
+          "Size starts with the top step height, which is where the worker stands, not the height of the handrail and not the reach. In the Ballymore SPL range listed by Platforms and Ladders, models run from 6 steps with a 60 inch top step to 12 steps with a 120 inch top step. Overall height is higher, from 93 inches on the 6 step model to 153 inches on the 12 step model, because the handrails rise above the platform. Check that overall figure against doors, sprinklers, lights and low beams before you order, not after delivery.",
+          "Step width and top step depth decide how the ladder feels in use and how much floor it takes. The same range offers 16 inch or 24 inch tread widths and a 14 inch or 21 inch deep top step. A 24 inch tread with a 21 inch top step gives the most room to turn with a carton, but the base grows with it. The 6 step model in that size is 32 inches wide by 55 inches long overall, and the 12 step model is 32 by 93 inches. Measure your narrowest aisle and the turning space at its end. A ladder that cannot turn in the aisle will be dragged, left in the way, or not used.",
+          "Shelf count follows step count. Two shelves are standard on 6 to 7 step models and three shelves on 8 step and taller models in both ranges checked for this guide. Cotterman Series 5000 uses 24 by 24 inch package shelves and adds a 10 inch folding work shelf. Think about what will actually sit on those shelves. Small parts in totes suit a ladder cart well. Long, bulky or fragile cartons may still need a separate cart at the foot of the ladder.",
+        ],
+        subsections: [
+          {
+            heading: "A simple height check before you buy",
+            paragraphs: [
+              "Stand at the rack and note the highest shelf your team picks from every week, not the highest shelf in the building. The top step should put that shelf between waist and shoulder height for the worker. If the worker must reach well above the head or lean out from the platform, the ladder is too short or the stock belongs lower. Fast-moving lines are usually better moved down than picked from a taller ladder.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Capacity: read all three numbers",
+        paragraphs: [
+          "This is where buyers get caught. A stock picking ladder has a ladder limit, a shelf limit and a combined limit, and all three apply at once. CustomMHS, which sells both ranges, states the point plainly. On the Ballymore SPL, neither the 450 pound ladder limit nor the 300 pound shelf limit may be exceeded, and the combined load must stay at or below 600 pounds. On the Cotterman Series 5000, the limits are 300 pounds for the ladder, 200 pounds for the shelving and 500 pounds combined.",
+          "So the combined figure is not the sum of the other two, and it is not spare capacity you can spend where you like. A heavy worker holding a heavy carton counts against the ladder limit. Stock already staged on the shelves counts against the shelf limit and the combined limit at the same time. If your picks are dense, such as drinks, paint, fasteners or books, weigh a typical full shelf before choosing. Light cartons can still fill the shelves by volume long before they trouble the weight limit.",
+          "Tread choice is the other detail worth a minute. Perforated tread suits dry indoor areas and is common in retail and storerooms. Serrated grating gives the most grip and lets debris fall through, which suits shop floors and dusty or wet areas. Expanded metal is also self-cleaning and widely used in warehouses. Abrasive mat tread is a solid step with a non-slip surface, often chosen where street shoes are normal. Match the tread to your floor and footwear, and keep steps clean. No tread removes slip risk on a dirty ladder.",
+        ],
+      },
+      {
+        heading: "What a good stock picking cart does",
+        paragraphs: [
+          "A plain picking cart earns its place by cutting trips and mix-ups. The Little Giant multi-shelf order picking truck listed by CustomMHS has three, four or five all-welded steel shelves, sizes from 24 by 36 inches up to 30 by 72 inches, and a total rating of 3,600 pounds. That rating is far beyond what one person should push as a routine load, so treat it as headroom for durability rather than a target. The useful point is the shelf layout. Separate shelves let a picker keep orders, totes or categories apart during one run, which is where errors usually creep in.",
+          "Shelf edge style matters more than it sounds. A retaining lip helps stop cartons and bins creeping during starts, stops and turns. Flush edges let bulky cases slide on and off from the side without lifting over a lip. Small details help too. That truck has a writing shelf for notes, scanners and pick tickets, plus a sloped storage pocket for paperwork. If your team still works from printed pick lists, a place to put the list down is not a luxury. It is what stops lists being balanced on cartons and lost.",
+          "Wheels decide how the cart feels by the end of a shift. Large casters roll more easily over joints and small debris, and the wheel material should suit your floor. The example above uses 6 by 2 inch phenolic casters, described as non-marking and low in rolling resistance on smooth floors, but poor at absorbing vibration over rough surfaces. Load heavier items low, keep the load inside the shelf edges, and check that the cart turns in your aisles when loaded, not just when empty in a showroom.",
+        ],
+      },
+      {
+        heading: "Safety rules that apply to rolling ladders",
+        paragraphs: [
+          "In the United States, OSHA covers these ladders under 29 CFR 1910.23 as mobile ladder stands. The steps must be at least 16 inches wide, with a rise of not more than 10 inches and a depth of not less than 7 inches. Handrails and midrails are required in the platform area where the platform is 4 to 10 feet high, and guardrails and toeboards are required above 10 feet. A ladder bought for a 12 foot top step is therefore a different piece of equipment from a short stockroom ladder, even if the catalogue photos look similar.",
+          "Use rules are just as clear. OSHA guidance on mobile ladder stands says to engage the locking mechanism before stepping on, never move the stand while a worker is on it, keep steps and platforms slip resistant and clean, and not overreach or stand on handrails to gain height. Ladders must be inspected before first use in each work shift, and a ladder with structural defects must be taken out of service until repaired. Train each worker in the care, inspection, storage and use of the exact model you buy, including how its lock works.",
+          "Layout helps safety as much as the ladder does. Park ladder carts where they do not block aisles, exits or forklift routes, and keep a clear area around the base while someone is climbing. Our stock labeling guide covers the location labels that cut searching time at height, and the barcode stock management software guide covers scanning at the shelf, which removes the need to carry paperwork up the steps. Less time on the ladder, with both hands freer, is a real safety gain.",
+        ],
+      },
+      {
+        heading: "Choosing between models: a short checklist",
+        paragraphs: [
+          "Start with the highest regular pick and choose a top step height that puts it between waist and shoulder. Then check overall height against doors and ceilings, base size against your narrowest aisle, and shelf size against your largest regular carton or tote. Weigh a typical shelf load and compare it with the shelf limit, the ladder limit and the combined limit. Finally, pick the tread for your floor, and confirm how the ladder locks, how it ships, and whether assembly is needed on site.",
+          "For a plain cart, count how many orders or categories one run must keep apart, and choose shelf count from that number. Choose lip or flush shelves from how your cartons load, and caster type from your floor surface. In both cases, ask the supplier to confirm the exact model rating and dimensions in writing. Ranges change, options differ, and a photograph is not a specification.",
+          "If most picks are at ground level and only a few lines sit high, consider moving those lines down before buying tall equipment. Slotting fast movers at waist height, covered in our replenish stock guide, often removes the climb altogether. Where height is unavoidable, a stock picking ladder with shelves is a sound, simple tool, provided it is sized to the aisle, loaded within all three limits, locked before climbing and inspected each shift.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is a stock picking ladder?",
+        a: "It is a rolling ladder with built-in shelves, usually under or behind the steps. A worker climbs to high stock, stages picked items on the shelves, climbs down, and rolls the ladder to the next bay. Current ranges run from 6 to 12 steps, with two shelves on shorter models and three on taller ones.",
+      },
+      {
+        q: "What is the difference between a stock picking ladder and a stock picking cart?",
+        a: "The ladder cart gives access to high stock and carries picks on its shelves. A stock picking cart has no steps and carries several orders at ground level on multiple shelves. Choose the ladder when height is the problem and the cart when carrying and sorting are the problem. Many stockrooms use both.",
+      },
+      {
+        q: "How much weight can a stock picking ladder hold?",
+        a: "It depends on the model, and there are three limits. One range allows 450 pounds on the stairway and platform, 300 pounds on the shelves and 600 pounds combined. Another allows 300 pounds on the ladder, 200 pounds on the shelves and 500 pounds combined. All three limits apply at once.",
+      },
+      {
+        q: "How tall should a stock picking ladder be?",
+        a: "Choose by top step height, which is where the worker stands. It should put the highest regular pick between waist and shoulder height. Top step heights in current ranges run from 60 to 120 inches. Also check overall height, including handrails, against doors, ceilings and sprinklers.",
+      },
+      {
+        q: "What safety rules apply to rolling stock picking ladders?",
+        a: "OSHA covers them as mobile ladder stands under 29 CFR 1910.23. Lock the ladder against movement before climbing, never move it with a worker on it, inspect it before first use in each shift, and take defective ladders out of service. Handrails are required at platform heights of 4 to 10 feet, with guardrails and toeboards above 10 feet.",
+      },
+    ],
+    sources: [
+      { label: "Platforms and Ladders: Stock Picking Rolling Ladder", url: "https://platformsandladders.com/rolling-ladders/stock-picking-rolling-ladder/" },
+      { label: "CustomMHS: Ballymore and Cotterman Stock Picking Rolling Ladders", url: "https://www.custommhs.com/stock-picking-rolling-industrial-safety-ladder-ballymore-cotterman" },
+      { label: "CustomMHS: Little Giant Multi-Shelf Order Picking Truck", url: "https://www.custommhs.com/little-giant-multi-shelf-order-picking-truck/" },
+      { label: "OSHA: Working Safely with Mobile Ladder Stands and Platforms", url: "https://www.osha.gov/sites/default/files/publications/shib092719.pdf" },
+    ],
+    status: "published",
   }
 ];
 

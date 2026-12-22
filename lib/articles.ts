@@ -3848,6 +3848,114 @@ export const ARTICLES: Article[] = [
       { label: "OSHA: Working Safely with Mobile Ladder Stands and Platforms", url: "https://www.osha.gov/sites/default/files/publications/shib092719.pdf" },
     ],
     status: "published",
+  },
+  {
+    slug: "employee-stock-option-attorney",
+    title: "Employee Stock Option Attorney: When You Need One and What They Do",
+    excerpt:
+      "An employee stock option attorney reviews grants, vesting, exercise deadlines and tax traps. Here is when to hire one and what to ask first.",
+    category: "finance",
+    primaryKeyword: "employee stock option attorney",
+    secondaryKeywords: ["stock option attorney", "equity compensation attorney", "employee equity lawyer", "stock option lawyer"],
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    readingMinutes: 7,
+    image: "/images/employee-stock-option-attorney.svg",
+    imageAlt:
+      "An option grant, vesting schedule and exercise deadline checklist beside notes on incentive and nonqualified stock options for review by an attorney",
+    intro:
+      "An employee stock option attorney is a lawyer who reviews equity pay, usually for an employee, executive or founder, and sometimes for the company granting it. You most need one before you sign a grant or separation agreement, before a short exercise deadline runs out, or when tax and forfeiture rules could turn vested options into a loss. For a small, standard grant at a public company, a careful read and a tax adviser may be enough.",
+    takeaways: [
+      "The grant agreement and the equity plan control your rights, not the offer letter summary. Vesting, the exercise price, the post-termination window and transfer limits are all in those documents.",
+      "Incentive stock options and nonqualified stock options are taxed at different times. The IRS says statutory options generally bring no income at grant or exercise, while most nonstatutory options bring income at exercise on the spread.",
+      "Deadlines are the sharp edge. An 83(b) election for restricted stock or early-exercised shares must be filed no later than 30 days after the transfer, and vested options often expire soon after you leave.",
+      "The company lawyer represents the company. If the amount matters or the terms are disputed, your own attorney should review the documents before you sign or pay to exercise.",
+    ],
+    sections: [
+      {
+        heading: "What an employee stock option attorney does",
+        paragraphs: [
+          "This is not a single licence or job title. The work sits where employment law, corporate law and tax law meet, and it is often described as equity compensation or executive compensation work. For an employee, the attorney reads the offer letter, the stock option agreement, the equity incentive plan and any shareholder or restricted stock documents, then explains what you actually have. That sounds basic, but it is where most surprises live. A promise of a percentage of the company in an email is not the same as a board-approved grant of a set number of options at a set exercise price.",
+          "The National Center for Employee Ownership, known as NCEO, sets out the core terms plainly. Exercise is buying the stock under the option. The exercise price, also called the strike price, is usually the fair market value of the stock when the grant is made. The spread is the gap between that price and the market value when you exercise. Vesting is the service or performance condition you must meet before you may exercise, and the option term is how long you have before the option expires. An attorney checks each of those points against your documents, because a change in any one of them changes the value of the grant.",
+          "Attorneys also negotiate. At hiring, that can mean the number of options, the vesting start date, credit for time already worked, acceleration if the company is sold, and a longer window to exercise after leaving. At exit, it can mean keeping vested options alive, extending a deadline, or settling a dispute over whether options were promised, granted, cancelled or forfeited. Our finance section covers the services around the market in the same plain way. The point is not to make equity sound simple. It is to show which document decides each question.",
+        ],
+      },
+      {
+        heading: "The moments when hiring one is worth it",
+        paragraphs: [
+          "The first moment is a senior or early hire at a private company, where options are a large part of pay and the shares cannot be sold on a market. Ask what percentage of the fully diluted shares the grant represents, when the board approved it, what the current fair market value is, and how often that value is updated. If the company will not share the share count, you cannot judge the grant, and an attorney can help you ask in a way that keeps the relationship intact. The same applies to a founder or early employee receiving restricted stock, where vesting and repurchase rights decide what you keep if you leave.",
+          "The second moment is leaving, being laid off, or being asked to sign a separation or release agreement. Vested options usually must be exercised within a limited window after service ends, and unvested options are usually lost. The exact window is in your agreement, so do not rely on what a colleague had or what is common elsewhere. Exercising can require paying the exercise price and tax on shares you still cannot sell. An attorney can check whether the deadline can be extended, whether the termination was for cause as the plan defines it, and whether signing the release gives up an equity claim you meant to keep.",
+          "The third moment is a sale, merger, public offering or tender offer. Options may be assumed by the buyer, cashed out, converted, accelerated or cancelled, and each outcome has different tax and timing effects. Acceleration terms matter here. Some grants vest faster on a change of control alone, and some only if you also lose your job after the sale. If the amount is material, have the deal documents read before the closing date, not after. Once options are cancelled in a transaction, getting them back is far harder than asking a question before it closes.",
+        ],
+        subsections: [
+          {
+            heading: "Disputes and documents that do not match",
+            paragraphs: [
+              "Call sooner if the paperwork does not match the promise. Examples include an offer letter naming one number of options and a grant naming another, a grant dated months after you started with no vesting credit, options described as incentive stock options that were granted to a contractor, or a company saying a grant was never approved. Keep copies of every document and email. An attorney will want the plan, the grant, board or committee approvals if you have them, and a short timeline of what was said and when.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Incentive and nonqualified options, and why tax drives the advice",
+        paragraphs: [
+          "Options come in two main tax types. Incentive stock options, or ISOs, are statutory options for employees only. Nonqualified stock options, also called nonstatutory options or NSOs, can go to employees, directors, contractors and advisers. The IRS explains the basic split in Topic No. 427. With a statutory option, you generally include no amount in gross income when you receive or exercise it, although alternative minimum tax may apply in the year you exercise an ISO. With most nonstatutory options, there is no taxable event at grant, but at exercise you include in income the fair market value of the stock received, less what you paid.",
+          "ISO tax benefits have conditions. NCEO lists the main ones. You must hold the stock at least one year after exercise and two years after the grant date for the full gain to be taxed as long-term capital gain. Only 100,000 dollars of options, measured by grant-date value, can first become exercisable in any calendar year, and any excess is treated as nonqualified. The exercise price must not be less than market value at grant, the option must be exercised within 10 years, and a holder of more than 10 percent of the voting power faces a price of at least 110 percent of market value and a term of no more than five years. Sell too early and the spread at exercise is taxed as ordinary income instead.",
+          "Two further traps need advice before you act. First, an option priced below fair market value at grant can fall under the deferred compensation rules in Section 409A of the tax code, with tax and penalties falling on the holder. NCEO notes this risk for nonqualified options priced below fair market value. Second, early exercise and restricted stock can start a 30-day clock. The IRS Form 15620 instructions state that an 83(b) election must be filed no later than 30 days after the property was transferred, with a weekend and holiday rule. That election does not apply to an unexercised option or to restricted stock units. Missing the date cannot be fixed by asking nicely later.",
+        ],
+      },
+      {
+        heading: "Attorney, tax adviser or financial adviser: who does what",
+        paragraphs: [
+          "These roles overlap, but they are not the same. An attorney advises on legal rights and documents, negotiates terms, and represents you in a dispute. A tax adviser or accountant models what exercise and sale will cost in tax, including alternative minimum tax and state tax. A financial adviser helps you decide how much of your wealth should sit in one employer's stock and how an exercise fits your wider plans. For a large grant, the three may all be needed, and a good attorney will say so rather than guess at your tax bill.",
+          "Watch whose lawyer is in the room. Company counsel drafts the plan and protects the company, even when the conversation feels friendly. Human resources can explain the process and deadlines, but they work for the employer too. If a company offers to pay for your own review, ask who chooses the attorney, who receives the advice, and whether there is a fee cap. Independent advice means the attorney takes instructions from you and keeps your information confidential from the company, within the usual legal limits.",
+          "Cost should be agreed before work starts. Many employee-side reviews are done for a flat fee for a defined set of documents, while negotiation and disputes are usually hourly. Ask what the fee covers, how many calls and revisions are included, and what would make the bill grow. There is no standard price we can state honestly here, because it depends on the documents, the state and the amount at stake. A short paid review before signing is usually far cheaper than a dispute after a deadline has passed.",
+        ],
+      },
+      {
+        heading: "How to choose one and what to bring",
+        paragraphs: [
+          "Look for an attorney who regularly advises employees or executives on equity, not only companies, and who is licensed where you work or can work with local counsel. Ask how much of their practice is equity compensation, whether they have handled private company options and separation agreements, and whether they have any conflict with your employer. State bar associations can confirm a licence and standing. Be careful with anyone who values your options for you, promises a tax result, or tells you to exercise before reading the plan.",
+          "Bring a clean file to the first call. Include the offer letter, option agreement, equity plan, any restricted stock or shareholder agreement, the latest statement of your vested and unvested options, and any separation or transaction documents. Add a one-page timeline with your start date, grant date, vesting dates and leaving date if there is one. Note the questions you need answered and the date by which you must decide. That preparation keeps the first meeting focused and the fee down.",
+          "A simple checklist helps you judge the answer you get. Can the attorney state your vested number, exercise price, expiry date and post-termination deadline from the documents? Can they explain the tax type of the grant and what happens on a sale or a termination for cause? Can they name the next deadline and what happens if you miss it? If those answers are clear and in writing, you have something you can act on. Our guides on selling privately held stock and borrowing against private stock cover the later stage, once shares are owned and the question becomes whether they can be sold or pledged.",
+        ],
+      },
+      {
+        heading: "When you may not need an attorney",
+        paragraphs: [
+          "Not every grant needs a lawyer. A standard grant at a listed company, with a clear plan document, a modest value compared with your pay, and no dispute, can often be handled by reading the documents carefully and asking a tax adviser about exercise and sale. The same goes for a routine exercise of vested options in shares you can sell at once, where the tax withholding is handled through payroll or the broker. Spending legal fees there may add little.",
+          "The balance changes when the shares are private, the amount is large, the deadline is short, or the documents are unclear. It also changes if you are a founder, an executive, on a work visa, or leaving under a separation agreement, because equity then interacts with control, immigration status or a release of claims. This article is general information only, not legal, tax or financial advice. For a decision about your own grant, use a licensed attorney and tax adviser who have read your documents and know your state and dates.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What does an employee stock option attorney do?",
+        a: "They review and negotiate equity documents for an employee, executive or founder. That includes the grant, vesting schedule, exercise price, expiry and post-termination deadline, acceleration on a sale, and what happens if you leave or are dismissed. They also handle disputes where a promised grant was not made or vested options were cancelled.",
+      },
+      {
+        q: "When should I hire a stock option attorney?",
+        a: "Before signing a senior or early-stage offer where options are a large part of pay, before signing a separation or release agreement, before a short exercise deadline expires, and before a sale or public offering that will convert or cancel options. Also call promptly if the grant documents do not match what you were promised.",
+      },
+      {
+        q: "What is the difference between ISOs and NSOs?",
+        a: "Incentive stock options are for employees only and, if holding periods and other rules are met, the full gain can be taxed as long-term capital gain, although alternative minimum tax may apply at exercise. Nonqualified options can go to contractors and directors too, and the spread at exercise is taxed as ordinary income even if you do not sell the shares.",
+      },
+      {
+        q: "How long do I have to exercise options after leaving?",
+        a: "Your option agreement sets the window, so check that document rather than relying on a common figure. Vested options are usually lost if not exercised in time, and unvested options usually end when service ends. An attorney can check the deadline, whether an extension can be negotiated, and whether a separation agreement changes your rights.",
+      },
+      {
+        q: "Does the company lawyer represent me?",
+        a: "No. Company counsel represents the company, and human resources works for the employer. They can explain process and deadlines, but they do not protect your interests in a negotiation or dispute. If the amount matters, have your own attorney review the documents before you sign or pay to exercise.",
+      },
+    ],
+    sources: [
+      { label: "IRS: Topic No. 427, Stock Options", url: "https://www.irs.gov/taxtopics/tc427" },
+      { label: "IRS: Form 15620, Section 83(b) Election", url: "https://www.irs.gov/pub/irs-pdf/f15620.pdf" },
+      { label: "NCEO: Stock Options, ESPPs and Other Individual Equity Compensation Plans", url: "https://www.nceo.org/employee-ownership/equity-compensation" },
+    ],
+    status: "published",
   }
 ];
 

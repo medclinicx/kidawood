@@ -3956,6 +3956,115 @@ export const ARTICLES: Article[] = [
       { label: "NCEO: Stock Options, ESPPs and Other Individual Equity Compensation Plans", url: "https://www.nceo.org/employee-ownership/equity-compensation" },
     ],
     status: "published",
+  },
+  {
+    slug: "hex-die-stock",
+    title: "Hex Die Stock: What It Is, Sizes and How to Use One",
+    excerpt:
+      "A hex die stock holds a hexagon threading die so you can cut or repair external threads by hand. Here are the sizes, the fit check and the method.",
+    category: "stock-management",
+    primaryKeyword: "hex die stock",
+    secondaryKeywords: ["hexagon die stock", "die stock for hex dies", "hex die holder", "die wrench for hex dies"],
+    publishedAt: "2026-12-23",
+    updatedAt: "2026-12-23",
+    readingMinutes: 7,
+    image: "/images/hex-die-stock.svg",
+    imageAlt:
+      "A hex die stock with two handles holding a hexagon threading die, labelled with across-flats sizes and a set screw",
+    intro:
+      "A hex die stock is the two-handled holder that grips a hexagon threading die so you can turn it by hand to cut or repair an external thread on a rod, bolt or stud. It is sized by the die it takes, measured across the flats, not by the thread size. Common hex die stocks take 5/8 inch, 1 inch, 1-7/16 inch or 1-13/16 inch dies, so measure your die across the flats before you buy the holder.",
+    takeaways: [
+      "A die stock is also called a die wrench. McMaster-Carr describes die wrenches as tools that grip round or hex-shaped dies so you can turn them by hand, with at least one set screw to secure the die.",
+      "Size means the die body, not the thread. Hex dies in the Irwin Hanson range come in 5/8 inch, 1 inch, 1-7/16 inch and 1-13/16 inch across the flats, and each size needs its matching stock.",
+      "Length grows fast with size. One supplier lists a 5/8 inch hex die stock at 4-7/8 inches long and a 1-13/16 inch model at 22-1/2 inches, which decides whether it fits your working space.",
+      "Hex dies suit maintenance and repair work and can be turned with a wrench or socket in tight space, while adjustable round dies in a stock give finer control of thread fit.",
+    ],
+    sections: [
+      {
+        heading: "What a hex die stock does",
+        paragraphs: [
+          "Threading work splits in two. A tap cuts an internal thread inside a hole. A die cuts or restores an external thread on the outside of a rod, bolt or stud. The die itself is a hardened ring with cutting teeth around its bore, and it needs something to hold it square and turn it under load. That holder is the die stock, also sold as a die wrench or die holder. A hex die stock is simply the version made for dies with six flat sides, known as hexagon or hex dies.",
+          "The shape matters because the stock grips the die by those flats, much as a wrench grips a nut. A set screw locks the die in place so it does not turn inside the holder or drop out when you lift the tool. Two handles, one on each side, let you apply even pressure with both hands. That even pressure is the main reason to use a stock instead of a single wrench. It helps the die start square to the rod, and a die that starts crooked cuts a crooked thread that no amount of later care will fix.",
+          "This is workshop stock in the physical sense, the same side of the site as our stock management section, bar stock storage guide and stock labeling guide. The naming overlap causes confusion in search results, so it is worth stating plainly. A hex die stock has nothing to do with shares. It is a hand tool for cutting threads in metal bar and fasteners.",
+        ],
+      },
+      {
+        heading: "Sizes: read the across-flats figure first",
+        paragraphs: [
+          "Every die carries two sizes, and buyers mix them up. The thread size, such as 1/2-13 or M10 by 1.5, describes the thread the die cuts. The body size describes the die itself. For a hex die, the body size is the distance across the flats, meaning from one flat side to the opposite flat side. The hex die stock must match that body size. A 1/2 inch thread die in a 1 inch hex body needs a 1 inch stock, and the same thread in a larger body needs a larger stock.",
+          "Irwin Hanson lists its hexagon dies in four across-flats sizes: 5/8 inch, 1 inch, 1-7/16 inch and 1-13/16 inch. Small machine screw and small metric threads sit in the smaller bodies, and larger fractional and metric threads move up to the bigger ones. Other makers draw the lines slightly differently. ICS Cutting Tools lists combination stocks for 1 inch hex or round dies, for 1-1/2 inch hex dies, and for 1-7/8 inch hex dies. That is why measuring your own die with a caliper or a wrench beats guessing from the thread size stamped on it.",
+          "Overall length is the second figure to check, because it decides turning force and clearance. McMaster-Carr lists hex die wrenches for 5/8 inch dies at 4-7/8 inches long, for 1-7/16 inch dies at 14-11/16 inches, and for 1-13/16 inch dies at 22-1/2 inches. Its combination model for 1 inch hex or round dies is 10 inches long. ICS lists a similar pattern, with a 5/8 inch hex stock at 5 inches and a 1 inch hex or round stock at 9 inches. A long stock gives more turning force for large threads, but it needs room to swing. Measure the space around the work before ordering the biggest tool.",
+        ],
+        subsections: [
+          {
+            heading: "Combination and adjustable guide stocks",
+            paragraphs: [
+              "Some stocks take both shapes. A combination stock holds a hex die of one size or a round die of the same nominal size, which is handy if your set mixes both. ICS also lists combination adjustable guide stocks with three-jaw, self-centering guides, described as giving easy starting and accurate threading. The guide centres the rod in the die at the start, which is the moment most hand-cut threads go wrong. If you thread rod often, that guide is worth more than a small price difference.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Hex die stock or round die stock",
+        paragraphs: [
+          "Round dies and hex dies do the same job in different bodies. A solid round die sits in a plain stock. An adjustable round die is split across its body, and screws in the stock open or close that split slightly. Irwin Hanson describes adjustable round dies, in 1 inch, 1-1/2 inch, 2 inch and 3 inch outside diameters, as the choice for precision threading, because the adjustment lets you under-cut or over-cut the thread a little to suit the fit you need. WESTport, which makes threading dies, makes the same point: a round adjustable split die can be tuned for class of fit and adjusted as it wears.",
+          "Hex dies are not adjustable. What you gain instead is flexibility in how you drive them. Irwin Hanson says hexagon dies are best suited to maintenance and repair work, recommends hexagonal die stock handles for normal use, and notes that in an area with limited space the die can be used with a wrench or socket. WESTport says the same for its hexagon and hexagon rethreading dies: die stock, wrench or socket. So the hex die stock is the controlled way to turn the die, and the wrench or socket is the fallback when the stock will not fit.",
+          "Rethreading dies deserve a separate mention. A hexagon rethreading die is made for chasing and restoring a damaged external thread, such as a burred stud or a dropped fastener, rather than cutting a full new thread from plain bar. If your work is mostly repair, a hex die and stock set will cover most jobs. If you cut new threads to a close fit, or in harder material where two lighter passes help, an adjustable round die in its stock is the better tool. Many workshops keep both, which is why combination stocks exist.",
+        ],
+      },
+      {
+        heading: "How to use a hex die stock",
+        paragraphs: [
+          "Start with the rod, not the tool. Confirm the thread size and pitch you need, with a pitch gauge if you are matching an existing thread, because coarse and fine threads of the same diameter are not interchangeable. The bar should be at, or fractionally below, the nominal major diameter of the thread. Oversized bar overloads the cutting edges, and undersized bar leaves a shallow, weak thread. Chamfer the leading end of the bar so the die has a lead-in, and clamp the work firmly in a vice so it cannot turn with the die.",
+          "Fit the die into the stock with its tapered starting face toward the work, seat it fully against the holder, and tighten the set screw. Apply cutting oil to the bar end and the die teeth. Set the die square on the chamfer, press down evenly with both hands, and turn slowly until the first threads bite. Check squareness from two sides after the first turn or two. If the die has started crooked, back it off and start again. Forcing it straight later only tears the thread.",
+          "Once the thread is started, keep the oil coming and turn in a steady rhythm, backing off a little at intervals to break the chips. Chips packed in the die flutes spoil the finish and can jam the die. Keep both hands on the handles and let the die feed itself along the rod at its own pitch. Pushing hard does not make it cut faster. It makes the thread rough. When you reach the length you need, reverse the stock and wind the die back off the thread, then clean the chips from the die before putting it away.",
+        ],
+      },
+      {
+        heading: "Choosing a stock and looking after it",
+        paragraphs: [
+          "Buy the stock to fit the dies you own or plan to own, in that order. Measure each die across the flats, note the sizes, and choose a plain hex stock for one size or a combination stock if you also use round dies. Check the overall length against your bench and the places you will use it, such as on a vehicle or a fixed stud, where a long handle may foul on nearby parts. Confirm the set screw is present and turns freely. A stock with a seized or missing screw will let the die shift, and a shifting die cuts a poor thread.",
+          "Material and finish matter less than fit and condition. General purpose stocks are often die-cast, and heavier ranges are steel. ICS separates its die-cast and heavy duty steel three-screw stocks for round dies, and lists general purpose solid stocks for 1 inch hexagon or round dies with one set screw. For occasional repair work, a sound die-cast stock is fine. For daily use on larger threads, steel handles and a guide are worth paying for, because the tool takes real torque and knocks.",
+          "Care is simple. Brush chips out of the die and stock after use, wipe the die with a lightly oiled cloth, and store dies in their case or a labelled drawer so the cutting edges are not knocked against other tools. Our stock labeling guide covers the same habit for inventory, and it applies just as well to a tool drawer: a die you can identify at a glance is a die you will use correctly. Replace a die that cuts roughly, tears the thread or needs unusual force. A worn die in a good stock still cuts a bad thread, and forcing it risks snapping the die or ruining the part.",
+        ],
+      },
+      {
+        heading: "Common mistakes to avoid",
+        paragraphs: [
+          "The first mistake is buying by thread size alone. Two dies that cut the same thread can have different bodies, and only one will fit the stock in your hand. Measure across the flats every time. The second is starting the die from the wrong face or on a square, unchamfered bar end, which makes the teeth skate and start crooked. The third is cutting dry. Cutting fluid reduces heat and friction, improves the finish and extends die life, and it matters most in stainless and alloy steels.",
+          "The fourth is asking a hex rethreading die to do production work. It is made for chasing damaged threads and light cuts. For a full-depth new thread in tougher material, use an adjustable round die, set slightly open for a first pass and closed for a finishing pass. The fifth is using a wrench on a hex die when a stock would fit. The wrench works, and in tight space it may be the only option, but one-sided pressure makes a square start harder. Use the stock when you can, keep the die oiled and square, and the thread will usually look after itself.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is a hex die stock used for?",
+        a: "It holds a hexagon threading die so you can turn it by hand to cut a new external thread or repair a damaged one on a rod, bolt or stud. The two handles give even pressure, which helps the die start square, and a set screw locks the die in the holder.",
+      },
+      {
+        q: "What size hex die stock do I need?",
+        a: "Match the stock to the die body, measured across the flats, not to the thread size. Common hex die sizes are 5/8 inch, 1 inch, 1-7/16 inch and 1-13/16 inch across the flats. Measure your die with a caliper or wrench before ordering, because makers draw the size lines slightly differently.",
+      },
+      {
+        q: "Can I turn a hex die with a wrench instead of a stock?",
+        a: "Yes. Hex dies are made so they can be driven by a die stock, a wrench or a socket, which helps in limited space. A stock is still the better choice when it fits, because two handles apply even pressure and make a square start easier.",
+      },
+      {
+        q: "What is the difference between a hex die and an adjustable round die?",
+        a: "A hex die is solid and not adjustable, and it suits maintenance, repair and rethreading work. An adjustable round die is split, so screws in its stock can open or close it slightly to tune the thread fit. Choose the round die for precision work and heavier cuts in two passes.",
+      },
+      {
+        q: "Why is my die cutting a crooked or rough thread?",
+        a: "The usual causes are a crooked start, no chamfer on the bar end, the wrong face of the die toward the work, oversized bar, or cutting without oil. Chamfer the bar, present the tapered face first, check squareness after the first turns, and keep cutting oil on the teeth.",
+      },
+    ],
+    sources: [
+      { label: "McMaster-Carr: Threading Die Holders", url: "https://www.mcmaster.com/products/threading-die-holders/" },
+      { label: "ICS Cutting Tools: Die Stocks catalogue page", url: "https://assets.unilogcorp.com/187/ITEM/DOC/ICS_103573870_Specification_Sheet.pdf" },
+      { label: "Irwin Hanson: Taps and Dies catalogue, die styles", url: "https://cdnimages.opentip.com/Docs/MIS/StanleyBlack&Decker-IrwinTools_00057_133_143_153_154_CAT.pdf" },
+      { label: "WESTport: Threading Dies, hexagon and rethreading styles", url: "https://westportcorp.com/collections/dies" },
+    ],
+    status: "published",
   }
 ];
 

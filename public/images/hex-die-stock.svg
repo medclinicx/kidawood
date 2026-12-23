@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Hex die stock holding a hexagon threading die</title>
+  <desc id="d">A two-handled hex die stock holding a hexagon threading die, labelled with across-flats sizes and a set screw.</desc>
+  <rect width="1200" height="675" fill="#f2f5f9"/>
+  <rect x="90" y="580" width="1020" height="14" fill="#0f2a4a"/>
+  <text x="600" y="80" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#0f2a4a" text-anchor="middle">Size the stock to the die body</text>
+  <g stroke="#0f2a4a" stroke-width="10" fill="#ffffff">
+    <rect x="120" y="300" width="300" height="34" rx="17"/>
+    <rect x="780" y="300" width="300" height="34" rx="17"/>
+    <circle cx="600" cy="317" r="165"/>
+  </g>
+  <polygon points="600,197 704,257 704,377 600,437 496,377 496,257" fill="#dce8f5" stroke="#2563eb" stroke-width="8"/>
+  <circle cx="600" cy="317" r="62" fill="#ffffff" stroke="#0f2a4a" stroke-width="8"/>
+  <circle cx="600" cy="317" r="34" fill="none" stroke="#0e7a5f" stroke-width="6" stroke-dasharray="10 8"/>
+  <g font-family="Arial, sans-serif" font-size="22" fill="#0f2a4a" text-anchor="middle">
+    <text x="600" y="525">Across flats: 5/8, 1, 1-7/16, 1-13/16 inch</text>
+    <text x="600" y="560">Set screw locks the die. Two handles keep it square.</text>
+  </g>
+</svg>

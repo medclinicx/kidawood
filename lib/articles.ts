@@ -4065,6 +4065,115 @@ export const ARTICLES: Article[] = [
       { label: "WESTport: Threading Dies, hexagon and rethreading styles", url: "https://westportcorp.com/collections/dies" },
     ],
     status: "published",
+  },
+  {
+    slug: "financial-advisor-for-stock-options",
+    title: "Financial Advisor for Stock Options: How to Find One Who Knows Equity Pay",
+    excerpt:
+      "A financial advisor for stock options plans exercise timing, tax and concentration risk. Here is how to find one and what to ask before you hire.",
+    category: "finance",
+    primaryKeyword: "financial advisor for stock options",
+    secondaryKeywords: ["stock options financial advisor", "equity compensation advisor", "advisor for employee stock options", "stock option planning"],
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    readingMinutes: 7,
+    image: "/images/financial-advisor-for-stock-options.svg",
+    imageAlt:
+      "A checklist for a financial advisor review of stock options, covering the vesting schedule, exercise price, ISO and NSO tax treatment and cash needed",
+    intro:
+      "A financial advisor for stock options helps you decide when to exercise, how much cash and tax to set aside, and how much of your wealth should sit in one employer's shares. Look for a registered adviser or a Certified Financial Planner professional who regularly works with equity pay, not only with retirement accounts. Check registration, fees and conflicts before the first meeting, and bring your grant documents with you.",
+    takeaways: [
+      "Registration comes first. Investor.gov, the SEC site for individual investors, calls registration with the SEC or a state regulator the most important question to settle before hiring an investment professional.",
+      "Equity experience is specific. Ask how many clients hold incentive stock options, nonqualified options, restricted stock units or private company shares, and how the advisor models exercise and tax.",
+      "Tax timing drives many decisions. The IRS says statutory options generally bring no income at grant or exercise, while most nonstatutory options bring income at exercise on the spread.",
+      "Fees and conflicts should be in writing. Read the firm's relationship summary, known as Form CRS, which covers services, fees, conflicts, standard of conduct and disciplinary history.",
+    ],
+    sections: [
+      {
+        heading: "What a financial advisor for stock options actually does",
+        paragraphs: [
+          "Stock options look simple in an offer letter and become complicated in real life. You hold a right to buy shares at a set exercise price, also called the strike price, after vesting conditions are met. The National Center for Employee Ownership, known as NCEO, defines the spread as the gap between that exercise price and the market value when you exercise. A good advisor starts with those plain facts for each grant you hold, then works out what exercising would cost, what tax could follow, and what you would own afterwards.",
+          "The planning questions are practical. Should you exercise now, in stages, or wait. Do you have cash for the exercise price and the tax bill, or would you need to sell shares to cover both. How large is the position compared with your salary, savings and other investments. What happens if you leave the company, if the shares fall, or if a private company never reaches a sale or public offering. An advisor who cannot walk through those cases in numbers is not yet giving you equity planning, whatever their general credentials say.",
+          "This work sits beside legal and tax advice, not in place of it. Our finance section covers the services around the market in the same plain way, and our guide to an employee stock option attorney covers the legal side of grants and deadlines. A financial advisor plans the money decisions. An attorney reads and negotiates the documents. A tax adviser or accountant prepares and checks the tax return. For a large grant, you may need all three, and each should know what the others are doing.",
+        ],
+      },
+      {
+        heading: "When equity advice is worth paying for",
+        paragraphs: [
+          "The clearest case is a grant that is large compared with your pay or savings. If exercising would use a serious share of your cash, or the shares would become your biggest asset, a written plan is worth more than a guess. The same applies when several grants overlap, when restricted stock units and an employee stock purchase plan sit beside options, or when you hold shares from a former employer as well as a current one. Each piece has its own vesting, expiry and tax dates, and the dates do not wait for a quiet month.",
+          "A second case is a change. Leaving a job, a layoff, retirement, a company sale, a public offering or a tender offer can shorten deadlines and force a decision. Vested options often must be exercised within a limited window after service ends, and the exact window is in your agreement. Private company options add another layer, because you may pay to exercise shares you cannot sell, with no clear date when you can. Advice taken before the deadline is usually calmer and cheaper than advice taken in the final week.",
+          "A third case is concentration. It is common for a long-serving employee to hold employer stock worth more than every other investment combined, while their salary also depends on the same company. That double exposure is the risk to name plainly. An advisor should show you the position as a share of your total wealth, test what a sharp fall would do to your plans, and agree a selling schedule you can follow without deciding afresh each month. If the answer is simply to hold because the company is doing well, ask what evidence would change that view.",
+        ],
+        subsections: [
+          {
+            heading: "Signs you can probably wait",
+            paragraphs: [
+              "A small grant at a listed company, well below your annual pay, with a clear plan document and no near deadline, may not need paid advice yet. Read the grant, note the vesting and expiry dates, and ask your tax adviser one question at filing time. Spend the fee when the amount, the deadline or the tax bill starts to matter.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "The tax facts your advisor must know cold",
+        paragraphs: [
+          "Options come in two main tax types, and the difference decides the timing of the bill. Incentive stock options, or ISOs, are statutory options for employees only. Nonqualified stock options, also called nonstatutory options or NSOs, can go to employees, directors and contractors. The IRS explains the split in Topic No. 427. With a statutory option, you generally include no amount in gross income when you receive or exercise it, although alternative minimum tax may apply in the year you exercise an ISO. With most nonstatutory options, there is no taxable event at grant, but at exercise you include in income the fair market value of the stock received, less what you paid.",
+          "ISO benefits carry conditions that an advisor should check grant by grant. NCEO lists the main ones. You must hold the stock at least one year after exercise and two years after the grant date for the full gain to be taxed as long-term capital gain. Only 100,000 dollars of options, measured by grant-date value, can first become exercisable in any calendar year, and any excess is treated as nonqualified. The exercise price must not be less than market value at grant, and the option must be exercised within 10 years. Sell too early and the spread at exercise is taxed as ordinary income instead.",
+          "Two practical points follow. First, exercising an ISO and holding the shares can create an alternative minimum tax bill on a gain you have not received in cash, so the cash plan matters as much as the tax plan. Second, exercising NSOs in private shares can create ordinary income on shares you cannot sell. Ask any advisor to model the exercise price, the tax, and the cash left over under a flat share price and a falling one, not only under a rising one. Our guides on selling privately held stock and borrowing against private stock cover what happens after shares are owned and the question becomes whether they can be sold or pledged.",
+        ],
+      },
+      {
+        heading: "How to find candidates and check them",
+        paragraphs: [
+          "Start with names from people in a similar position, from your employer's benefits team if they keep a list, and from professional directories. CFP Board runs the Find a CFP Professional search on its Let's Make a Plan site. CFP Board says it verifies that people in the search currently hold CFP certification, and it provides information about public discipline, but it does not verify the practice areas a professional claims. Treat a listing as a starting point, then ask about equity work directly.",
+          "Then check registration before you share documents or money. Investor.gov has a free search tool for investment professionals, and it warns that it is really risky to invest with someone who is not licensed. Search the person and the firm. Advisers appear in the SEC Investment Adviser Public Disclosure database, and brokers appear in FINRA BrokerCheck. Read any disclosure or disciplinary history in full, and ask the advisor to explain it in plain words. A clean record does not prove skill, but an unexplained record is a reason to walk away.",
+          "Read the firm's relationship summary next. Registered broker-dealers and registered investment advisers must provide this summary, known as Form CRS, to retail investors. Investor.gov says it covers the types of services offered, the fees and costs you will pay, conflicts of interest, the required standard of conduct, and whether the firm and its professionals have reportable legal or disciplinary history. If a firm cannot produce it, or the summary does not match what you were told in conversation, stop and ask why.",
+        ],
+      },
+      {
+        heading: "Questions to ask, and how advisors charge",
+        paragraphs: [
+          "Ask about equity work in concrete terms. How many current clients hold ISOs, NSOs or private company shares. How do you model an exercise across tax years. Do you work with the client's tax adviser and attorney, or do you expect to handle tax alone. What would you do differently for a listed company grant and a private one. Can you show a sample plan with names removed. Listen for dates, cash figures and downside cases. Vague talk about growth, with no mention of expiry, vesting or tax, is a warning sign.",
+          "Ask how the advisor is paid, and get the answer in dollars. Investor.gov makes the same point: if a fee is quoted as a percentage, make sure you understand what it means in dollars. Common models include a percentage of assets managed, a flat fee for a plan, an hourly rate, a monthly or annual retainer, and commission on products sold. None is automatically right or wrong. What matters is whether the model fits your need and whether it creates a conflict, for example an advisor paid only on managed assets who gains when you sell shares and move the cash to them.",
+          "Agree the scope before work starts. A one-off equity plan with a written exercise schedule is a different purchase from ongoing investment management. Ask what is included, how often the plan is reviewed, who holds your cash and investments, and how you end the relationship. Titles deserve the same care. Investor.gov warns not to assume initials after a name make someone more qualified, and notes that some titles mean the person can only sell certain products. Check what the credential required, and whether it covers equity compensation at all.",
+        ],
+      },
+      {
+        heading: "What to bring to the first meeting",
+        paragraphs: [
+          "Bring documents, not summaries from memory. Include each grant agreement, the equity plan, your latest vesting statement, and any separation, sale or tender offer papers. Add recent pay details, other investments and debts, and the cash you could use for exercise and tax without touching money set aside for essentials. Note every deadline you know, including option expiry, the post-termination exercise window, and tax filing dates. A prepared file keeps the first meeting focused and the fee down.",
+          "Leave with clear next steps in writing. A useful outcome names each grant, its type, vested and unvested amounts, exercise price, expiry and the decision date. It states the cash needed under the recommended plan, the tax estimate and who checked it, and what would trigger a change of plan. This article is general information only, not financial, tax or legal advice. For a decision about your own options, use a registered advisor and a tax adviser who have read your grant documents and know your dates and state.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What does a financial advisor for stock options do?",
+        a: "They plan when to exercise, how much cash and tax to set aside, how large the employer stock position should be compared with your other wealth, and what to do if you leave or the company is sold. They should model each grant by type, vesting, exercise price and expiry, and work with your tax adviser and attorney where needed.",
+      },
+      {
+        q: "How do I check a financial advisor before hiring?",
+        a: "Search the person and the firm on Investor.gov, which links to the SEC adviser database and FINRA BrokerCheck for brokers. Read any disciplinary history, then read the firm's relationship summary, Form CRS, for services, fees, conflicts and standard of conduct. CFP Board's search can confirm current CFP certification, but it does not verify claimed practice areas.",
+      },
+      {
+        q: "Do I need a CFP professional for stock options?",
+        a: "Not always, but the credential is a useful screen for broad financial planning training and ethics rules. It does not by itself prove equity compensation experience. Ask any candidate, with or without the credential, how many clients hold ISOs, NSOs or private shares and how they model exercise and tax.",
+      },
+      {
+        q: "How are stock option advisors paid?",
+        a: "Common models are a percentage of assets managed, a flat fee for a plan, an hourly rate, a retainer, or commission on products. Ask what the fee means in dollars, what work is included, and whether the model creates a conflict, such as gaining only if you sell shares and move cash to the advisor.",
+      },
+      {
+        q: "When should I get advice on my stock options?",
+        a: "When the grant is large compared with your pay or savings, before leaving a job or signing a separation agreement, before an exercise deadline, and before a sale, public offering or tender offer. Also seek advice if exercising would use much of your cash or create a tax bill on shares you cannot sell.",
+      },
+    ],
+    sources: [
+      { label: "Investor.gov: Working with an Investment Professional", url: "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional" },
+      { label: "IRS: Topic No. 427, Stock Options", url: "https://www.irs.gov/taxtopics/tc427" },
+      { label: "NCEO: Stock Options, ESPPs and Other Individual Equity Compensation Plans", url: "https://www.nceo.org/employee-ownership/equity-compensation" },
+      { label: "CFP Board: Find a CFP Professional search terms", url: "https://www.letsmakeaplan.org/" },
+    ],
+    status: "published",
   }
 ];
 

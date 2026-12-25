@@ -4174,6 +4174,116 @@ export const ARTICLES: Article[] = [
       { label: "CFP Board: Find a CFP Professional search terms", url: "https://www.letsmakeaplan.org/" },
     ],
     status: "published",
+  },
+  {
+    slug: "managed-it-support-for-finance",
+    title: "Managed IT Support for Finance: What Firms Buy and What to Check",
+    excerpt:
+      "Managed IT support for finance covers help desk, security and compliance support. Here is what firms buy, how pricing works and the checks to run first.",
+    category: "finance",
+    primaryKeyword: "managed it support for finance",
+    secondaryKeywords: ["managed IT services for financial firms", "IT support for finance companies", "managed service provider for finance", "financial services IT support"],
+    publishedAt: "2026-12-25",
+    updatedAt: "2026-12-25",
+    readingMinutes: 7,
+    image: "/images/managed-it-support-for-finance.svg",
+    imageAlt:
+      "A checklist for managed IT support for a finance firm, covering help desk cover, access controls, backups and incident response",
+    intro:
+      "Managed IT support for finance is an outside provider running day to day technology for a bank, advisory firm, lender, accountant or other finance business under a contract. The work usually covers help desk support, device and network management, security controls, backups and help with the records regulators expect. The firm keeps responsibility for customer information and compliance, so the contract and the checks behind it matter as much as the support itself.",
+    takeaways: [
+      "Outsourcing does not outsource responsibility. Banking regulators say using a third party does not reduce a banking organisation's duty to operate safely and follow the law.",
+      "Service provider oversight is written into the rules. The FTC Safeguards Rule requires covered firms to choose capable providers, require safeguards by contract and assess them periodically.",
+      "Access is the central risk. CISA and partner agencies warn that managed service providers are targeted because they hold trusted access into customer networks.",
+      "Price depends on scope, not a standard rate. Compare what is included, what costs extra, response times and exit terms before comparing monthly fees.",
+    ],
+    sections: [
+      {
+        heading: "What managed IT support for finance usually includes",
+        paragraphs: [
+          "A managed service provider, often shortened to MSP, delivers, operates or manages technology services for a customer under a contract such as a service level agreement. For a finance firm the basic package is familiar. Staff get a help desk for login problems, email faults and software questions. The provider patches computers and servers, manages user accounts, looks after the office network and keeps an inventory of devices and software. Remote monitoring tools watch for failed disks, missed updates and unusual sign-ins, so small faults are fixed before they stop work.",
+          "Finance adds a second layer on top of that base. Customer records, account data and payment instructions need tighter access controls than a general office. Providers serving this sector usually add multi-factor authentication, encrypted devices and backups, email filtering, endpoint detection software and logging that shows who accessed what. They may also help with vendor questionnaires, examination requests and the written information security program many finance firms must maintain. Ask which of those items are standard, which are paid add-ons and which the provider does not do at all.",
+          "Support for core finance systems is a separate question. A general MSP can look after laptops, email and networks, but the trading platform, loan system, tax software or client portal is often supported by its own vendor. The contract should name each system, who supports it, and who calls whom when it fails. Our finance section covers the services around the market in the same plain way, and the same habit applies here: a named owner for each system beats a general promise that everything is covered.",
+        ],
+      },
+      {
+        heading: "Why finance firms buy it instead of hiring",
+        paragraphs: [
+          "The usual reason is coverage. One internal hire cannot be on call at all hours, know networks, security, cloud email and backups in depth, and cover holidays and sick leave. A provider spreads that work across a team, so a small firm gets access to several skills for a monthly fee. Firms also buy it when a regulator, auditor, insurer or large client asks for evidence of controls the firm cannot yet produce on its own, such as patch reports, access reviews and tested backups.",
+          "The trade-off is access. To patch machines, reset accounts and monitor systems, the provider needs privileged accounts inside the firm's network. CISA, the NSA, the FBI and partner agencies in the United Kingdom, Australia, Canada and New Zealand warned in a joint advisory that malicious actors target managed service providers to reach their customers, and that customers should make sure contracts require the provider to apply the advisory's baseline measures. That warning is the heart of buying well in this sector. The provider is both a control and a risk.",
+          "There is also a limit to what support can fix. A provider can run tools and produce reports, but it cannot decide the firm's risk appetite, approve access to customer data or answer to a regulator in the firm's place. Keep a named person inside the firm who owns the relationship, reviews reports and can say no. Without that person, even a good provider drifts into making decisions nobody at the firm has checked.",
+        ],
+      },
+      {
+        heading: "The rules that shape the contract",
+        paragraphs: [
+          "Which rule applies depends on the type of firm, but the direction is the same. Financial institutions under Federal Trade Commission jurisdiction, such as many mortgage brokers, finance companies, tax preparation firms and some advisers, follow the FTC Safeguards Rule. Section 314.4 requires a written information security program based on a risk assessment, with access controls, encryption, multi-factor authentication, testing, staff training and a written incident response plan. It also requires the firm to oversee service providers: select providers capable of maintaining appropriate safeguards, require those safeguards by contract, and assess providers periodically based on the risk they present.",
+          "Securities firms sit under a parallel rule. The Securities and Exchange Commission amended Regulation S-P in 2024 for broker-dealers, investment companies, registered investment advisers and transfer agents. The amendments require written incident response procedures to detect, respond to and recover from unauthorised access to customer information, notice to affected individuals as soon as practicable and no later than 30 days after the firm becomes aware in most cases, and oversight of service providers through due diligence and monitoring. A provider serving these firms should be able to explain how it helps meet each point, in writing.",
+          "Banks answer to their own regulators. In June 2023 the Federal Reserve, the FDIC and the OCC issued joint interagency guidance on third-party relationships, covering planning, due diligence and selection, contract negotiation, ongoing monitoring and termination. The guidance is supervisory guidance, not a law, and it says the use of third parties does not diminish a banking organisation's responsibility to operate in a safe and sound manner and comply with applicable laws. A small firm that is not a bank can still use the same five stages as a checklist, because they describe sound practice rather than bank-only paperwork.",
+        ],
+        subsections: [
+          {
+            heading: "One role to settle early",
+            paragraphs: [
+              "Under the Safeguards Rule, the Qualified Individual who runs the information security program may be employed by a service provider. If so, the firm must retain responsibility for compliance, name a senior member of its own staff to direct and oversee that person, and require the provider to maintain a program that protects the firm. If a provider offers to fill this role, ask who the named individual is, what time they will spend, and how the annual written report to the board or a senior officer will be produced.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Security checks to run before you sign",
+        paragraphs: [
+          "Start with the provider's own security, because its accounts will sit inside your systems. The joint CISA advisory tells customers to ensure contracts specify measures such as preventing initial compromise from vulnerable devices, internet-facing services, brute force and phishing, enabling monitoring and logging with the most important logs kept for at least six months, securing remote access with multi-factor authentication, and developing and exercising incident response and recovery plans. Turn each item into a contract clause or a written answer, not a sales conversation.",
+          "Then check the evidence. Ask for recent patch and backup reports with names removed, a sample access review, and proof of a test restore, meaning a record of data actually restored and how long it took. Ask which subcontractors and software tools will touch your systems, how the provider's technicians sign in, whether admin credentials are unique to your firm, and how quickly you will be told about a security incident at the provider. Independent reports, such as a SOC 2 report or ISO 27001 certificate, can help, but read the scope. A certificate covering a different service proves little about the team that will support you.",
+          "Finally, test the exit before you need it. The interagency guidance treats termination as a stage of its own, covering transition to another provider or back in-house, return or destruction of data, and removal of access. Ask how your data, passwords, documentation and licences are handed back, what notice period applies, and what leaving early costs. A provider that answers these questions plainly at the start is easier to trust during an incident.",
+        ],
+      },
+      {
+        heading: "How pricing works, and what drives the bill",
+        paragraphs: [
+          "There is no standard rate for managed IT support, and any firm quoting one without seeing your systems is guessing. Common models are a monthly fee per user, a fee per device, a flat fee for a defined scope, and hourly or project charges for work outside that scope. Security tools, backup storage, email filtering and after-hours cover may be bundled or billed separately. Compare quotes on the same list of systems, users and hours, or the cheaper quote is often just the smaller scope.",
+          "The details that move the price are predictable. More users, more locations, older equipment, stricter response times, 24-hour cover and heavier compliance support all cost more. So do one-off projects such as moving email to the cloud, replacing a server or cleaning up years of unmanaged accounts. Ask for those as separate written quotes with a fixed scope, and ask what happens to the monthly fee when staff numbers rise or fall.",
+          "Read the service levels with the same care as the fee. A response time is not a fix time, and a credit for missed targets is usually small compared with a day of lost work. Note the hours of cover, how urgent incidents are raised, who can authorise emergency work, and how performance is reported each month. Our guides on choosing a financial advisor for stock options and on stock fraud attorneys make the same point in their own fields: fees and conflicts belong in writing before work starts, and the same is true here.",
+        ],
+      },
+      {
+        heading: "A short checklist for choosing a provider",
+        paragraphs: [
+          "Write down what you need before you meet providers. List your systems, user count, locations, the customer information you hold, the rules that apply to your firm and the hours when support must answer. Share the same list with each provider and require written answers on scope, exclusions, security controls, incident notice, subcontractors, reporting and exit terms. That single habit removes most of the confusion from comparing quotes.",
+          "Meet the people who will do the work, not only the salesperson. Ask who leads your account, how tickets are escalated, and for references from finance firms of a similar size. Check that the provider understands your regulator's expectations without claiming to guarantee compliance, which no provider can honestly promise. Start with a defined term and a review point, review the monthly reports yourself, and reassess the provider periodically, as the Safeguards Rule expects covered firms to do.",
+          "This article is general information only, not legal, regulatory or security advice for a specific firm. The rules differ by firm type and state, and deadlines and duties change. Before signing, have your compliance adviser or attorney read the contract against the rules that apply to you, and confirm the security clauses match what the provider told you in the sales process.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is managed IT support for finance?",
+        a: "It is an outside provider running day to day technology for a finance firm under a contract. The work usually covers help desk support, patching, account and device management, network care, security controls such as multi-factor authentication and endpoint detection, backups, logging and help with compliance records. Core finance systems are often supported by their own vendors, so the contract should name who supports each system.",
+      },
+      {
+        q: "Does using a managed service provider transfer compliance responsibility?",
+        a: "No. The FTC Safeguards Rule lets a service provider employ the Qualified Individual, but the firm must retain responsibility for compliance and oversee that person. Banking regulators make the same point for banks: using a third party does not diminish the organisation's responsibility to operate safely and follow the law. The provider runs controls, the firm remains answerable.",
+      },
+      {
+        q: "What security should a finance firm require in the contract?",
+        a: "Require safeguards in writing, as the Safeguards Rule expects for covered firms. Cover multi-factor authentication on provider accounts, unique admin credentials, patching, monitoring and logging with important logs kept for at least six months, tested backups, incident notice times, subcontractor disclosure and removal of access at exit. CISA's joint advisory for managed service providers and their customers lists these baseline measures.",
+      },
+      {
+        q: "How much does managed IT support for finance cost?",
+        a: "There is no standard rate. Providers commonly charge per user, per device or a flat monthly fee for a defined scope, with projects and some security tools billed separately. User count, locations, equipment age, response times, after-hours cover and compliance support all move the price. Compare quotes on the same scope and read exclusions before comparing fees.",
+      },
+      {
+        q: "How do I check a provider before signing?",
+        a: "Ask for written answers on scope and exclusions, sample patch, backup and access reports, proof of a test restore, subcontractor and tool lists, and references from similar finance firms. Read any SOC 2 report or ISO 27001 certificate for scope, confirm incident notice terms, and agree exit terms covering data return and access removal before you sign.",
+      },
+    ],
+    sources: [
+      { label: "16 CFR 314.4, Elements of an information security program (FTC Safeguards Rule)", url: "https://www.law.cornell.edu/cfr/text/16/314.4" },
+      { label: "SEC: Final Rules, Enhancements to Regulation S-P, fact sheet", url: "https://www.sec.gov/files/34-100155-fact-sheet.pdf" },
+      { label: "CISA: Cybersecurity advisory to protect managed service providers and customers", url: "https://www.cisa.gov/news-events/news/cisa-nsa-fbi-and-international-cyber-authorities-issue-cybersecurity-advisory-protect-managed" },
+      { label: "Federal Reserve SR 23-4: Interagency Guidance on Third-Party Relationships", url: "https://www.federalreserve.gov/supervisionreg/srletters/sr2304.htm" },
+    ],
+    status: "published",
   }
 ];
 

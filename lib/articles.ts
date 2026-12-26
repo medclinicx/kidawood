@@ -4284,6 +4284,116 @@ export const ARTICLES: Article[] = [
       { label: "Federal Reserve SR 23-4: Interagency Guidance on Third-Party Relationships", url: "https://www.federalreserve.gov/supervisionreg/srletters/sr2304.htm" },
     ],
     status: "published",
+  },
+  {
+    slug: "stock-market-consultant",
+    title: "Stock Market Consultant: What They Do, Consultant vs Advisor and Costs",
+    excerpt:
+      "A stock market consultant is a job title, not a licence. Here is what the work covers, how it differs from an advisor, and what to check on costs.",
+    category: "investing",
+    primaryKeyword: "stock market consultant",
+    secondaryKeywords: ["stock consultant", "investment consultant", "consultant vs financial advisor", "stock market consultant cost"],
+    publishedAt: "2026-12-26",
+    updatedAt: "2026-12-26",
+    readingMinutes: 7,
+    image: "/images/stock-market-consultant.svg",
+    imageAlt:
+      "A checklist for hiring a stock market consultant, covering registration, services, fees in dollars and conflicts of interest",
+    intro:
+      "A stock market consultant is a person or firm that gives guidance on shares, portfolios or market strategy, usually for a fee, an hourly rate or commission. The title itself is not a licence, so the first job is to find out what the person is registered as. In the United States that usually means an investment adviser, a broker, or both, and the registration decides the standard of conduct, the disclosures and where you can check their record.",
+    takeaways: [
+      "Consultant is a description, not a registration. Investor.gov, the SEC site for individual investors, calls registration with the SEC or a state regulator the most important question to settle before hiring an investment professional.",
+      "Advisers and brokers work differently. Advisers typically give ongoing advice and monitor a portfolio, while brokers typically work on a transactional basis and charge commission or a markup when you buy or sell.",
+      "Both must put your interest first in their own setting, and both have conflicts. Ask how the person is paid, what products they can offer, and what limits apply to their service.",
+      "Fees should be stated in dollars. If a charge is quoted as a percentage, Investor.gov advises making sure you understand what it means in dollars before you agree.",
+    ],
+    sections: [
+      {
+        heading: "What a stock market consultant actually does",
+        paragraphs: [
+          "The label covers several kinds of work, which is why two consultants can offer very different services. One may review a portfolio and suggest a mix of shares, funds and cash that fits a goal and a time frame. Another may research individual companies and give buy, sell or hold views. A third may work for pension funds, charities or companies rather than for individual investors, helping them choose investment managers and monitor performance. The common thread is advice or analysis about securities, given as a business and paid for in some way.",
+          "For an individual investor, the practical work usually starts with questions. What is the money for, and when will it be needed. What other savings, debts and income sit behind the portfolio. How much of a fall could be tolerated without selling in a panic. From there a consultant may propose an asset mix, name specific shares or funds, set rules for rebalancing, and review the position at agreed intervals. Some also help with concentrated employer stock, a large cash sum after a sale, or a portfolio inherited from a relative.",
+          "What a consultant does not do matters as well. They cannot guarantee returns, remove market risk or know which share will rise next. A promise of steady high returns with little risk is a warning sign, not a selling point. Our investing section explains the mechanics behind accounts and strategies in plain terms, and that background helps you judge whether a consultant is explaining a real process or selling a story.",
+        ],
+      },
+      {
+        heading: "Consultant vs advisor: the title is not the test",
+        paragraphs: [
+          "People use consultant, advisor, adviser, planner, coach and analyst as if they were ranks in one profession. They are not. Investor.gov warns that initials after a name do not by themselves make someone more qualified, and that some titles mean the person can only sell certain products. FINRA, the Financial Industry Regulatory Authority, keeps a long list of professional designations, which shows how varied these credentials are and why each one needs checking on its own terms.",
+          "The legal split that matters is between an investment adviser and a broker. An investment adviser is a firm or person that, for compensation, is in the business of providing advice about securities or issuing reports and analyses about them. Advisers typically provide ongoing advice about buying, selling or holding investments and monitor performance against your objectives. A broker is a firm or individual in the business of buying and selling securities for customers, for its own account, or both. A typical broker carries out orders and may recommend investments or strategies, usually on a transactional basis.",
+          "The same person can be registered in both roles, sometimes through different firms or accounts. That is where confusion starts. Advice given in an advisory account and a recommendation made in a brokerage account can carry different duties, fees and disclosures. Ask a plain question at the start: in this relationship, are you acting as an investment adviser, as a broker, or as something else, and will that ever change. Get the answer in the agreement, not only in conversation.",
+        ],
+        subsections: [
+          {
+            heading: "Where financial planners fit",
+            paragraphs: [
+              "A financial planner usually looks wider than the stock market, covering budgeting, insurance, tax planning, retirement income and estate documents alongside investments. A stock market consultant may be narrower and deeper on portfolios and shares. Neither is automatically better. Match the service to the problem you have, and check the registration behind either title. Our guide to a financial advisor for stock options shows the same checking habit applied to equity pay.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "The standard of conduct, in plain words",
+        paragraphs: [
+          "Investor.gov states the position for both roles in similar language. Investment advisers are required to act in your best interest and not put their interest ahead of yours. Brokers are required to act in your best interest when making a recommendation and not put their interest ahead of yours. In each case the page adds the same caution: the way they make money creates some conflicts with your interests, and you should understand and ask about those conflicts because they can affect the advice or recommendations you receive.",
+          "The difference is mainly scope and duration. An advisory relationship is usually ongoing, with monitoring against your objectives built into the service and the fee. A brokerage relationship is usually built around transactions and recommendations at a point in time, although a broker may agree to monitor investments periodically in some accounts. If you want someone to watch the portfolio and tell you when it drifts, confirm that monitoring is part of the contract. Do not assume it from a friendly first meeting.",
+          "Conflicts are normal and should be disclosed, not hidden. An adviser paid on assets under management earns more when you keep money invested with them. A broker paid commission earns more when you trade or buy certain products. A consultant tied to one fund company or insurance firm may only offer that firm's products. None of this proves bad advice, but it tells you where to press. Ask what the person earns if you follow the recommendation, and what they earn if you do nothing.",
+        ],
+      },
+      {
+        heading: "How stock market consultants charge",
+        paragraphs: [
+          "There is no standard price, and a quote given before the consultant knows your portfolio, goals and account type is only a rough guide. The common models are a percentage of assets managed, a flat fee for a review or plan, an hourly rate, a monthly or annual retainer, and commission or a markup on transactions. Some firms combine models, for example a planning fee plus an asset based charge, or an advisory fee in one account and commission in another. Ask for the full list of charges, including account, custody, fund and trading costs that sit outside the consultant's own fee.",
+          "Turn every percentage into dollars. Investor.gov makes this point directly, and a simple example shows why. One percent a year on a 500,000 dollar portfolio is 5,000 dollars a year, every year, before fund charges and taxes. The same percentage on a 50,000 dollar portfolio is 500 dollars. Neither figure is automatically fair or unfair. The question is what work is done for that money, how often the portfolio is reviewed, and whether a flat or hourly arrangement would suit a one-off decision better.",
+          "Also ask what happens when the relationship ends. Note any minimum account size, fee increases, notice period, transfer charges and whether records and cost basis information move with you. If the consultant will hold or control assets, ask which bank or broker holds them and how statements reach you. Read statements promptly and object in writing to anything you did not authorise, which Investor.gov calls one of your most important protections against unauthorised transactions.",
+        ],
+      },
+      {
+        heading: "How to check a consultant before you hire",
+        paragraphs: [
+          "Start with registration. Advisers generally must register with the SEC or state securities authorities. Brokers generally must register with the SEC and become members of FINRA. Investor.gov has a free search tool to check whether a professional is licensed and registered and whether the firm or person has had run-ins with regulators or complaints from investors. Check both the person and the firm, as the SEC advises, and check your state securities regulator as well if anything is unclear.",
+          "Then read the relationship summary, known as Form CRS. Registered broker-dealers and registered investment advisers must provide this summary to retail investors. It covers the types of services offered, fees and costs, conflicts of interest, the required standard of conduct, and whether the firm and its professionals have reportable legal or disciplinary history. For an adviser, also ask for Form ADV, including the brochure and brochure supplement, and read the agreement before signing. If documents do not match what was said in the meeting, pause and ask why.",
+          "Finally, test the advice process. Ask what experience they have with people in your circumstances, what products and services they offer, whether they are limited to a set range, and how they decide between two similar funds or shares. Ask how performance is reported, against what benchmark, and after which fees. A careful consultant answers in plain language and shows the workings. Pressure to act fast, secrecy about fees, or a request to pay into a personal account are reasons to stop.",
+        ],
+      },
+      {
+        heading: "When a consultant is worth it, and when to wait",
+        paragraphs: [
+          "Paid help is easiest to justify when the decision is large, hard to reverse or tied to a deadline. Examples include investing a lump sum after selling a business or property, holding a large share of wealth in one employer's stock, choosing between pension options, or sorting out several old accounts with different tax treatments. In those cases a written plan, a clear fee and a second pair of eyes can prevent an expensive mistake. A one-off review may be enough, with no need for an ongoing percentage fee.",
+          "Waiting can be the right answer for a simple position. A young saver putting a fixed amount into a broad, low cost fund through a workplace plan may gain little from a consultant and lose return to fees. The same applies if the real problem is debt, no emergency savings or unclear goals, which no stock selection can fix. Spend first on the basics, then buy market advice when there is a portfolio decision that needs it.",
+          "This article is general information only, not financial, tax or legal advice. Titles, fees and duties depend on the person's registration, your state and the agreement you sign. Before hiring, verify registration, read Form CRS and any Form ADV, and get services, limits, conflicts and the full fee in writing. If a dispute or suspected fraud arises, our guide to stock fraud attorneys explains how those cases are usually handled.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What does a stock market consultant do?",
+        a: "A stock market consultant gives guidance on shares, portfolios or market strategy, usually for a fee, an hourly rate or commission. For individual investors the work often covers goals, asset mix, specific shares or funds, rebalancing rules and periodic reviews. Some consultants work for pension funds, charities or companies instead, helping them choose and monitor investment managers.",
+      },
+      {
+        q: "Is a stock market consultant the same as a financial advisor?",
+        a: "Not necessarily. Consultant and advisor are job titles, not registrations. In the United States the key question is whether the person is acting as a registered investment adviser, a broker, or both. Advisers typically give ongoing advice and monitor a portfolio. Brokers typically work on a transactional basis and may make recommendations. A financial planner usually covers wider topics such as insurance, tax planning and retirement income.",
+      },
+      {
+        q: "How much does a stock market consultant cost?",
+        a: "There is no standard price. Common models are a percentage of assets managed, a flat fee for a review or plan, an hourly rate, a retainer, and commission or a markup on transactions. Ask for the total in dollars, including account, fund and trading costs outside the consultant's own fee. For scale, one percent a year on 500,000 dollars is 5,000 dollars a year.",
+      },
+      {
+        q: "How do I check a stock market consultant?",
+        a: "Use the free search tool on Investor.gov to check whether the person and the firm are licensed and registered, and whether either has regulatory or complaint history. Read the firm's relationship summary, Form CRS, for services, fees, conflicts, standard of conduct and disciplinary history. For an adviser, also ask for Form ADV and read the agreement before signing.",
+      },
+      {
+        q: "Do I need a stock market consultant?",
+        a: "It depends on the decision. Help is easier to justify for a large lump sum, a concentrated employer stock position, a pension choice or several accounts with different tax treatments. A simple regular investment into a broad fund through a workplace plan may not need paid advice. If debt, emergency savings or unclear goals are the real problem, deal with those first.",
+      },
+    ],
+    sources: [
+      { label: "Investor.gov: Working with an Investment Professional", url: "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional" },
+      { label: "Investor.gov: Investment Advisers", url: "https://www.investor.gov/researching-managing-investments/working-investment-professionals/brokers-advisors/research-advisor" },
+      { label: "Investor.gov: Brokers", url: "https://www.investor.gov/researching-managing-investments/working-investment-professionals/brokers-advisors" },
+      { label: "FINRA: Professional Designations", url: "https://www.finra.org/investors/professional-designations" },
+    ],
+    status: "published",
   }
 ];
 

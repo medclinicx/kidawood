@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Stock market consultant checklist</title>
+  <desc id="d">A checklist for hiring a stock market consultant, covering registration, services, fees in dollars and conflicts of interest.</desc>
+  <rect width="1200" height="675" fill="#f2f5f9"/>
+  <rect x="90" y="580" width="1020" height="14" fill="#0f2a4a"/>
+  <text x="600" y="80" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#0f2a4a" text-anchor="middle">Check the title, then check the registration</text>
+  <g stroke="#0f2a4a" stroke-width="8" fill="#ffffff">
+    <rect x="250" y="140" width="700" height="360" rx="18"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="24" fill="#0f2a4a">
+    <text x="300" y="210">Registered adviser or broker?</text>
+    <text x="300" y="275">Services and limits in writing</text>
+    <text x="300" y="340">Fees stated in dollars</text>
+    <text x="300" y="405">Conflicts and disciplinary history</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="7" fill="none">
+    <path d="M270 200 l12 12 l22 -24"/>
+    <path d="M270 265 l12 12 l22 -24"/>
+    <path d="M270 330 l12 12 l22 -24"/>
+    <path d="M270 395 l12 12 l22 -24"/>
+  </g>
+  <text x="600" y="550" font-family="Arial, sans-serif" font-size="22" fill="#0f2a4a" text-anchor="middle">A job title is not a licence or a guarantee.</text>
+</svg>

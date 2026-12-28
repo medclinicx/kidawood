@@ -4504,6 +4504,116 @@ export const ARTICLES: Article[] = [
       { label: "Alpaca: Broker API documentation", url: "https://alpaca.markets/sdks/python/broker.html" },
     ],
     status: "published",
+  },
+  {
+    slug: "stock-bonus-plan",
+    title: "Stock Bonus Plan: How It Works for Employers and Staff",
+    excerpt:
+      "A stock bonus plan is a qualified retirement plan paid in employer stock. Here is how contributions, vesting and distributions work.",
+    category: "investing",
+    primaryKeyword: "stock bonus plan",
+    secondaryKeywords: ["stock bonus plan vs ESOP", "employee stock bonus plan", "stock bonus retirement plan", "how does a stock bonus plan work"],
+    publishedAt: "2026-12-28",
+    updatedAt: "2026-12-28",
+    readingMinutes: 7,
+    image: "/images/stock-bonus-plan.svg",
+    imageAlt:
+      "A checklist for a stock bonus plan, covering employer contributions, vesting, distribution in company stock and concentration risk",
+    intro:
+      "A stock bonus plan is a qualified retirement plan in which the benefit is distributable in stock of the employer. The Treasury regulation at 26 CFR 1.401-1 describes it as similar to a profit-sharing plan, except that employer contributions are not necessarily dependent on profits and benefits are distributable in employer stock. It is not a cash bonus, a stock option grant or a promise of a fixed pension, and the value in each account rises and falls with the company share price.",
+    takeaways: [
+      "The defining feature is the form of the benefit. A stock bonus plan provides benefits similar to a profit-sharing plan, but distributable in stock of the employer company.",
+      "An ESOP is a special kind of stock bonus plan. The IRS describes an employee stock ownership plan as a stock bonus plan, or a stock bonus and money purchase combination, designed to invest primarily in qualifying employer securities.",
+      "Only an ESOP can borrow on the credit of the company to buy employer stock. The National Center for Employee Ownership also notes that a stock bonus plan has no minimum percentage that must be held in company stock.",
+      "Vesting decides what a leaver keeps. For employer contributions to a defined contribution plan, the slowest schedules the IRS allows are 100 percent after 3 years, or a graded schedule reaching 100 percent after 6 years.",
+    ],
+    sections: [
+      {
+        heading: "What a stock bonus plan is, in plain words",
+        paragraphs: [
+          "Start with the legal definition, because the name misleads people. It sounds like a bonus paid in shares at the end of a good year. In United States tax law it is a retirement plan. The regulation at 26 CFR 1.401-1 says a stock bonus plan is established and maintained by an employer to provide benefits similar to those of a profit-sharing plan, except that contributions are not necessarily dependent on profits and the benefits are distributable in stock of the employer company. For allocating and distributing that stock, the plan is subject to the same requirements as a profit-sharing plan.",
+          "Three parts of that definition do the work. First, there is a written plan and a trust that holds the assets for employees and their beneficiaries. Second, each participant has an account, and what they eventually receive depends on contributions and investment results, so it is a defined contribution plan rather than a pension that promises a set monthly amount. Third, the benefit can be paid in the employer's own shares. That last point is what separates it from an ordinary profit-sharing plan, where the account is usually paid in cash.",
+          "Our investing section covers accounts and strategies in the same plain way, and the same habit helps here. Ask what the plan is in law, who puts money or shares in, and in what form the benefit comes out. Those three answers tell you more than the word bonus does.",
+        ],
+      },
+      {
+        heading: "How money and shares get into accounts",
+        paragraphs: [
+          "In the usual design the employer makes the contributions. It can contribute shares of its own stock directly, or contribute cash that the plan trust uses to buy employer stock. Contributions do not have to follow profits, which is one difference from a classic profit-sharing plan, although a company can still link its contribution decision to how the year went. The plan document sets who is eligible, when people join, and the formula that allocates each contribution among participants.",
+          "Allocation formulas vary, but they must be definite and must not discriminate in favour of highly compensated employees. The National Center for Employee Ownership, known as NCEO, notes that stock bonus plans can use permitted disparity and cross-testing in allocation, options that are not open to ESOPs. In plain terms, that gives an employer more ways to divide a contribution, provided the result passes the nondiscrimination rules that apply to qualified plans. Employees should be able to see the formula in the plan summary rather than guess from the amount that landed in an account.",
+          "Tax treatment follows the qualified plan pattern. NCEO states that contributions to stock bonus plans are tax-deductible for the employer, up to 25 percent of eligible compensation, and that employees are taxed in the same way as in other defined contribution plans, based on distributions that are not rolled over to another qualified plan or an IRA. Limits, deadlines and the exact deduction depend on the plan year and the employer's position, so an employer setting one up needs its own tax advice rather than a general figure from an article.",
+        ],
+      },
+      {
+        heading: "Vesting: what you keep if you leave",
+        paragraphs: [
+          "An allocation is not the same as ownership. Vesting is the share of the employer-funded account that belongs to the participant if they leave, and the plan document sets the schedule within legal limits. NCEO notes that ESOPs, profit-sharing plans and stock bonus plans share the same general rules for eligibility, allocation and vesting, and are governed by the Employee Retirement Income Security Act, known as ERISA.",
+          "The IRS sets out the slowest schedules allowed for employer contributions to a qualified defined contribution plan. Under 3-year cliff vesting, a participant is 0 percent vested before completing 3 years of service and 100 percent vested at 3 years. Under 6-year graded vesting, the vested share is 20 percent after 2 years, then 40, 60 and 80 percent, reaching 100 percent after 6 years. A plan can vest faster, including immediately, and the IRS notes that a participant must be 100 percent vested at normal retirement age and on plan termination.",
+          "For staff, the practical questions are simple. When do I join the plan, what service counts, what is my vested percentage today, and what happens to the unvested part if I resign, retire, become disabled or die. For employers, vesting is a retention tool with a cost. A slow schedule may keep people longer, but it also means long-serving staff watch part of the account sit out of reach, which can weaken the ownership message the plan was meant to send.",
+        ],
+      },
+      {
+        heading: "Stock bonus plan vs ESOP vs profit-sharing plan",
+        paragraphs: [
+          "These three are close relatives, and the differences decide which one fits a company. A profit-sharing plan allocates employer contributions to accounts and usually pays the benefit in cash. It has no requirement to hold company stock. A stock bonus plan is similar, but the benefit is distributable in employer stock, and the participant generally must have the right to demand distribution in that form, with exceptions that NCEO lists for S corporations and for companies whose bylaws require shares to be held by employees.",
+          "An ESOP goes further. The IRS describes it as an individually designed stock bonus plan qualified under Internal Revenue Code Section 401(a), or a stock bonus and money purchase combination, designed to invest primarily in qualifying employer securities. Every ESOP is built on a stock bonus plan, but not every stock bonus plan is an ESOP. The extra ESOP rules bring extra tax features, and they also bring stricter duties on valuation, diversification and distributions.",
+          "The clearest practical difference is borrowing. Only an ESOP can borrow money from the company or on the credit of the company to buy employer stock, which is how a debt-funded ESOP buys a large block of shares at once, often from a departing owner. A stock bonus plan that is not an ESOP cannot do that. It receives shares or cash year by year. NCEO makes the related point that a company which does not need plan borrowing, the seller tax deferral available in some C corporation ESOP sales, or the S corporation ESOP tax benefits may find no special benefit in a statutory ESOP, and a stock bonus plan has less restrictive rules on distributions, valuation and how much must be held in company stock.",
+        ],
+        subsections: [
+          {
+            heading: "Not the same as stock options",
+            paragraphs: [
+              "A stock option is a right to buy shares at a set price during a set period. A stock bonus plan is a retirement plan trust that holds shares in participant accounts. The tax timing, the paperwork and the risk are different, which is why our guides to an employee stock option attorney and to a financial advisor for stock options deal with grants and exercise decisions rather than plan accounts. If an employer uses both, keep the two sets of documents apart and check each on its own terms.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Distributions, valuation and the right to sell",
+        paragraphs: [
+          "Benefits are normally paid after a plan event such as leaving the company, retirement, disability or death, and the plan document sets the timing and form within the legal limits. NCEO summarises the stock bonus position as a distribution that generally must be offered starting within six years after the end of the plan year of termination, or within one year after the end of the plan year following termination for death, disability or retirement. Participants should check their own plan summary, because a plan can pay sooner than the latest date the law allows.",
+          "Form matters as much as timing. Because the benefit is distributable in employer stock, a participant may receive actual shares rather than cash, subject to the exceptions noted earlier. For a listed company, shares can usually be sold in the market. For a private company there is no market, so the put option matters. NCEO states that employees must have a put option on shares distributed to them under a stock bonus plan, meaning a right to sell the shares back under the plan terms. Ask at what price, over what period, and whether payment can be made in instalments.",
+          "Valuation sits behind every number in a private company plan. NCEO notes that an annual valuation is required by statute for an ESOP, while for a stock bonus plan it is not required by statute but is strongly advised for fiduciary protection. That is a sensible warning. Without a regular independent valuation, neither the employer nor the staff can tell whether allocations, distributions and buybacks use a fair price, and the trustee who runs the plan for the exclusive benefit of participants carries the risk if the price is wrong.",
+        ],
+      },
+      {
+        heading: "Risks and questions to ask before you rely on one",
+        paragraphs: [
+          "The main risk is concentration. A stock bonus account can hold a large share of its value in one company, which is also the source of the participant's wages. If the company does badly, income and retirement savings can fall together. Diversification rights depend on the type of company and plan. NCEO notes no diversification requirement for a private company stock bonus plan, while public company participants generally can diversify out of company stock, with a possible three years of service condition for employer contribution shares. Check what your plan allows, and when.",
+          "Employers should ask a different set of questions. Is the aim broad employee ownership, a retirement benefit, a retention tool, or a route for an owner to sell. Does the company need the plan to borrow, which points to an ESOP, or will annual contributions do the job. Who will act as trustee, who will value the shares, how will the company fund buybacks when people leave, and what will administration, testing and annual filings cost each year. A plan that is cheap to start can still be expensive to run badly.",
+          "This article is general information only, not financial, tax or legal advice. Plan documents control eligibility, allocation, vesting, distributions and any right to sell shares back, and tax rules change. Staff should read the plan summary and their account statements, and ask the plan administrator about anything unclear. Employers should take advice from a benefits lawyer and a tax adviser before adopting or amending a plan, and should not copy another company's design without checking that it fits their own workforce and cash flow.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is a stock bonus plan?",
+        a: "It is a qualified retirement plan that provides benefits similar to a profit-sharing plan, except that employer contributions are not necessarily dependent on profits and benefits are distributable in stock of the employer company. That is the definition in the Treasury regulation at 26 CFR 1.401-1. Each participant has an account, and its value depends on contributions and the share price.",
+      },
+      {
+        q: "How is a stock bonus plan different from an ESOP?",
+        a: "An ESOP is a special kind of stock bonus plan designed to invest primarily in qualifying employer securities, as the IRS describes it. Only an ESOP can borrow on the credit of the company to buy employer stock. A stock bonus plan has no minimum percentage that must be held in company stock and has less restrictive rules on valuation and distributions, but it does not get the extra ESOP tax features.",
+      },
+      {
+        q: "Do employees pay for shares in a stock bonus plan?",
+        a: "In the usual design, no. The employer contributes shares directly or contributes cash that the plan trust uses to buy employer stock, and the contribution is allocated to participant accounts under the plan formula. NCEO notes that employer contributions are tax-deductible up to 25 percent of eligible compensation, and employees are taxed on distributions that are not rolled over, as in other defined contribution plans.",
+      },
+      {
+        q: "When do I own the shares in my account?",
+        a: "Ownership follows the plan vesting schedule. For employer contributions to a defined contribution plan, the slowest schedules the IRS allows are 100 percent vested after 3 years of service, or a graded schedule of 20 percent after 2 years rising to 100 percent after 6 years. A plan can vest faster. You must be fully vested at normal retirement age and on plan termination.",
+      },
+      {
+        q: "What happens when I leave the company?",
+        a: "The plan document sets the timing and form of payment within legal limits. NCEO summarises the general rule as a distribution offered starting within six years after the end of the plan year of termination, sooner for death, disability or retirement. You may be able to demand payment in employer stock, subject to exceptions, and distributed shares carry a put option to sell them back under the plan terms.",
+      },
+    ],
+    sources: [
+      { label: "26 CFR 1.401-1: Qualified pension, profit-sharing, and stock bonus plans", url: "https://www.law.cornell.edu/cfr/text/26/1.401-1" },
+      { label: "IRS: Employee stock ownership plans determination letter application review process", url: "https://www.irs.gov/retirement-plans/employee-stock-ownership-plans-determination-letter-application-review-process" },
+      { label: "NCEO: How ESOPs, Profit Sharing and Stock Bonus Plans Differ as EO Vehicles", url: "https://www.nceo.org/articles/esops-profit-sharing-stock-bonus-plans" },
+      { label: "IRS: Issue Snapshot, Vesting schedules for matching contributions", url: "https://www.irs.gov/retirement-plans/issue-snapshot-vesting-schedules-for-matching-contributions" },
+    ],
+    status: "published",
   }
 ];
 

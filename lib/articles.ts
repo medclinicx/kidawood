@@ -4614,6 +4614,115 @@ export const ARTICLES: Article[] = [
       { label: "IRS: Issue Snapshot, Vesting schedules for matching contributions", url: "https://www.irs.gov/retirement-plans/issue-snapshot-vesting-schedules-for-matching-contributions" },
     ],
     status: "published",
+  },
+  {
+    slug: "stock-plan-administration",
+    title: "Stock Plan Administration: What a Stock Plan Administrator Does",
+    excerpt:
+      "Stock plan administration is the record keeping behind employee equity. Here is what an administrator does, and how to choose one.",
+    category: "finance",
+    primaryKeyword: "stock plan administration",
+    secondaryKeywords: ["stock plan administrator", "equity plan administration", "employee stock plan administrator", "stock plan administration services"],
+    publishedAt: "2026-12-29",
+    updatedAt: "2026-12-29",
+    readingMinutes: 7,
+    image: "/images/stock-plan-administration.svg",
+    imageAlt:
+      "A checklist for stock plan administration, covering grants, vesting records, exercises, tax forms and participant statements",
+    intro:
+      "Stock plan administration is the day to day record keeping and processing behind an employee equity plan, from grant and vesting records to exercises, share deliveries and tax forms. A stock plan administrator is the person, team or outside provider who keeps those records accurate. The plan document and the board still set the rules, so administration is about applying those rules correctly, not deciding who gets what.",
+    takeaways: [
+      "Administration covers the full life of an award. Grants, vesting, exercises, releases, cancellations and share deliveries all need a dated record that payroll, accounting and the participant can rely on.",
+      "The award type drives the work. The National Center for Employee Ownership lists five basic kinds of individual equity compensation: stock options, restricted stock and restricted stock units, stock appreciation rights, phantom stock, and employee stock purchase plans.",
+      "Tax forms are part of the job. The IRS notes that an employee who exercises an incentive stock option should receive Form 3921, and a participant in an employee stock purchase plan should receive Form 3922 after the first transfer or sale of the shares.",
+      "A provider does not remove the employer's duties. The company still owns the plan, the share pool, board approvals and the accuracy of the data it sends to any outside administrator.",
+    ],
+    sections: [
+      {
+        heading: "What stock plan administration means",
+        paragraphs: [
+          "A stock plan is a set of promises made over many years. A company grants options or units today, they vest over time, some people leave, some exercise, shares are issued or sold, and tax has to be reported at each step. Stock plan administration is the work of tracking every one of those events against the plan document and each grant agreement, so that the number of shares promised, issued and still available is never a guess.",
+          "It helps to separate three roles that are often mixed up. The board, or a committee it appoints, approves the plan, the share pool and individual grants. The stock plan administrator records and processes what was approved. A broker or transfer agent, where one is used, holds or moves the actual shares. One provider may do more than one of these jobs, but they are different jobs, and a contract should say which ones are included.",
+          "Our finance section covers the services around the stock market in the same way, by asking what a service is, when people need it, and what to check before hiring anyone. That approach fits here. Administration looks like software, but the risk sits in the records, the deadlines and the handoffs between human resources, payroll, finance and legal.",
+        ],
+      },
+      {
+        heading: "The records an administrator keeps",
+        paragraphs: [
+          "The starting record is the share pool. The administrator tracks how many shares the plan allows, how many have been granted, how many were forfeited or cancelled and returned to the pool, and how many remain for future grants. If that count is wrong, a company can promise more shares than the plan or its charter allows, and fixing that later can mean new approvals and amended grants.",
+          "Next comes the grant record for each person. It should show the award type, grant date, number of shares or units, exercise price where there is one, vesting schedule, expiry date and any special terms such as acceleration on a sale of the company. The National Center for Employee Ownership, known as NCEO, notes that in most option plans the exercise price is the fair market value of the stock at the time the grant is made. That price, and the valuation behind it, belong in the file, because tax and accounting both depend on them.",
+          "Vesting and status changes are where errors creep in. Start dates, leaves of absence, part time changes, promotions, transfers between group companies and leaving dates can all change what vests and how long a leaver has to exercise. The administrator needs those changes from human resources in good time, and needs a clear rule for each one. Our guide to a financial advisor for stock options makes the same point from the employee side: the grant agreement and the equity plan control your rights, not a summary in an offer letter.",
+        ],
+      },
+      {
+        heading: "Work by award type",
+        paragraphs: [
+          "Options need exercise processing. When a participant exercises, the administrator checks the vested amount, takes payment or arranges a cashless exercise where the plan allows one, works out the tax withholding with payroll, and arranges for shares to be issued or delivered. NCEO describes the common exercise routes as paying cash, exchanging shares already owned, a same day sale through a broker, or selling enough shares to cover the exercise price and possibly the taxes. A private company may offer only some of these, and may restrict sale of the shares until a sale or public offering.",
+          "Restricted stock and restricted stock units, known as RSUs, need release processing instead. Shares or units vest, tax is withheld, often by holding back some shares, and the rest are delivered to the participant. Restricted stock can involve a Section 83(b) election at grant, while RSU recipients cannot make that election, as NCEO explains. The administrator should keep any election copy with the grant record, because payroll treatment years later may depend on it.",
+          "Employee stock purchase plans, known as ESPPs, run on payroll deductions. Administration means enrolment windows, deduction changes, purchase periods, refunds for people who withdraw or leave, and the purchase itself at the plan price. Stock appreciation rights and phantom stock are different again. They pay cash or shares based on share value rather than giving shares at grant, so the administrator tracks a liability and a payout date instead of a share delivery. One system has to handle all of these without mixing up their rules.",
+        ],
+        subsections: [
+          {
+            heading: "Incentive stock options need extra tracking",
+            paragraphs: [
+              "Incentive stock options, known as ISOs, carry qualification rules that an administrator has to watch. NCEO lists conditions that include holding the stock for at least one year after exercise and two years after grant for the best tax treatment, an exercise price not below market value at grant, and a limit of $100,000 of stock, measured at grant date value, first becoming exercisable in any calendar year. Tracking that limit across overlapping grants is a classic administration task, because any portion above the limit is treated as a nonqualified option.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Tax, accounting and reporting support",
+        paragraphs: [
+          "Tax reporting is built into the calendar. The IRS explains that options granted under an employee stock purchase plan or an incentive stock option plan are statutory stock options, while other options are nonstatutory, and the timing of income differs between them. For most nonstatutory options, there is no tax at grant, and the participant includes in income the fair market value of the stock received on exercise, less the amount paid. Payroll needs that amount in the right pay period, with withholding handled under the rules that apply to wages.",
+          "Two information forms are easy to miss. After exercising an ISO, the employee should receive Form 3921 from the employer, reporting dates and values needed for the tax return. After the first transfer or sale of ESPP shares, the employee should receive Form 3922. The IRS also notes that for a Section 423 ESPP, no amount is included in gross income at grant or exercise, and the holding period test looks at the later of one year after the stock was transferred and two years after the option was granted. An administrator who cannot produce those dates and values has a gap in the record.",
+          "Accounting needs its own feed. NCEO notes that companies must use an option pricing model to calculate the value of option awards at grant and show it as an expense on the income statement, adjusted for vesting experience. Finance will ask for grant, forfeiture and exercise data each period, plus share counts for earnings per share. Public companies add proxy and annual report disclosure, insider reporting support and blackout controls. None of that is glamorous, and all of it is checked by auditors.",
+        ],
+      },
+      {
+        heading: "In house, software, or an outside provider",
+        paragraphs: [
+          "A small private company with a handful of option grants can often administer the plan in house, with a careful spreadsheet, a named owner and legal review of grants. The risk is not the tool. It is key person risk, weak version control and a vesting error that nobody spots until a financing or sale, when investors check the cap table line by line. If one person holds the only copy of the records, the company has a problem whatever software it buys.",
+          "As headcount and award types grow, companies usually move to equity administration software, a broker led stock plan service, or a transfer agent that also administers plans. Names people commonly see in this market include Carta for private company cap tables and equity plans, and broker or transfer agent services linked to firms such as Fidelity, Morgan Stanley and Computershare for larger and public company plans. Treat that as a starting list for research, not a ranking. Services, pricing and minimum sizes change, so check each provider's current offer in writing before relying on it.",
+          "Whichever route a company takes, the employer keeps real duties. It must approve grants properly, keep valuations current where they are needed, send accurate joiner and leaver data, run payroll withholding, and answer participant questions about their own awards. Outsourcing the system does not outsource responsibility for a wrong grant or a missed tax form. Our earlier guide to a stock bonus plan shows the same pattern in retirement plans: a trustee or administrator helps, but the plan document and the employer still control the outcome.",
+        ],
+      },
+      {
+        heading: "How to choose and check an administrator",
+        paragraphs: [
+          "Start with fit. List your award types, countries, participant count, private or public status, and the events you expect in the next two years, such as a financing, a tender offer or a public listing. Then ask each provider to show, in a live demonstration with sample data, a grant, a vesting change, a leaver, an exercise, an RSU release and an ESPP purchase. A sales deck will not reveal whether leaver processing matches your plan rules. A worked example usually will.",
+          "Ask about the handoffs. How does human resources data arrive, and how are errors flagged. How does the system send taxable amounts to payroll, and in what format. What reports does finance get for expense and share counts. Who issues Forms 3921 and 3922, and who checks them. What participant support is included, in which hours and languages, and what happens when an employee disputes a vesting balance. Put service levels and correction duties in the contract, not in an email thread.",
+          "Finally, check cost and exit. Ask for the full fee picture: platform or per participant fees, implementation, broker or transfer agent charges, and fees for corporate actions. Ask how you get your data out if you leave, in what format, and how long the provider keeps records after termination. This article is general information only, not financial, tax or legal advice. Equity plans sit under tax, securities and employment rules that vary by country and company type, so take advice from your own lawyers and tax advisers before adopting a plan or signing an administration contract.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What does a stock plan administrator do?",
+        a: "The administrator keeps the records and processes the events behind an employee equity plan. That includes the share pool count, grant and vesting records, exercises and share deliveries, leaver processing, participant statements, and data for payroll, accounting and tax forms. The board still approves the plan and grants, so the administrator applies approved rules rather than setting them.",
+      },
+      {
+        q: "What is the difference between a stock plan administrator and a transfer agent?",
+        a: "An administrator tracks awards and plan events for participants. A transfer agent maintains the official record of issued shares and shareholders and handles transfers of those shares. Some providers do both, and a broker may hold delivered shares in participant accounts. A contract should state which of these roles the provider is taking on.",
+      },
+      {
+        q: "Which award types need administration?",
+        a: "All of them. NCEO lists five basic kinds of individual equity compensation: stock options, restricted stock and restricted stock units, stock appreciation rights, phantom stock, and employee stock purchase plans. Each has different vesting, payment, tax and reporting steps, so the system has to apply the right rules to each award.",
+      },
+      {
+        q: "What tax forms does stock plan administration produce?",
+        a: "The common ones are Form 3921 after an incentive stock option exercise and Form 3922 after the first transfer or sale of shares bought through an employee stock purchase plan. The IRS says both forms report dates and values the employee needs for the tax return. Payroll also needs taxable amounts from exercises and releases for wage reporting and withholding.",
+      },
+      {
+        q: "Can a small company administer its own stock plan?",
+        a: "Often yes, while grants are few and simple, provided one named person owns the records, grants get legal review, and the share pool and vesting data are checked regularly. Companies usually move to software or an outside provider as participants, award types and countries grow, or when a financing or sale makes cap table accuracy critical.",
+      },
+    ],
+    sources: [
+      { label: "NCEO: Stock Options, ESPPs and Other Individual Equity Compensation Plans", url: "https://www.nceo.org/employee-ownership/equity-compensation" },
+      { label: "IRS: Topic No. 427, Stock Options", url: "https://www.irs.gov/taxtopics/tc427" },
+      { label: "IRS: Stocks (Options, Splits, Traders) 4, employee stock purchase plans", url: "https://www.irs.gov/faqs/capital-gains-losses-and-sale-of-home/stocks-options-splits-traders/stocks-options-splits-traders-4" },
+    ],
+    status: "published",
   }
 ];
 

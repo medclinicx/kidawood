@@ -4723,6 +4723,116 @@ export const ARTICLES: Article[] = [
       { label: "IRS: Stocks (Options, Splits, Traders) 4, employee stock purchase plans", url: "https://www.irs.gov/faqs/capital-gains-losses-and-sale-of-home/stocks-options-splits-traders/stocks-options-splits-traders-4" },
     ],
     status: "published",
+  },
+  {
+    slug: "how-to-accept-stock-donations-as-a-nonprofit",
+    title: "How to Accept Stock Donations as a Nonprofit: Steps, Forms and Benefits",
+    excerpt:
+      "How to accept stock donations as a nonprofit, from opening a brokerage account to the donor acknowledgement, IRS forms and selling the shares.",
+    category: "finance",
+    primaryKeyword: "how to accept stock donations as a nonprofit",
+    secondaryKeywords: ["nonprofit accepting stock donations", "accept stock donations nonprofit", "stock donation acknowledgement letter", "donate stock to charity"],
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    readingMinutes: 7,
+    image: "/images/how-to-accept-stock-donations-as-a-nonprofit.svg",
+    imageAlt:
+      "A checklist for accepting stock donations as a nonprofit, covering a brokerage account, DTC transfer instructions, the donor acknowledgement and selling the shares",
+    intro:
+      "To accept stock donations, a nonprofit needs a brokerage account in its legal name, clear transfer instructions for donors, and a board policy on selling shares when they arrive. The donor's broker then transfers the shares unsold into that account. Your job is to match the shares to the donor, send a written acknowledgement that describes the shares without stating a value, and sell under your policy.",
+    takeaways: [
+      "A bank account cannot receive shares. The organisation needs a brokerage account, and donors need the broker name, the DTC number, the account name and the account number to make the transfer.",
+      "Ask donors to tell you before they transfer. Electronic transfers often arrive with no donor name attached, so a short notice form or email is how you match shares to the person who gave them.",
+      "For a gift of $250 or more, the donor needs a contemporaneous written acknowledgement. The IRS says it must describe the property contributed and say whether any goods or services were provided in return.",
+      "Publicly traded shares are the simple case. The IRS treats them separately from other donated property, and the donee signing duty on Form 8283 does not apply to publicly traded securities.",
+    ],
+    sections: [
+      {
+        heading: "Why donors give stock instead of cash",
+        paragraphs: [
+          "Stock donations usually involve shares that have risen in value since the donor bought them. Bloomerang, which writes for nonprofit fundraisers, explains the two attractions for the donor. A donor can generally claim a charitable deduction based on the full fair market value of long term appreciated securities at the time of the transfer, and by giving the shares directly instead of selling first, the donor generally avoids capital gains tax on the growth in value. Tax situations vary, so donors should take their own tax advice, and your giving page should say so.",
+          "The holding period matters. Bloomerang notes that to deduct the full fair market value, the donor generally must have owned the shares for more than one year. Shares held for one year or less are treated less generously, with the deduction limited to the lower of the current value or what the donor paid. That is the donor's calculation, not yours, but knowing the outline helps you answer basic questions without giving tax advice.",
+          "There is also a limit on who benefits. The IRS says charitable contributions are generally deductible only if the donor itemises, and that from tax year 2026 people who do not itemise may deduct a limited amount of cash contributions. That cash route does not cover stock. So stock giving mainly suits donors who itemise and hold appreciated shares, which is why it tends to feature in year end appeals and planned giving conversations rather than small monthly giving.",
+        ],
+      },
+      {
+        heading: "Set up before the first gift arrives",
+        paragraphs: [
+          "Start with eligibility and a route for receiving shares. Confirm the organisation is a qualified charity in good standing, because only qualified organisations can receive tax deductible contributions, as the IRS puts it. Then choose how shares will reach you. The common routes are your own brokerage account, a stock donation platform that handles intake and sale for a fee, or a community foundation or donor advised fund sponsor that processes the gift on your behalf. A platform costs money on each gift but saves staff time. Your own account costs little to run but needs a named person to watch for arrivals and place sales.",
+          "If you open a brokerage account, open it in the organisation's legal name. Bloomerang lists the documents brokers commonly ask for: the IRS determination letter, articles of incorporation and bylaws, the tax identification number, and a board resolution authorising named officers to open and trade on the account. Ask about fees before you sign, including any account fee, charge per sale, fee to receive shares and fee to move cash to your bank. Then record the two details every donor will need, the account number and the broker's DTC number, the code brokers use to route shares to each other.",
+          "Our finance section covers the services around the stock market by asking what a service is, when people need it, and what to check before hiring anyone. The same checks apply to a donation platform. Ask what percentage or flat fee it takes, how long cash takes to reach your bank, who issues the acknowledgement, and what donor details you receive. A fee that looks small on a large gift can still be worth paying if it means gifts are matched and thanked properly, but the board should see the numbers in writing.",
+        ],
+      },
+      {
+        heading: "Write the gift acceptance policy",
+        paragraphs: [
+          "A short written policy, approved by the board before you promote stock giving, prevents most arguments later. It should say which securities you accept, who may authorise a sale, how quickly shares are sold, and which gifts need board or finance committee review before acceptance. Publicly traded stock, mutual funds and exchange traded funds are the straightforward cases. Closely held stock in a private company, restricted shares, options and thinly traded securities are not, because they can be hard to value, hard to sell, or carry legal restrictions.",
+          "Most small and mid sized nonprofits sell donated shares as soon as they arrive. Bloomerang describes this immediate sale approach as the usual practice, because holding shares turns a gift into a market bet. If the price falls the following week, programme funding falls with it, and nobody gave the shares so the charity could trade. Selling promptly also fixes the cash amount close to the value the donor had in mind. If your board wants to hold some gifts as investments, that belongs in an investment policy with clear limits, not in a case by case decision by whoever opens the account that day.",
+          "The policy should also cover donor restrictions and minimum gift size. A donor may ask for proceeds to fund a named programme, which is normal, or may ask you to hold a named company's shares, which conflicts with a sell on arrival rule and needs a polite no or a board decision. Some organisations set a minimum for stock transfers, because matching, acknowledging and selling a very small gift takes the same staff time as a large one. Whatever you decide, publish the essentials so donors are not surprised.",
+        ],
+      },
+      {
+        heading: "Give donors clear transfer instructions",
+        paragraphs: [
+          "Donors cannot guess your account details, so put one clean instruction block on your ways to give page and in a one page sheet you can email. It should name your broker, the DTC number, the account name exactly as registered, the account number, your legal name and tax identification number, and a contact name and email for questions. Tell donors plainly not to sell the shares first. The tax benefit they are aiming for depends on the shares reaching you unsold.",
+          "The most useful line in the instructions is the request to notify you before transferring. Bloomerang warns that electronic DTC transfers often arrive with no donor name attached. Without notice, you may see 200 shares land in the account and have no idea whom to thank, which acknowledgement to send, or whether the gift was restricted. Ask the donor to email your contact with their name, the company and ticker, the number of shares, their broker's name and the expected date. A short form on the giving page does the same job and creates a record.",
+          "Timing deserves a plain warning near year end. A transfer takes time to settle, and a donor who instructs a broker on the last day of December may find the shares arrive in January. The gift date for the donor is tied to delivery into your account, so encourage donors to start early and confirm arrival with you. If a donor is working to a deadline, your prompt confirmation that shares have landed is part of good stewardship, not an extra.",
+        ],
+      },
+      {
+        heading: "Acknowledge the gift the IRS way",
+        paragraphs: [
+          "Once shares arrive, match them to the donor notice, record the company, ticker, number of shares and arrival date, and send the acknowledgement promptly. For any contribution of $250 or more, the IRS requires the donor to obtain and keep a contemporaneous written acknowledgement from the organisation. It must describe any property contributed, and it must say whether the organisation provided any goods or services in exchange for the gift, with a description and good faith estimate of value if it did. For a pure stock gift, the usual sentence is that no goods or services were provided in return.",
+          "Do not put a dollar value on the shares in your letter. The description is the security and the number of shares, for example 100 shares of a named company, received on a stated date. Valuing the gift is the donor's task. Bloomerang notes that the value of publicly traded stock is worked out from the average of the highest and lowest quoted selling prices on the date the shares are delivered into the nonprofit's account, not simply the closing price. If your letter states a value and the donor's calculation differs, you have created confusion you did not need.",
+          "Keep your own file for each gift. It should hold the donor notice, the broker confirmation showing shares received, a copy of the acknowledgement, the sale confirmation and the amount that reached your bank. Book the gift at its value on arrival under your accounting policy, and treat any difference on sale as your gain or loss. That file is what your accountant or auditor will ask for, and it is far easier to build on the day than to rebuild at year end.",
+        ],
+        subsections: [
+          {
+            heading: "Forms 8283 and 8282, in plain terms",
+            paragraphs: [
+              "Form 8283 is the donor's form for noncash contributions. The IRS says a donor whose deduction for a noncash contribution is more than $500 must attach Form 8283, and larger gifts of most property need a qualified appraisal and Section B of the form. Publicly traded securities are the exception that makes stock giving simple. The IRS states that the donee must sign Part V of Section B unless publicly traded securities are donated, and that a qualified appraisal is required for property other than money or publicly traded securities. So for listed shares, you normally sign nothing on the donor's form.",
+              "Form 8282 is the donee information return, and it applies to a narrower set of gifts. The IRS explains that if an organisation receives charitable deduction property and sells or disposes of it within three years, it must file Form 8282 within 125 days of the disposition and give a copy to the donor. Charitable deduction property means property, other than money or publicly traded securities, for which the organisation signed an appraisal summary or Form 8283. In practice, Form 8282 is a concern for private company stock and other appraised property, not for listed shares you sold on arrival. If a donor offers private shares, take legal and tax advice before accepting, and diary the three year window if you do.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Promote it, then handle the awkward cases",
+        paragraphs: [
+          "Setup alone does not produce gifts. Donors who see stock giving on other charity websites and not on yours will assume you do not accept it. Add appreciated securities to your ways to give page, mention it in year end appeals, and train anyone who talks to major donors to raise it when a supporter mentions a portfolio. Keep the explanation short: give shares instead of cash, do not sell first, tell us before you transfer, and take your own tax advice. Link the instruction sheet and the notice form from the same page.",
+          "Awkward cases will still arrive. Shares may land with no name despite your instructions, so check the account regularly in December and keep a list of unmatched arrivals to work through with your broker. A donor may send shares in a company you would rather not hold, which your sell on arrival policy already answers. A donor may offer private company stock with a hopeful valuation and no buyer, which is where the gift acceptance policy earns its keep, because an unsellable asset still costs time, filings and possibly tax. Declining politely, with the policy as the reason, protects the relationship better than accepting and struggling.",
+          "This article is general information only, not financial, tax or legal advice. Charitable deduction rules, acknowledgement requirements and state charity rules change, and private or restricted stock raises questions this guide only flags. Before you launch stock giving, or accept anything other than listed shares, have your accountant and lawyer check your policy, your acknowledgement template and your account arrangements against the current IRS guidance.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What does a nonprofit need to accept stock donations?",
+        a: "A brokerage account in the organisation's legal name, or a platform or community foundation that receives shares for you, plus transfer instructions for donors and a board policy on selling. Donors need your broker name, DTC number, account name and account number, and they should tell you before transferring so you can match the shares to them.",
+      },
+      {
+        q: "Should a nonprofit sell donated stock straight away?",
+        a: "Usually yes. Most small and mid sized nonprofits sell on arrival, which locks in the cash value and avoids turning a gift into a market risk. Holding shares should only happen under a written investment policy approved by the board, with clear limits.",
+      },
+      {
+        q: "What must the acknowledgement letter for a stock gift say?",
+        a: "For a gift of $250 or more, the IRS requires a contemporaneous written acknowledgement describing the property contributed and stating whether any goods or services were provided in return. For stock, describe the company and number of shares and the date received. Do not state a dollar value, because valuing the gift is the donor's task.",
+      },
+      {
+        q: "Does the nonprofit sign Form 8283 for donated shares?",
+        a: "Not for publicly traded securities. The IRS says the donee must sign Part V of Section B of Form 8283 unless publicly traded securities are donated. Signing, qualified appraisals and possible Form 8282 filing come into play for other property, such as private company stock, which is why those gifts need advice before acceptance.",
+      },
+      {
+        q: "Why do donors give appreciated stock instead of selling and giving cash?",
+        a: "A donor who has held shares for more than one year can generally deduct the full fair market value at transfer and avoids capital gains tax on the growth, instead of selling, paying tax on the gain, and giving what is left. The deduction generally requires itemising, limits apply, and donors should take their own tax advice.",
+      },
+    ],
+    sources: [
+      { label: "IRS: Charitable organizations, substantiating noncash contributions", url: "https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-organizations-substantiating-noncash-contributions" },
+      { label: "IRS: Topic No. 506, Charitable contributions", url: "https://www.irs.gov/taxtopics/tc506" },
+      { label: "Bloomerang: Should nonprofits accept stock donations? How to get started", url: "https://bloomerang.com/blog/should-nonprofits-set-up-stock-donations" },
+    ],
+    status: "published",
   }
 ];
 

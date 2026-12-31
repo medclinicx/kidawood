@@ -4833,6 +4833,115 @@ export const ARTICLES: Article[] = [
       { label: "Bloomerang: Should nonprofits accept stock donations? How to get started", url: "https://bloomerang.com/blog/should-nonprofits-set-up-stock-donations" },
     ],
     status: "published",
+  },
+  {
+    slug: "thrivent-global-stock-fund",
+    title: "Thrivent Global Stock Fund: Tickers, Fees, Holdings and Risks",
+    excerpt:
+      "Thrivent Global Stock Fund (IILGX and AALGX) holds US and foreign shares for long term growth. Here are its fees, holdings, minimums and risks.",
+    category: "investing",
+    primaryKeyword: "thrivent global stock fund",
+    secondaryKeywords: ["IILGX", "AALGX", "Thrivent Global Stock Fund expense ratio", "Thrivent Global Stock Fund holdings"],
+    publishedAt: "2026-12-31",
+    updatedAt: "2026-12-31",
+    readingMinutes: 7,
+    image: "/images/thrivent-global-stock-fund.svg",
+    imageAlt:
+      "A summary card for Thrivent Global Stock Fund showing its two tickers, IILGX and AALGX, its global share holdings and its expense ratios",
+    intro:
+      "Thrivent Global Stock Fund is an actively managed mutual fund that seeks long term capital growth from shares in the United States and other countries. It has two share classes, Class S under the ticker IILGX and Class A under AALGX, which hold the same portfolio at different costs. Thrivent describes it as a fund for investors with a long time horizon and a moderately aggressive risk tolerance.",
+    takeaways: [
+      "One portfolio, two prices. On Thrivent's fact sheet dated 30 September 2026, Class S (IILGX) charged 0.64% a year and Class A (AALGX) charged 0.95%, and Class A also carries a maximum sales charge of 4.50%.",
+      "The fund is global, not foreign only. The United States was 67.40% of the fund on that fact sheet, followed by Japan at 6.80% and the United Kingdom at 4.30%.",
+      "It is broadly spread but not an index fund. Thrivent reported 1,324 holdings and a 50% rolling turnover ratio, and the fund is measured against the MSCI ACWI Index.",
+      "Past returns lagged that benchmark over the periods shown. To 30 September 2026, Class S returned 11.60% a year over ten years against 12.38% for the index, before any sales charge on Class A.",
+    ],
+    sections: [
+      {
+        heading: "What the fund is trying to do",
+        paragraphs: [
+          "Thrivent states the objective in one line: the fund seeks long term capital growth. It holds a diversified portfolio of global securities, which may include companies from all countries including the United States, and it typically spreads money across both growth and value shares. Growth companies are expected to grow earnings faster than the market, while value shares trade at a lower price against measures such as earnings. The fund leans towards large companies, which Thrivent notes are generally more stable but may grow more slowly than smaller companies.",
+          "This is an actively managed fund, so a team chooses the shares rather than copying an index. Thrivent's fact sheet says the fund seeks to use fundamental and quantitative research to add value, and that it employs a multi-manager approach so each manager can focus on an area of expertise. The named managers are David Spangler, who has managed the fund since 2019, and David S. Royal and Stephen D. Lowe, who are both shown as managing it since 2026. A change of named managers is worth noting when you read older performance, because the record was not all produced by the current team.",
+          "Morningstar places the fund in its Global Large-Stock Blend category, and Thrivent measures it against the MSCI ACWI Index in US dollars with net returns. That index covers large and mid sized companies in developed and emerging markets, including the United States. It is a fair yardstick for a global fund, and it also sets the question an active fund has to answer: after fees, did the managers beat simply owning the broad global market?",
+        ],
+      },
+      {
+        heading: "Class S and Class A, and what each costs",
+        paragraphs: [
+          "The two tickers confuse many readers, so it helps to be plain. IILGX is Class S and AALGX is Class A. They are two ways of owning the same underlying portfolio, not two different strategies. The difference is cost, and over long periods cost is one of the few things about a fund you can know in advance.",
+          "On the fact sheet dated 30 September 2026, the gross and net expense ratios were the same for both classes: 0.64% a year for Class S and 0.95% for Class A. In money terms, that is about $64 a year on every $10,000 invested in Class S and about $95 in Class A, taken from the fund rather than billed to you. Class A also has a maximum sales charge of 4.50% when you buy, and Thrivent's published Class A returns do not reflect that charge. If it applied in full, returns would be lower. Ask what you would actually pay, because sales charges can vary by amount and by how you buy.",
+          "Do not assume both classes are open to you. Which class you are offered can depend on the account type and the route you buy through, so confirm the ticker on any application before you sign. If you are offered Class A, ask why, and what the total first year cost looks like next to Class S. Our investing section makes the same point about brokerage and fund costs generally: the headline return means little until you know every charge between you and the market.",
+        ],
+      },
+      {
+        heading: "What it owned at the last fact sheet",
+        paragraphs: [
+          "Holdings change, so treat the figures in this section as a dated snapshot from Thrivent's fact sheet of 30 September 2026, with holdings data as of 31 August 2026. Total fund assets were $2.49 billion and the fund held 1,324 positions. The top ten holdings made up 17.21% of the fund, which means no single company dominates, although the largest names will still look familiar to anyone who follows global markets.",
+          "The largest holding was Thrivent Core EM Eq Fd at 3.74%, followed by NVIDIA at 2.39%, Amazon at 2.32% and Microsoft at 2.26%. Alphabet appeared twice, Class C at 1.40% and Class A at 1.00%, then Apple at 1.35%, ASML at 0.97%, Meta at 0.89% and JPMorgan Chase at 0.89%. By sector, information technology was the biggest weight at 28.34%, then financials at 17.78%, industrials at 12.09% and health care at 9.06%. A technology weight near three tenths of the fund is a real exposure to keep in mind if you already own a US index fund heavy in the same names.",
+          "By country, the United States accounted for 67.40%, Japan 6.80%, the United Kingdom 4.30%, Taiwan 2.40% and Switzerland 2.30%. Developed markets were 92.16% of the fund and emerging markets 7.85%, based on country of domicile. So roughly two thirds of your money stays in US shares and one third goes abroad. If your aim is to add foreign exposure to a portfolio that is already all American, this fund dilutes that aim, because most of it is American too. If your aim is one fund covering the world, the mix is closer to the point.",
+        ],
+        subsections: [
+          {
+            heading: "Turnover, in plain terms",
+            paragraphs: [
+              "Thrivent reported a turnover ratio of 50% on a rolling twelve month basis to 31 August 2026. Turnover is a rough measure of how much of the portfolio was replaced over a year. At 50%, about half the portfolio turned over, which is active management rather than buy and hold. Trading creates costs inside the fund, and in a taxable account, selling holdings can also create taxable gains that get passed to shareholders. Neither point rules the fund out, but both belong in a decision, especially outside a retirement account.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Performance, with the dates attached",
+        paragraphs: [
+          "Thrivent's fact sheet shows average annual returns to 30 September 2026, with dividends and capital gains reinvested. Class S returned 15.33% over one year, 20.12% a year over three years, 10.34% a year over five years and 11.60% a year over ten years. Class A was a little lower over each period, at 15.00%, 19.75%, 9.99% and 11.23%, which is what you would expect from its higher annual charge, and those Class A figures still leave out the sales charge.",
+          "Against the benchmark, the fund trailed. The MSCI ACWI Index returned 16.75% over one year, 21.73% a year over three years, 11.57% a year over five years and 12.38% a year over ten years. The gap is not huge, but it is consistent across the periods shown, and it is the gap after the fund's fees. An index itself carries no fees and you cannot invest in it directly, so the comparison is not perfectly like for like. Still, a reader deciding between this fund and a low cost global index fund should see that record plainly.",
+          "The fund is not new. Class A began on 16 July 1987 and Class S on 29 December 1997, so there is a long history to inspect in the prospectus and shareholder reports. Long history cuts both ways. It gives you more evidence, and it also means the record spans several managers and market cycles. Thrivent repeats the standard warning on the fact sheet, and it is worth repeating here: past performance does not guarantee future results, and the value of shares will fluctuate so they may be worth more or less than the original cost when redeemed.",
+        ],
+      },
+      {
+        heading: "Minimums and how people buy it",
+        paragraphs: [
+          "Thrivent's how to buy page sets out the general minimums for its mutual funds. New accounts can start with as little as $50 a month through the automatic investment plan. Otherwise, the minimum initial investment is $2,000 for non-retirement accounts and $1,000 for IRA or tax-deferred accounts, with a $50 minimum for later investments in all account types. Minimums for other options vary, so confirm the figure for the account and share class you are opening rather than relying on a general page.",
+          "Before buying, read the current prospectus and summary prospectus, which Thrivent makes available on its funds site and by phone. Check four things in writing: the share class and ticker you will receive, the expense ratio for that class, any sales charge and whether a discount applies at your investment amount, and the fund's principal risks. If an adviser recommends Class A, ask how they are paid on the sale. That question is normal, and a clear answer is part of a sound recommendation.",
+          "Also check overlap with what you already own. A global fund that is two thirds American shares, with technology as its largest sector, will overlap heavily with a US large company index fund. Overlap is not automatically bad, but paying active fees for holdings you already own cheaply deserves a reason. Write down what job this fund does in your portfolio that your current holdings do not. If you cannot, that is useful information too.",
+        ],
+      },
+      {
+        heading: "Risks and who it may suit",
+        paragraphs: [
+          "Thrivent describes the fund as suitable for investors who seek long term growth, have a long investment time horizon and a moderately aggressive risk tolerance, and can withstand a moderately high level of risk and volatility in pursuit of moderately high long term returns. That wording matters. This is an all share fund, so in a bad year for global markets it will fall with them. Money needed soon, for a house deposit or a tax bill, does not belong in a fund of this kind.",
+          "The fact sheet names the main risks. Investing primarily in domestic and international shares involves market risk. Foreign securities can add currency fluctuations, higher political and economic risks, and a lack of reliable information. Exposure to companies of different sizes and investment styles may result in performance volatility. Currency deserves a plain explanation: if the dollar strengthens, foreign holdings are worth fewer dollars even if the local share price is unchanged, and the reverse also holds.",
+          "This article is general information only, not financial advice and not a recommendation to buy or sell this fund. Fund facts change with each fact sheet and prospectus, so check the current documents on Thrivent's site before acting, and take advice from a licensed adviser if you want a view on your own situation. The honest summary is simple: a long established, broadly spread global fund with clear costs, a benchmark it has recently trailed, and a share class choice that can change what you pay by a wide margin.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the ticker for Thrivent Global Stock Fund?",
+        a: "There are two. Class S trades under IILGX and Class A under AALGX. Both own the same portfolio. On the fact sheet dated 30 September 2026, Class S charged 0.64% a year and Class A charged 0.95%, with a maximum sales charge of 4.50% on Class A purchases.",
+      },
+      {
+        q: "Is Thrivent Global Stock Fund an index fund?",
+        a: "No. It is actively managed using fundamental and quantitative research and a multi-manager approach. It is measured against the MSCI ACWI Index, and to 30 September 2026 it trailed that index over one, three, five and ten years on the figures Thrivent published.",
+      },
+      {
+        q: "How much of the fund is invested outside the United States?",
+        a: "About one third, on the last fact sheet. The United States was 67.40% of the fund, followed by Japan at 6.80% and the United Kingdom at 4.30%. Developed markets were 92.16% and emerging markets 7.85%, based on country of domicile.",
+      },
+      {
+        q: "What is the minimum investment in Thrivent mutual funds?",
+        a: "Thrivent says new accounts can start at $50 a month through its automatic investment plan. Otherwise the minimum initial investment is $2,000 for non-retirement accounts and $1,000 for IRA or tax-deferred accounts, with $50 minimums for later investments. Confirm the figure for your account and share class before applying.",
+      },
+      {
+        q: "Does the fund pay dividends?",
+        a: "It is a growth fund, so income is not its aim. Thrivent's published performance assumes dividends and capital gains are reinvested. Check the current prospectus for distribution details, and remember that distributions in a taxable account can be taxable even when reinvested.",
+      },
+    ],
+    sources: [
+      { label: "Thrivent: Thrivent Global Stock Fund, Class S and A", url: "https://fp.thriventfunds.com/mutual-funds/equity/global-stock-fund.class-s.html" },
+      { label: "Thrivent: Thrivent Global Stock Fund fact sheet, 30 September 2026", url: "https://fp.thriventfunds.com/content/dam/thrivent/mcs/site-media/mutual-funds/fact-sheets/thrivent-global-stock-fund.pdf" },
+      { label: "Thrivent: How to buy funds", url: "https://www.thriventfunds.com/how-to-buy-funds.html" },
+    ],
+    status: "published",
   }
 ];
 

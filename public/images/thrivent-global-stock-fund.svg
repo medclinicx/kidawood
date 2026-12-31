@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Thrivent Global Stock Fund</title>
+  <desc id="d">Summary card for Thrivent Global Stock Fund showing tickers IILGX and AALGX, global holdings and expense ratios.</desc>
+  <rect width="1200" height="675" fill="#f2f5f9"/>
+  <rect x="90" y="580" width="1020" height="14" fill="#0f2a4a"/>
+  <text x="600" y="80" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#0f2a4a" text-anchor="middle">Thrivent Global Stock Fund</text>
+  <g stroke="#0f2a4a" stroke-width="8" fill="#ffffff">
+    <rect x="250" y="140" width="700" height="360" rx="18"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="24" fill="#0f2a4a">
+    <text x="300" y="210">Class S: IILGX at 0.64% a year</text>
+    <text x="300" y="275">Class A: AALGX at 0.95% a year</text>
+    <text x="300" y="340">US and foreign shares, 1,324 holdings</text>
+    <text x="300" y="405">Benchmark: MSCI ACWI Index</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="7" fill="none">
+    <path d="M270 200 l12 12 l22 -24"/>
+    <path d="M270 265 l12 12 l22 -24"/>
+    <path d="M270 330 l12 12 l22 -24"/>
+    <path d="M270 395 l12 12 l22 -24"/>
+  </g>
+  <text x="600" y="550" font-family="Arial, sans-serif" font-size="22" fill="#0f2a4a" text-anchor="middle">One global portfolio, two share classes.</text>
+</svg>

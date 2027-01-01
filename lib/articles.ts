@@ -4942,6 +4942,110 @@ export const ARTICLES: Article[] = [
       { label: "Thrivent: How to buy funds", url: "https://www.thriventfunds.com/how-to-buy-funds.html" },
     ],
     status: "published",
+  },
+  {
+    slug: "hartford-schroders-international-stock-fund",
+    title: "Hartford Schroders International Stock Fund: Tickers, Fees, Holdings and Risks",
+    excerpt:
+      "Hartford Schroders International Stock Fund holds 45 foreign shares. Here are its tickers, fees, holdings, performance and risks.",
+    category: "investing",
+    primaryKeyword: "hartford schroders international stock fund",
+    secondaryKeywords: ["SCVEX", "HSWFX", "HSWYX", "Hartford Schroders International Stock Fund expense ratio", "Hartford Schroders International Stock Fund holdings"],
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    readingMinutes: 7,
+    image: "/images/hartford-schroders-international-stock-fund.svg",
+    imageAlt:
+      "A summary card for Hartford Schroders International Stock Fund showing its share class tickers, 45 holdings and expense ratios",
+    intro:
+      "Hartford Schroders International Stock Fund is an actively managed mutual fund that seeks long term capital appreciation from securities markets outside the United States. It is sub-advised by Schroders and, on Hartford Funds data dated 30 November 2026, held just 45 shares with $8.4 billion in net assets. The same portfolio is sold in several share classes at very different costs, so the ticker you are offered matters as much as the fund itself.",
+    takeaways: [
+      "It is a foreign fund, not a global one. Hartford states the objective as long term capital appreciation through investment in securities markets outside the United States, and North America was only 5% of the fund on 30 November 2026.",
+      "It is concentrated. The fund held 45 positions, the top ten made up 33.84% of the portfolio, and its largest holding, Taiwan Semiconductor Manufacturing, was 7.12%.",
+      "Share class costs differ widely. On 30 November 2026 total operating expenses were 0.69% for Class F (HSWFX), 0.80% for Class Y (HSWYX) and 1.05% for Class A (SCVEX), and Class A also carries a maximum sales charge of 5.5%.",
+      "Recent returns trailed its benchmark. To 30 November 2026 Class F returned 6.17% over one year and 13.99% a year over three years, against 10.70% and 16.40% for the benchmark Hartford shows.",
+    ],
+    sections: [
+      {
+        heading: "What the fund is trying to do",
+        paragraphs: [
+          "Hartford states the objective in one sentence: the fund seeks long term capital appreciation through investment in securities markets outside the United States. That word outside is the key difference from a global fund. A global fund holds American shares as well as foreign ones, often with the United States as the largest weight. This fund is built to give you the foreign part on its own, so it is normally paired with US holdings you already own rather than used as a complete portfolio. Our earlier guide to Thrivent Global Stock Fund shows the other pattern, a single fund that was about two thirds American shares.",
+          "The fund is sub-advised by Schroders, which Hartford describes as a global asset manager with more than 220 years of experience. Hartford says the approach looks for companies whose forward earnings growth potential has yet to be identified by the market, and combines core long term holdings with shorter term holdings based on the portfolio managers' best ideas. In plain terms, this is stock picking, not index tracking. The managers choose a short list of companies they expect to grow faster than other investors expect, and they accept that the result will differ from the broad foreign market, sometimes by a lot.",
+        ],
+      },
+      {
+        heading: "Share classes and what each one costs",
+        paragraphs: [
+          "The fund has many share classes, and readers often meet three of them. Class A trades under the ticker SCVEX, Class Y under HSWYX and Class F under HSWFX. They own the same portfolio. What changes is the annual charge, any sales charge, and who is allowed to buy each class. On Hartford's fund pages dated 30 November 2026, total operating expenses were 1.05% a year for Class A, 0.80% for Class Y and 0.69% for Class F. In money terms, that is about $105, $80 and $69 a year on every $10,000 invested, taken from the fund rather than billed to you.",
+          "Class A also has a maximum sales charge of 5.5% when you buy. Hartford shows what that does to returns: to 30 November 2026, Class A returned 5.76% over one year before the charge and minus 0.03% with the maximum charge applied. Over ten years the figures were 10.13% a year and 9.51% a year. A sales charge may be lower at larger investment amounts or through certain accounts, so ask what you would actually pay and get the answer in writing. If the full charge applies, you start more than five percent behind and need years of returns just to catch up with a no-load class of the same fund.",
+        ],
+      },
+      {
+        heading: "What it owned at the last update",
+        paragraphs: [
+          "Holdings change, so treat this section as a dated snapshot from Hartford's data as of 30 November 2026. The fund held 45 positions and had $8.4 billion in net assets. Forty five holdings is a concentrated portfolio for a foreign fund. An index fund covering the same markets would hold well over a thousand companies. Concentration is a deliberate choice here, and Hartford reports an active share of 80%, which means the portfolio differs a great deal from its benchmark. When the managers are right, that difference helps. When they are wrong, there is less to cushion the mistake.",
+          "The top ten holdings made up 33.84% of the fund. Taiwan Semiconductor Manufacturing was by far the largest at 7.12%, followed by Roche Holding at 3.55%, ASML Holding at 3.40%, SAP at 3.11%, Samsung Electronics at 2.97%, Recruit Holdings at 2.97%, London Stock Exchange Group at 2.96%, Reckitt Benckiser at 2.65%, Shell at 2.56% and Mitsubishi UFJ Financial Group at 2.55%. A single company at more than seven percent means its share price moves matter to your return in a way they would not in a broad index fund. All holdings were in companies with a market value above $10 billion, so this is firmly a large company fund.",
+        ],
+        subsections: [
+          {
+            heading: "Turnover and trading",
+            paragraphs: [
+              "Hartford reported turnover of 35%. Turnover is a rough measure of how much of the portfolio was replaced over a year, so about a third of the holdings turned over. That is active management, but not frantic trading. Trading creates costs inside the fund, and in a taxable account, selling holdings can create taxable gains passed on to shareholders. The fund's distribution history shows why this matters in practice. Class A paid an ordinary income distribution of $0.5313 a share on 29 December 2025. Past distributions do not predict future ones, but they are a reminder that a growth fund held outside a retirement account can still create a tax bill.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Performance, with the dates attached",
+        paragraphs: [
+          "Hartford's pages show average annual total returns to 30 November 2026. Class F returned 6.17% over one year, 13.99% a year over three years, 6.98% a year over five years and 10.53% a year over ten years. Class Y was a little lower over each period, at 6.04%, 13.85%, 6.86% and 10.44%, and Class A lower again at 5.76%, 13.57%, 6.60% and 10.13%, before any sales charge. The gaps between classes are mostly the fee gaps described above, which is exactly what you would expect when the underlying shares are identical.",
+          "Against its benchmark, the fund trailed over the shorter periods and led over ten years. The benchmark returned 10.70% over one year, 16.40% a year over three years, 8.71% a year over five years and 9.00% a year over ten years. So the fund lagged by a wide margin over one, three and five years, then came out ahead over the full decade. The Morningstar Foreign Large Blend category averaged 9.21% over one year and 15.12% a year over three years, so the fund also lagged similar funds recently. An index carries no fees and you cannot invest in it directly, so the comparison is not perfectly like for like. Even so, a reader choosing between this fund and a low cost foreign index fund should see that record plainly.",
+        ],
+      },
+      {
+        heading: "How people buy it and what to check first",
+        paragraphs: [
+          "This is a fund most people meet through an adviser, a workplace retirement plan or a brokerage platform rather than by applying to Hartford directly. That route decides which share class you are offered, and the classes range from 0.69% a year to 1.80% a year for the same shares. Minimum investments and eligibility also vary by class and account type, and Hartford's public fund pages do not state a single minimum that covers every route. We have not verified a universal minimum, so do not rely on a figure quoted for a different class or platform. Ask for the minimum, the ticker and the charges for your exact account, in writing, before you commit.",
+          "Read the current prospectus and summary prospectus, which Hartford links from each fund page under its regulatory documents. Check five things: the share class and ticker you will receive, total operating expenses for that class, any sales charge or deferred charge and whether a discount applies at your amount, the principal risks, and how distributions are taxed in your account type. If an adviser recommends Class A or Class C, ask why that class rather than a cheaper one, and how they are paid. That is a normal question, and a clear answer is part of a sound recommendation.",
+        ],
+      },
+      {
+        heading: "Risks and who it may suit",
+        paragraphs: [
+          "Hartford's risk wording is direct. Investing involves risk, including possible loss of principal, and security prices move with market and economic conditions and the prospects of individual companies. Foreign investments may be more volatile and less liquid than US investments and carry currency risk and adverse political, economic and regulatory developments. Those risks may be greater in emerging markets, which were 19% of this fund, or where the fund focuses on a particular region or country. Currency deserves a plain explanation: if the dollar strengthens, foreign holdings are worth fewer dollars even if local share prices are unchanged, and the reverse also holds.",
+          "This article is general information only, not financial advice and not a recommendation to buy or sell this fund. Fund facts change with each update and prospectus, so check the current documents on Hartford's site before acting, and take advice from a licensed adviser if you want a view on your own situation. The honest summary is simple: a long established, concentrated foreign share fund run by Schroders, with a strong ten year record against its benchmark, weaker recent years, and a share class choice that can change what you pay by more than one percent a year.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the ticker for Hartford Schroders International Stock Fund?",
+        a: "It depends on the share class. Class A is SCVEX, Class C is HSWCX, Class Y is HSWYX and Class F is HSWFX, with further retirement plan classes besides. All classes own the same portfolio. On 30 November 2026 expenses ranged from 0.69% a year for Class F to 1.80% for Class C.",
+      },
+      {
+        q: "Does the fund invest in US shares?",
+        a: "Its objective is long term capital appreciation through investment in securities markets outside the United States, so it is a foreign fund rather than a global fund. North America was 5% of the portfolio on 30 November 2026, with continental Europe at 31%, the United Kingdom at 22% and Japan at 20%.",
+      },
+      {
+        q: "How many holdings does the fund have?",
+        a: "Hartford reported 45 holdings as of 30 November 2026, with the top ten making up 33.84% of the fund and Taiwan Semiconductor Manufacturing the largest at 7.12%. That is concentrated compared with a foreign index fund, and Hartford warns that a limited number of securities brings a greater risk of loss if any holding declines.",
+      },
+      {
+        q: "What is the expense ratio of Hartford Schroders International Stock Fund?",
+        a: "There is no single figure, because it varies by share class. On 30 November 2026 total operating expenses were 0.69% a year for Class F (HSWFX), 0.80% for Class Y (HSWYX), 1.05% for Class A (SCVEX) and 1.80% for Class C (HSWCX). Class A also has a maximum sales charge of 5.5%.",
+      },
+      {
+        q: "Has the fund beaten its benchmark?",
+        a: "Over ten years yes, over recent periods no, on Hartford's figures to 30 November 2026. Class F returned 10.53% a year over ten years against 9.00% for the benchmark, but 6.17% over one year against 10.70%, and 13.99% a year over three years against 16.40%. Past performance does not guarantee future results.",
+      },
+    ],
+    sources: [
+      { label: "Hartford Funds: Hartford Schroders International Stock Fund, Class A (SCVEX)", url: "https://www.hartfordfunds.com/funds/sints.classA.html" },
+      { label: "Hartford Funds: Hartford Schroders International Stock Fund, Class Y (HSWYX)", url: "https://www.hartfordfunds.com/funds/sints.classY.html" },
+      { label: "Hartford Funds: Hartford Schroders International Stock Fund, Class F (HSWFX)", url: "https://www.hartfordfunds.com/funds/sints.classF.html" },
+      { label: "Hartford Funds: Funds list and share class information", url: "https://www.hartfordfunds.com/funds.html" },
+    ],
+    status: "published",
   }
 ];
 

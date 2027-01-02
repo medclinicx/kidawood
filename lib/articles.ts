@@ -5046,6 +5046,103 @@ export const ARTICLES: Article[] = [
       { label: "Hartford Funds: Funds list and share class information", url: "https://www.hartfordfunds.com/funds.html" },
     ],
     status: "published",
+  },
+  {
+    slug: "stock-and-flow",
+    title: "Stock and Flow in Economics: The Difference, With Examples",
+    excerpt:
+      "Stock and flow sound similar but measure different things. A stock is a level at one moment, and a flow is movement over a period.",
+    category: "finance",
+    primaryKeyword: "stock and flow",
+    secondaryKeywords: ["stock vs flow", "stock variable", "flow variable", "stock and flow examples", "stock and flow economics"],
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    readingMinutes: 7,
+    image: "/images/stock-and-flow.svg",
+    imageAlt:
+      "A tank showing a stock as the level of water at one moment, with inflow and outflow arrows showing flows over time",
+    intro:
+      "In economics, a stock is a quantity measured at one point in time, such as your bank balance today or the total government debt on a given date. A flow is a quantity measured over a period, such as income earned during a year or a budget deficit for one fiscal year. The two are linked, because flows over time are what make stocks rise or fall.",
+    takeaways: [
+      "A stock is a level at a moment in time. Wealth, debt, inventory and population are stocks, and each needs a date rather than a period.",
+      "A flow needs a period. Income, spending, saving, GDP and a budget deficit only make sense per week, per quarter or per year.",
+      "Flows change stocks. Saving adds to wealth, deficits add to government debt, and investment adds to the capital stock, while spending, surpluses and depreciation reduce them.",
+      "Stocks can also change without a matching flow. When share or house prices move, measured wealth changes through revaluation, as the Federal Reserve reports each quarter.",
+    ],
+    sections: [
+      {
+        heading: "The basic difference, in one picture",
+        paragraphs: [
+          "The clearest picture is a tank of water. The amount of water in the tank right now is a stock. Water running in from the tap is an inflow, and water leaving through the drain is an outflow. Both flows are measured over time, for example in gallons per minute. If more water comes in than goes out, the level rises. If more leaves than arrives, the level falls. Nothing about the level alone tells you how fast it is changing, and nothing about the tap alone tells you how full the tank is. You need both numbers, and they answer different questions.",
+          "Economics uses the same split for money and goods. A stock variable describes a position at a date, so it is stated in plain units such as dollars, people or units in a warehouse. A flow variable describes activity during a period, so its unit always carries time with it, such as dollars per year. That unit test is the fastest way to sort any new term you meet. Ask whether the number needs the words per month or per year to mean anything. If it does, it is a flow. If it only needs a date, it is a stock.",
+        ],
+      },
+      {
+        heading: "Common pairs, stock first and flow second",
+        paragraphs: [
+          "Wealth and income are the pair most people meet first. Wealth is what you own minus what you owe at a moment, so it is a stock. Income is what you earn over a month or a year, so it is a flow. Saving is also a flow, because it is the part of income in a period that you do not spend. This is why a high income does not always mean high wealth, and why a retired person can have large wealth with modest income. One number is the tank, the other is the tap, and confusing them leads to poor conclusions about who is secure and who is not.",
+          "Government debt and the budget deficit work the same way. Debt is the total amount owed on a date, a stock built up over many years. The deficit is the gap between spending and revenue in one fiscal year, a flow that adds to that stock. A smaller deficit still adds to debt, just more slowly, while a surplus reduces it. Headlines that say the deficit fell can therefore sit next to headlines that say debt rose, with no contradiction at all. The flow got smaller, but it was still flowing in.",
+        ],
+        subsections: [
+          {
+            heading: "More pairs worth knowing",
+            paragraphs: [
+              "Capital and investment are another standard pair. The capital stock is the machinery, buildings and equipment a firm or a country has at a date. Investment is spending on new capital during a period, and depreciation is the wearing out that reduces the stock over the same period. Inventory follows the same pattern in a warehouse: units on the shelf today are a stock, while units received or sold this week are flows. Our stock management guides, including the barcode stock management software article, deal with exactly that shelf level and the movements that change it. Population is a stock counted at a census date, while births, deaths and migration during a year are flows. Unemployment is a stock of people without work at a point in time, fed by people losing jobs and drained by people finding them.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "GDP is a flow, and that explains its odd reporting",
+        paragraphs: [
+          "Gross domestic product is a flow, because it measures the value of final goods and services produced during a period. The Bureau of Economic Analysis estimates GDP for each year and each quarter, and quarterly figures are usually reported at annual rates. That phrase simply means the quarter has been scaled up as if the same pace continued for a full year, which makes quarters easier to compare with annual figures. It does not mean the country produced that full amount in three months. Readers who miss the annual rate point often think the economy is far larger in a single quarter than it really is.",
+          "Because GDP is a flow, ratios that mix it with a stock need care. Debt as a share of GDP compares a stock, total debt on a date, with a flow, one year of production. The result is useful, since it shows the debt against the income available to service it, but it is not a share of a pile of money sitting somewhere. The same logic sits behind wealth compared with income. In its Financial Accounts release, the Federal Reserve reported household and nonprofit net worth of $196.3 trillion in the third quarter of 2026, and a ratio of net worth to disposable personal income of 8.11. In plain terms, the stock of wealth was a little over eight times one year of disposable income.",
+        ],
+      },
+      {
+        heading: "How flows change stocks, and where the simple story breaks",
+        paragraphs: [
+          "The accounting link is simple to state. Closing stock equals opening stock plus inflows minus outflows during the period. A bank balance follows it exactly: opening balance, plus deposits, minus withdrawals and charges, equals closing balance. A warehouse count follows it too, which is why stock records go wrong when a delivery or a sale is missed. If the count on the shelf does not match the record, a flow was recorded wrongly, recorded twice, or not recorded at all. Good inventory practice is mostly the discipline of recording every flow so the stock can be trusted.",
+          "Market valued stocks add one more term, revaluation. Your wealth can fall in a quarter when you saved money, if the shares or house you own lost value. The Federal Reserve makes this split in plain language: transactions happen when households buy or sell assets or take on and pay down liabilities, while revaluations come from changes in the market value of assets already owned. In the third quarter of 2026, household net worth fell by $1.3 trillion, and the Fed attributed the move mainly to declines in the value of corporate equities and debt securities. Saving was still a flow in, but prices moved the stock down by more.",
+        ],
+      },
+      {
+        heading: "Why the distinction matters for decisions",
+        paragraphs: [
+          "For a household or a small business, the practical lesson is to watch both numbers and never let one stand in for the other. A healthy bank balance, the stock, can hide a monthly deficit, the flow, for a while, until the balance runs down. A strong month of sales can hide a weak stock position, such as low inventory, old equipment or debts coming due. Lenders look at both sides for this reason. They ask what you own and owe today, and they ask what cash comes in and goes out each month, because either one alone can mislead.",
+          "For public policy the same point applies at larger scale. Cutting a deficit changes a flow, and the debt stock responds slowly, over years. Raising employment depends on flows into and out of unemployment, not just the current count. Building housing depends on completions per year against the existing stock of homes. In each case, a policy that moves the flow a little can take a long time to move the stock a lot, and judging it after one quarter is usually too early. This article is general information only, not financial advice. If you want more plain explanations of money terms, the finance section of Kidawood collects them in one place.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the difference between stock and flow in economics?",
+        a: "A stock is measured at a point in time, such as wealth today or debt on 31 December. A flow is measured over a period, such as income during a year or spending during a month. Flows are what change stocks over time, so the closing stock equals the opening stock plus inflows minus outflows, with price changes adding a revaluation term for market valued assets.",
+      },
+      {
+        q: "Is GDP a stock or a flow?",
+        a: "GDP is a flow. It measures the value of final goods and services produced during a quarter or a year, not a pile of wealth existing at a date. The Bureau of Economic Analysis reports quarterly GDP at annual rates, meaning the quarter is scaled to a yearly pace for comparison.",
+      },
+      {
+        q: "Is wealth a stock or a flow, and what about income?",
+        a: "Wealth is a stock, the value of assets minus liabilities at a moment. Income is a flow, earned over a week, month or year. Saving is the flow that adds to wealth, while spending beyond income reduces it. Wealth can also move through price changes, which the Federal Reserve calls revaluations.",
+      },
+      {
+        q: "Is government debt a stock or a flow?",
+        a: "Debt is a stock, the total owed on a given date. The budget deficit is a flow, the shortfall in one fiscal year, and it adds to the debt. A falling deficit can therefore go with rising debt, because a smaller flow in still raises the level.",
+      },
+      {
+        q: "How can I tell whether a variable is a stock or a flow?",
+        a: "Check the unit. If the number needs a period, such as dollars per year or units per week, it is a flow. If it only needs a date, such as dollars held today or units on a shelf this morning, it is a stock. Inventory, population and unemployment are stocks, while sales, births and job losses are flows.",
+      },
+    ],
+    sources: [
+      { label: "Encyclopedia.com: Stocks and Flows", url: "https://www.Encyclopedia.Com/social-sciences/applied-and-social-sciences-magazines/stocks-and-flows" },
+      { label: "Bureau of Economic Analysis: What to know about GDP", url: "https://www.bea.gov/resources/learning-center/what-to-know-gdp" },
+      { label: "Federal Reserve: Financial Accounts of the United States, recent developments", url: "https://www.federalreserve.gov/releases/z1/current/recent_developments.htm" },
+      { label: "Congressional Budget Office: Measures of the U.S. Government's Fiscal Position Under Current Law", url: "https://www.cbo.gov/sites/default/files/cbofiles/ftpdocs/57xx/doc5771/08-31-measuringfinancialposition.pdf" },
+    ],
+    status: "published",
   }
 ];
 

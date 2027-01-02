@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Stock and flow in economics</title>
+  <desc id="d">A tank showing a stock as the level of water at one moment, with inflow and outflow arrows showing flows over time.</desc>
+  <rect width="1200" height="675" fill="#f2f5f9"/>
+  <rect x="90" y="580" width="1020" height="14" fill="#0f2a4a"/>
+  <text x="600" y="80" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#0f2a4a" text-anchor="middle">Stock and flow</text>
+  <g stroke="#0f2a4a" stroke-width="8" fill="#ffffff">
+    <rect x="380" y="170" width="440" height="330" rx="18"/>
+  </g>
+  <rect x="392" y="300" width="416" height="188" fill="#bfdbfe"/>
+  <line x1="392" y1="300" x2="808" y2="300" stroke="#2563eb" stroke-width="6"/>
+  <g stroke="#2563eb" stroke-width="10" fill="none">
+    <path d="M500 110 v70"/>
+    <path d="M475 155 l25 30 l25 -30"/>
+  </g>
+  <g stroke="#0f2a4a" stroke-width="10" fill="none">
+    <path d="M700 500 v55"/>
+    <path d="M675 530 l25 30 l25 -30"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="24" fill="#0f2a4a">
+    <text x="530" y="150">Inflow, per period</text>
+    <text x="450" y="405">Stock: the level today</text>
+    <text x="730" y="545">Outflow</text>
+  </g>
+  <text x="600" y="640" font-family="Arial, sans-serif" font-size="22" fill="#0f2a4a" text-anchor="middle">A stock is a level. A flow is movement over time.</text>
+</svg>
